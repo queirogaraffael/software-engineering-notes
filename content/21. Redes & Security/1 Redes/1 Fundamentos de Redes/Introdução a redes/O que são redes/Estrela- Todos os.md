@@ -1,0 +1,1 @@
+![[1. Engenharia de Software/attachments/b44da044-e754-46d1-ab4e-6af1811eb621/Attachments/topologia-em-estrela.png]]

@@ -1,0 +1,6 @@
+[[Funções Síncronas e Função Assíncronas]]
+[[Ajax]]
+[[Fetch API- A Interface Moderna para Requisições HTTP]]
+[[Métodos do Objeto Response da Fetch API]]
+[[A Diferença entre fetch() e response.json()]]
+[[Async-Await]]

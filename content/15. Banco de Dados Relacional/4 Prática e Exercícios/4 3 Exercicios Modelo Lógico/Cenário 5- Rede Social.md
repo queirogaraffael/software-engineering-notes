@@ -1,0 +1,2 @@
+Uma rede social para compartilhamento de conteúdo entre usuários.
+O sistema permite que os usuários criem perfis, façam postagens, comentem em publicações de outros usuários e interajam por meio de mensagens privadas.

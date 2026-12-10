@@ -1,0 +1,1 @@
+- Instalar o MySQL Server e o MySQL Workbench

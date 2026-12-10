@@ -1,0 +1,1 @@
+Aliases (`*nome`) referenciam um bloco previamente marcado com um anchor (`&nome`). São a contraparte obrigatória dos anchors — um anchor sem alias não tem utilidade. Ver exemplos completos na página **anchors (&)**.

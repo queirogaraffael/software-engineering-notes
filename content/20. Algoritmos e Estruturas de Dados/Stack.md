@@ -1,0 +1,8 @@
+[[Primeira implementação de stack]]
+[[Implementando stack com linked list]]
+[[Implementar uma stack]]
+[[Implementando min stack]]
+[[Resolvendo exercício de parênteses balanceados]]
+[[Resolvendo exercício de Stack (739. Daily Temperatures)]]
+[[Exercício de stack (739)]]
+[[Exercício min stack]]

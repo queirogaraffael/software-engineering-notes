@@ -1,0 +1,1 @@
+![[1. Engenharia de Software/attachments/0243dc4e-83c2-4c01-851f-894a3088e761/Attachments/topologia-em-anel-2.png]]

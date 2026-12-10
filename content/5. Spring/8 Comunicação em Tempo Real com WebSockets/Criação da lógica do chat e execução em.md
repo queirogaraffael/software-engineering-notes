@@ -1,0 +1,5 @@
+[[Estrutura e lógica do chat]]
+[[Técnica de health check ping pong]]
+[[Rodando MongoDB localmente e configurando o Spring Data]]
+[[Explorando a lógica do frontend]]
+[[Rodando a aplicação completa localmente]]

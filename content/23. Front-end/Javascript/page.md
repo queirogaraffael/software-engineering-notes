@@ -1,0 +1,25 @@
+Com base nos arquivos fornecidos, preparei um guia passo a passo para criar uma página no Notion que explica o projeto "Meu Github".
+### **Visão Geral do Projeto**
+O projeto é uma página web simples que exibe informações de um perfil do GitHub, como nome, nome de usuário, avatar, contagem de repositórios, seguidores e pessoas que o usuário está seguindo. A página é construída com HTML para a estrutura, CSS para o estilo e JavaScript para buscar dinamicamente os dados da API do GitHub.
+### **Conteúdo da Página do Notion**
+Você pode organizar a página do Notion da seguinte forma, usando blocos de código para cada arquivo para facilitar a compreensão e replicação.
+### **1. Estrutura (HTML)**
+O arquivo `index.html` fornece a estrutura da página. Ele inclui os links para o arquivo de estilo (`main.css`) e o script (`app.js`), e define os elementos que serão preenchidos com os dados do perfil do GitHub.
+**Conteúdo para o Bloco de Código:**
+HTML
+`<!DOCTYPE html> <html lang="pt-br"> <head> <meta charset="UTF-8"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Meu Github</title> <link rel="stylesheet" href="main.css"> </head> <body> <header> <div class="container"> <img class="profile-avatar" src="https://via.placeholder.com/180x180" alt="."> <h1 class="profile-name">Seu nome</h1> <h2 class="profile-username">@nomeUsuario</h2> <ul class="numbers"> <li class="numbers-item"> <h4>Repositórios</h4> <span class="repos-count">0</span> </li> <li class="numbers-item"> <h4>Seguidores</h4> <span class="seguidores-count">0</span> </li> <li class="numbers-item"> <h4>Seguindo</h4> <span class="seguindo-count">0</span> </li> </ul> <a href="#" class="profile-link">Ver no Github</a> </div> </header> <script src="app.js"></script> </body> </html>`
+### **2. Estilo (CSS)**
+O arquivo `main.css` é responsável por toda a estilização da página. Ele define as cores, a disposição dos elementos e o estilo visual geral da página. Por exemplo, a variável `--header-color` é definida como `#01a3a4`, e a `--bg-color` como `#eee`.
+**Conteúdo para o Bloco de Código:**
+CSS
+`:root { --header-color: #01a3a4; --bg-color: #eee; } * { font-family: sans-serif; margin: 0; padding: 0; box-sizing: border-box; list-style-type: none; } body { background-color: var(--bg-color);; } .container { max-width: 640px; width: 100%; margin: 0 auto; } header { background-color: var(--header-color); text-align: center; height: 30vh; } header .container { position: relative; bottom: -50%; } .profile-avatar { border-radius: 50%; margin-bottom: 24px; width: 180px; height: 180px; } .profile-name { font-size: 2em; } .profile-username { margin: 16px 0 32px; font-size: 1.1em; } .profile-link { background-color: var(--header-color); color: var(--bg-color); padding: 8px 16px; display: inline-block; margin-top: 24px; text-decoration: none; } .numbers { display: grid; grid-template-columns: 1fr 1fr 1fr; } .numbers-item { font-size: 3em; font-weight: bold; } .numbers-item h4 { font-size: .3em; }`
+### **3. Funcionalidade (JavaScript)**
+O arquivo `app.js` é a parte principal do projeto. Ele busca os dados da API do GitHub e atualiza a página com as informações do usuário especificado.
+- O script define a constante `meuUsuario` como `'queirogaraffael'`, que é o nome de usuário do GitHub a ser consultado.
+- Ele seleciona os elementos HTML usando `document.querySelector` e os armazena em um objeto `el`.
+- A função assíncrona `loadProfile` realiza uma requisição `fetch` para a API do GitHub.
+- Se a resposta for bem-sucedida (`resp.ok`), o script processa os dados JSON e atualiza o `textContent` ou `href` dos elementos da página com as informações do perfil, como nome, nome de usuário, avatar, link, e contagem de repositórios, seguidores e pessoas que está seguindo.
+- O evento `DOMContentLoaded` garante que o script só seja executado após o carregamento completo da estrutura HTML.
+**Conteúdo para o Bloco de Código:**
+JavaScript
+``document.addEventListener('DOMContentLoaded', () => { const meuUsuario = 'queirogaraffael'; const url = `https://api.github.com/users/${meuUsuario}`; const el = { nome: document.querySelector('.profile-name'), usuario: document.querySelector('.profile-username'), avatar: document.querySelector('.profile-avatar'), link: document.querySelector('.profile-link'), repos: document.querySelector('.repos-count'), seguidores: document.querySelector('.seguidores-count'), seguindo: document.querySelector('.seguindo-count') }; const loadProfile = async () => { try { const resp = await fetch(url, { headers: { 'Accept': 'application/vnd.github+json' } }); if (!resp.ok) { throw new Error(`HTTP error! status: ${resp.status}`); } const data = await resp.json(); el.nome.textContent = data.name; el.usuario.textContent = `@${data.login}`; el.avatar.src = data.avatar_url; el.link.href = data.html_url; el.repos.textContent = data.public_repos; el.seguidores.textContent = data.followers; el.seguindo.textContent = data.following; } catch (error) { console.error('Erro ao carregar o perfil:', error); } }; loadProfile(); });``

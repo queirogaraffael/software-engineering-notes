@@ -1,0 +1,1 @@
+- Você precisa taguear primeiro a imagem para o repositório remoto, depois você faz o push.

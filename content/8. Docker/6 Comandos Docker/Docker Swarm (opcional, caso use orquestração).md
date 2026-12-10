@@ -1,0 +1,2 @@
+- Inicializar Swarm e gerenciar nós (`docker swarm init`, `docker node ls`)
+- Implantar serviços em modo Swarm (`docker service create`, `docker stack deploy`)

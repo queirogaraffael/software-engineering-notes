@@ -1,0 +1,5 @@
+[[Diferença entre ranking e elo rating]]
+[[HSET - Tentando usar para o caso de uso de ranqueamento]]
+[[ADD - Para armazenar sem repetição no conjunto e ordenado]]
+[[Consultar os melhores e piores ranqueados]]
+[[Qual a posição do jogador no ranque]]

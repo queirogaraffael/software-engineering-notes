@@ -1,0 +1,17 @@
+O **AWS Config** é uma ferramenta da Amazon Web Services (AWS) que ajuda a **monitorar e registrar as configurações** dos recursos da sua infraestrutura na nuvem da AWS. Ele funciona como uma **ferramenta de auditoria** e **controle** que permite saber **como seus recursos estão configurados** em qualquer momento e acompanhar mudanças ao longo do tempo.
+### Vamos imaginar o seguinte:
+Você tem vários recursos na AWS, como **instâncias de servidores (EC2)**, **buckets de armazenamento (S3)** e **grupos de segurança**. À medida que você vai configurando e alterando esses recursos (como mudar as permissões de acesso ou adicionar novos componentes), é importante ter um **registro completo** de todas essas alterações.
+O **AWS Config** ajuda você a **entender e controlar** como esses recursos estão configurados e a identificar possíveis problemas, como configurações incorretas ou mudanças inesperadas que possam afetar a segurança ou o funcionamento do sistema.
+### Como o AWS Config funciona?
+1. **Acompanhamento de mudanças**: O AWS Config mantém um **histórico completo** de todas as mudanças que acontecem em seus recursos. Isso inclui a criação, alteração ou exclusão de recursos, como um servidor EC2 ou um bucket S3. Por exemplo, se você alterar a configuração de um banco de dados ou a política de acesso de um serviço, o AWS Config registrará essa alteração.
+2. **Avaliação das configurações**: Além de registrar as mudanças, o AWS Config também pode verificar se os recursos estão **seguindo as melhores práticas de segurança** e conformidade, com base em **regras predefinidas**. Por exemplo, ele pode verificar se o acesso aos seus dados está seguro ou se há recursos que não estão sendo utilizados corretamente.
+3. **Relatórios e alertas**: O AWS Config gera **relatórios detalhados** que mostram o histórico de mudanças, o estado atual e se os recursos estão ou não em conformidade com as políticas de segurança e governança da sua organização. Você também pode configurar **alertas** para ser notificado quando uma mudança crítica ou insegura ocorrer.
+4. **Auditoria e conformidade**: O AWS Config facilita a **auditoria** da sua infraestrutura, fornecendo um histórico claro de todas as alterações. Isso é importante para empresas que precisam garantir conformidade com regulamentações de segurança, como a **Lei Geral de Proteção de Dados (LGPD)** ou **Regulamentos de Segurança Financeira**.
+### Exemplo prático:
+Imagine que você tenha vários servidores EC2 e buckets S3 na AWS, e quer garantir que a configuração de cada um deles esteja sempre de acordo com as políticas de segurança da sua empresa. O AWS Config vai:
+- **Acompanhar** todas as configurações desses recursos e registrar qualquer alteração.
+- **Verificar** se o acesso aos buckets S3 está restrito de maneira adequada e se os grupos de segurança dos servidores EC2 estão configurados corretamente.
+- **Gerar relatórios** mostrando como os recursos estão configurados e alertando se algo foi alterado de maneira inadequada.
+Assim, se alguém modificar acidentalmente a configuração de segurança de um recurso, você pode facilmente **identificar e corrigir** o problema.
+### Em resumo:
+O **AWS Config** é como uma **ferramenta de monitoramento e auditoria** que registra todas as configurações e mudanças feitas nos recursos da AWS. Ele ajuda a garantir que os recursos estejam configurados corretamente, seguindo as políticas de segurança e governança da empresa, e fornece visibilidade e controle sobre a infraestrutura na nuvem.

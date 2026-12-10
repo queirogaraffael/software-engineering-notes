@@ -1,0 +1,7 @@
+[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - READ/Criando o domain]]
+[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - READ/Criando o usecase]]
+[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - READ/Criando o client]]
+[[Criando o adapter de busca de endereço]]
+[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - READ/Criando o repository]]
+[[Criando o adapter de inserção do cliente]]
+[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - READ/Criando o controller]]

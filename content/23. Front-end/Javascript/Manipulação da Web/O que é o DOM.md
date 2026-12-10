@@ -1,0 +1,5 @@
+O **DOM (Document Object Model)** é uma interface de programação (API) que representa o documento HTML como nós e objetos1. Essa representação permite que linguagens de programação como o JavaScript acessem e modifiquem a estrutura, o estilo e o conteúdo de uma página web.
+---
+### **Como o DOM funciona?**
+O navegador lê o HTML e constrói uma **árvore de nós**3. Cada tag HTML, como `<p>`, `<div>` ou `<img>`, se torna um **nó de elemento**. Já o texto dentro dessas tags vira um **nó de texto**.
+O JavaScript acessa essa árvore usando o objeto global `document.` Você pode navegar na árvore de nós usando propriedades como`parentNode` e `children`, ou selecionar elementos diretamente usando métodos como `querySelector`. Quando você altera a árvore, seja adicionando, removendo ou modificando nós, o navegador renderiza as mudanças em tempo real sem precisar recarregar a página.

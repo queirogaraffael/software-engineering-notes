@@ -1,0 +1,14 @@
+- Usa KMS
+O **AWS Secrets Manager** é uma ferramenta da Amazon Web Services (AWS) que ajuda a **armazenar e gerenciar informações sensíveis**, como senhas, chaves de API e outros segredos que sua aplicação precisa para funcionar, mas que não devem ser expostos em lugares inseguros, como no código-fonte ou em arquivos de configuração.
+### Imagina o seguinte:
+Quando você cria um aplicativo ou sistema, ele frequentemente precisa se conectar a outros serviços, como um banco de dados ou um serviço de pagamento. Para isso, ele precisa de informações sensíveis, como uma **senha de banco de dados** ou uma **chave de API** para acessar esses serviços.
+Se você deixasse essas informações no código-fonte ou em arquivos visíveis, qualquer pessoa que tivesse acesso ao código poderia ver essas senhas ou chaves e usar isso de forma indevida. Isso é um **risco de segurança**.
+### Como o AWS Secrets Manager resolve esse problema?
+1. **Armazena as informações sensíveis de forma segura**: O AWS Secrets Manager guarda essas senhas e chaves em um local seguro e criptografado, ou seja, mesmo que alguém consiga acessar o sistema onde as informações estão, elas estarão protegidas e ilegíveis sem a chave correta.
+2. **Acesso controlado e seguro**: A aplicação ou os sistemas que precisam acessar esses segredos podem fazer isso de maneira programática e segura. Por exemplo, sua aplicação pode pedir ao Secrets Manager para recuperar a senha do banco de dados, mas isso é feito de forma controlada, sem que a senha precise estar diretamente no código.
+3. **Rotação automática de segredos**: O AWS Secrets Manager também permite que você **mude suas senhas e chaves automaticamente** de tempos em tempos, sem a necessidade de fazer isso manualmente. Isso aumenta a segurança, pois as credenciais são trocadas periodicamente, reduzindo o risco de vazamento.
+### Exemplo prático:
+Imagina que você tem um aplicativo de e-commerce e ele precisa se conectar a um banco de dados. O banco de dados tem um **usuário** e uma **senha** para acesso. Em vez de deixar essas credenciais dentro do código do seu aplicativo (onde alguém poderia ver e roubar), você armazena o **usuário e a senha** no AWS Secrets Manager.
+Quando o aplicativo precisar acessar o banco de dados, ele vai **pedir ao AWS Secrets Manager** para fornecer a senha de maneira segura. O Secrets Manager então vai devolver essa senha, de forma que a aplicação possa usá-la, mas sem que ela esteja exposta no código.
+### Em resumo:
+O **AWS Secrets Manager** é como um **cofre digital** para guardar senhas e outras informações sensíveis. Ele garante que essas informações sejam armazenadas de forma segura, acessadas de maneira controlada e protegidas contra acessos não autorizados. Isso ajuda a **proteger seus dados e a segurança da aplicação** sem complicação.

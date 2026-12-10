@@ -1,0 +1,1 @@
+O CSS (Cascading Style Sheets) é usado para estilizar elementos HTML, controlando **cores, margens, tamanhos, posicionamento**, entre outros aspectos visuais de uma página web.

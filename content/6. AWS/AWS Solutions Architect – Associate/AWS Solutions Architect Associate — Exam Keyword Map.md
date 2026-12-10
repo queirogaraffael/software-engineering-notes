@@ -1,0 +1,66 @@
+**Domínio 1: Projetar Arquiteturas Seguras**
+- Identidade/acesso, funções, permissões → **IAM**
+- Governança multi-conta, políticas centralizadas → **AWS Organizations**, **AWS Control Tower**
+- Acesso federado, single sign-on → **IAM Identity Center (SSO)**
+- Segredos/credenciais, rotação → **Secrets Manager**
+- Valores de configuração, parâmetros → **Systems Manager Parameter Store**
+- Chaves de criptografia, gerenciamento de chaves → **KMS**
+- Proteção contra DDoS → **AWS Shield**
+- Firewall de aplicação web, SQL injection, XSS → **WAF**
+- Filtragem de tráfego de rede (stateless) → **Network ACLs**
+- Firewall no nível da instância (stateful) → **Security Groups**
+- Conectividade privada a serviços AWS sem internet → **VPC Endpoints (Interface/Gateway)**
+- Trilha de auditoria, log de chamadas de API → **CloudTrail**
+- Regras de compliance, rastreamento de configuração de recursos → **AWS Config**
+- Centralização de descobertas de segurança → **Security Hub**
+- Detecção de ameaças, comportamento anômalo → **GuardDuty**
+- Classificação de dados, descoberta de PII → **Macie**
+**Domínio 2: Projetar Arquiteturas Resilientes**
+- Desacoplamento, fila de mensagens, ponto a ponto → **SQS**
+- Pub/sub, fan-out → **SNS**
+- Orquestração/fluxos de trabalho orientados a eventos → **Step Functions**, **EventBridge**
+- Microsserviços fracamente acoplados, broker de mensagens (compatível com RabbitMQ/ActiveMQ) → **Amazon MQ**
+- Cache, armazenamento de sessão, latência sub-milissegundo → **ElastiCache**
+- Entrega de conteúdo, cache em edge → **CloudFront**
+- Multi-AZ, failover automático (banco relacional) → **RDS Multi-AZ**
+- Réplicas de leitura, escalonamento de leitura → **RDS Read Replicas** / **Aurora Replicas**
+- Banco de dados global, escritas multi-região → **Aurora Global Database**
+- NoSQL serverless de chave-valor, latência de milissegundos únicos → **DynamoDB**
+- Tabelas globais do DynamoDB → multi-região ativo-ativo
+- Backup e restauração entre contas/regiões → **AWS Backup**
+- Recuperação de desastres, replicação de cargas on-premises/VMware → **AWS Elastic Disaster Recovery**
+- Compartilhamento de arquivos (NFS/SMB), migração de armazenamento → **FSx**, **Storage Gateway**
+**Domínio 3: Projetar Arquiteturas de Alto Desempenho**
+- Escalonamento automático de computação → **EC2 Auto Scaling**
+- Distribuição de tráfego (Camada 7) → **Application Load Balancer**
+- Distribuição de tráfego (Camada 4, alto desempenho) → **Network Load Balancer**
+- Armazenamento de objetos, hospedagem de site estático → **S3**
+- Transições de classe de armazenamento, camadas de custo → **S3 Lifecycle Policies**, **S3 Intelligent-Tiering**
+- Armazenamento em bloco para EC2 → **EBS**
+- Armazenamento de arquivos compartilhado (Linux, POSIX) → **EFS**
+- Sistema de arquivos paralelo de alto throughput/baixa latência (HPC) → **FSx for Lustre**
+- Data warehousing, OLAP → **Redshift**
+- Processamento de big data, Hadoop/Spark → **EMR**
+- Busca e análise → **OpenSearch Service**
+- Roteamento global de baixa latência, health checks, failover → **Route 53**
+- Aceleração de rede global → **Global Accelerator**
+- Computação serverless → **Lambda**
+- Orquestração de containers → **ECS**, **EKS**
+- Containers serverless → **Fargate**
+**Domínio 4: Projetar Arquiteturas Otimizadas em Custo**
+- Preço spot, cargas de trabalho interrompíveis → **EC2 Spot Instances**
+- Descontos por compromisso de longo prazo → **Reserved Instances**, **Savings Plans**
+- Visibilidade de custos, orçamento, alertas → **AWS Budgets**, **Cost Explorer**
+- Recomendações de dimensionamento adequado → **Compute Optimizer**, **Trusted Advisor**
+- Conectividade híbrida (custo-eficiente) → **Site-to-Site VPN**
+- Conectividade híbrida (dedicada, baixa latência) → **Direct Connect**
+- Migração de dados (grande escala, offline) → **Snowball / Snowball Edge**
+- Migração de dados (online, automatizada) → **DataSync**
+**Palavras-chave transversais**
+- Infraestrutura como código → **CloudFormation**
+- Monitoramento, métricas, alarmes → **CloudWatch**
+- Gerenciamento de API, throttling, versionamento → **API Gateway**
+- Rede privada isolada → **VPC**
+- Hub de conectividade entre VPCs/on-premises → **Transit Gateway**
+- Link privado entre VPCs (sem complexidade de peering) → **PrivateLink**
+Uma observação sobre precisão: essa lista reflete o blueprint do SAA-C03 conforme comumente ensinado; os pesos exatos dos domínios e quaisquer serviços recém-adicionados (a AWS atualiza periodicamente o conteúdo da prova) devem ser verificados no PDF oficial do exam guide da AWS antes de finalizar seu plano de estudos, já que fontes de terceiros podem estar atrasadas em relação às atualizações oficiais.

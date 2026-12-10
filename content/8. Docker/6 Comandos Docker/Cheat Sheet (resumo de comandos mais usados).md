@@ -1,0 +1,2 @@
+- Resumo rápido dos comandos essenciais
+- Atalhos úteis e boas práticas

@@ -1,0 +1,34 @@
+Em redes onde o meio de transmissão é compartilhado por múltiplos dispositivos (como em uma rede de barramento ou em redes sem fio), surge um desafio fundamental: como garantir que apenas um dispositivo transmita de cada vez? Se duas ou mais máquinas tentarem transmitir dados simultaneamente no mesmo meio, ocorrerá um **conflito, conhecido como colisão**. Colisões corrompem os dados e exigem que as transmissões sejam refeitas, diminuindo o desempenho geral da rede.
+Para gerenciar esse problema, são utilizados protocolos de **Controle de Acesso ao Meio (MAC - Medium Access Control)**. Dois dos mais importantes e amplamente utilizados são o CSMA/CD e o CSMA/CA.
+### O Problema da Colisão
+Quando o meio de transmissão é compartilhado (como o cabo em uma rede de barramento ou o ar em uma rede Wi-Fi), a transmissão simultânea de dados por duas máquinas gera interferência, resultando na perda ou corrupção de ambos os sinais. Isso é a **colisão**.
+- **Impacto no Desempenho:** Quanto mais máquinas conectadas ao mesmo segmento de rede (ou barramento compartilhado) e quanto mais intenso o tráfego, maior a probabilidade de colisões, o que leva a uma redução significativa do desempenho da rede.
+### CSMA/CD (Carrier-Sense Multiple Access with Collision Detection)
+**CSMA/CD** significa **Acesso Múltiplo por Detecção de Portadora com Detecção de Colisão**. É o método de acesso ao meio padrão **usado em redes Ethernet** (especialmente em segmentos Half-duplex, como as antigas topologias de barramento e hubs).
+- **Princípios de Funcionamento:**
+	1. **Carrier Sense (Detecção de Portadora):** Antes de transmitir, uma máquina "escuta" o meio para verificar se ele está livre (se há alguma "portadora" ou sinal sendo transmitido). Se o meio estiver ocupado, a máquina espera um tempo aleatório antes de tentar novamente.
+	2. **Multiple Access (Acesso Múltiplo):** Uma vez que o meio esteja livre, qualquer máquina pode tentar transmitir.
+	3. **Collision Detection (Detecção de Colisão):** Durante a transmissão, a máquina continua "escutando" o meio para verificar se sua própria transmissão está sendo interferida por outra.
+		- **Não evita a colisão:** O CSMA/CD **não evita a colisão**. A colisão ainda pode ocorrer se duas máquinas "ouvirem" o meio livre ao mesmo tempo e começarem a transmitir quase simultaneamente.
+		- **Reação à Colisão:** Quando uma colisão é detectada, a máquina para imediatamente a transmissão.
+		- **Algoritmo de Retransmissão:** Após a detecção da colisão, a máquina cancela a transmissão, envia um "sinal de congestionamento" (jam signal) para garantir que todas as outras máquinas no segmento saibam que ocorreu uma colisão. Em seguida, espera um **período aleatório de tempo** (usando um algoritmo conhecido como _backoff exponencial binário_) antes de tentar transmitir os dados novamente. Esse período de espera é muito curto, na ordem de frações de segundo, para que as transmissões ocorram muito rapidamente e o impacto seja minimizado.
+- **Contexto de Uso:** Foi o sistema utilizado principalmente em redes Ethernet com topologia linear (barramento) e com o uso de hubs.
+	- **Limitação:** O CSMA/CD é eficaz em segmentos onde o tempo de propagação do sinal é curto e todos os dispositivos podem detectar uma colisão em tempo hábil. Em redes grandes ou de longa distância, isso se torna um problema.
+	- **Evolução:** Em redes Ethernet modernas que utilizam topologia em estrela com switches, o problema de colisões é drasticamente reduzido porque os switches segmentam a rede, criando domínios de colisão menores ou eliminando-os completamente (em modo Full-duplex).
+### CSMA/CA (Carrier-Sense Multiple Access with Collision Avoidance)
+**CSMA/CA** significa **Acesso Múltiplo por Detecção de Portadora com Evasão de Colisão**. É o método de acesso ao meio padrão **usado em redes Wi-Fi**.
+- **Princípios de Funcionamento:**
+	1. **Carrier Sense (Detecção de Portadora):** Assim como no CSMA/CD, uma máquina "escuta" o meio (o ar, no caso) para verificar se ele está livre antes de transmitir.
+	2. **Multiple Access (Acesso Múltiplo):** Se o meio estiver livre, a máquina pode tentar transmitir.
+	3. **Collision Avoidance (Evasão de Colisão):** A principal diferença é que o CSMA/CA **tenta evitar a colisão** antes que ela ocorra, pois a detecção de colisão no ar é muito mais difícil e menos eficiente do que em um cabo.
+		- **Mecanismo de Evasão:**
+			- Quando o meio está livre, a máquina espera um período de tempo curto e aleatório (DIFS - Distributed Interframe Space).
+			- Se o meio ainda estiver livre, ela começa a transmitir.
+			- Para aumentar a chance de evitar colisões, frequentemente é usado um mecanismo adicional chamado **RTS/CTS (Request to Send/Clear to Send)**. Uma máquina envia um RTS ao ponto de acesso, que responde com um CTS. Somente após receber o CTS, a máquina transmite os dados. Isso "reserva" o meio e informa outras máquinas para não transmitirem.
+			- **Confirmação (ACK):** Após a transmissão, o receptor envia um ACK (Acknowledgement) para confirmar que recebeu os dados corretamente. Se o ACK não for recebido, a máquina assume que houve uma colisão (ou outra falha) e tenta retransmitir.
+- **Por que CSMA/CA no Wi-Fi?**
+	- **Problema do Nó Oculto:** Em redes sem fio, nem todas as estações podem "ouvir" umas às outras (devido a obstáculos, distância, etc.), mesmo que todas possam "ouvir" o ponto de acesso. Isso é o problema do nó oculto. Uma máquina pode estar transmitindo pensando que o meio está livre, enquanto outra máquina oculta também está transmitindo, causando uma colisão que a primeira não consegue detectar.
+	- **Detecção de Colisão Difícil:** A detecção de colisão é inerentemente mais difícil em um meio sem fio. Seria necessário um hardware muito mais complexo e caro para escutar e transmitir ao mesmo tempo no ar, e as colisões podem não ser detectáveis em todas as situações (por exemplo, se o transmissor e o receptor estiverem fora do alcance um do outro).
+### Conclusão e Evolução da Topologia
+A escolha entre CSMA/CD e CSMA/CA é determinada pela natureza do meio de transmissão. Enquanto o CSMA/CD é eficaz para detectar colisões em meios com fio (onde as colisões são "barulhos" elétricos detectáveis), o CSMA/CA é mais adequado para meios sem fio (onde a detecção é difícil, e a prevenção é prioritária).
+A arquitetura Ethernet, que utiliza CSMA/CD (em seus modos Half-duplex), é a mais utilizada em redes locais (LAN) e de campo (CAN). A evolução das topologias, da linear (barramento) para a **estrela** (com switches), foi crucial para minimizar as colisões em redes cabeadas. Na topologia em estrela, os switches criam **vários segmentos de colisão separados**, onde cada porta do switch é essencialmente seu próprio domínio de colisão (ou sem colisões em modo Full-duplex), reduzindo drasticamente o problema de colisões e melhorando o desempenho da rede.

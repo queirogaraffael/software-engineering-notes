@@ -1,0 +1,2 @@
+- Configurar repositórios privados
+- Autenticar em repositórios (`docker login`)

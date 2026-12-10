@@ -1,0 +1,5 @@
+[[Os 6 pilares do AWS Well-Architected Framework]]
+[[AWS Cloud Adoption Framework(CAF)]]
+[[AWS EcoSystem]]
+[[AWS IQ]]
+[[AWS Serviços Gerenciados]]

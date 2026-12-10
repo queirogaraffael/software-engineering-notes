@@ -1,0 +1,6 @@
+[[Pilar 1 - Excelencia Operacional]]
+[[Pilar 2 - Segurança]]
+[[Pilar 3 - Confiabilidade]]
+[[Pilar 4 - Eficiência de Desempenho]]
+[[Pilar 5 - Otimização de custos]]
+[[Pilar 6 - Sustentabilidade]]

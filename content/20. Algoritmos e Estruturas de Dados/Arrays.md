@@ -1,0 +1,7 @@
+[[Introdução do módulo de exercícios de arrays]]
+[[Two Pointer]]
+[[Sliding Window]]
+[[Binary Search]]
+[[Exponential Search]]
+[[Problema com HashMap]]
+[[Resolver problema de HashMap]]

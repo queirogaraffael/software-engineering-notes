@@ -1,0 +1,5 @@
+[[1. Engenharia de Software/6. AWS/AWS Solutions Architect – Associate/AWS VPC/AWS VPC|AWS VPC]]
+[[Diferença entre Stateful x Stateless]]
+[[AWS VPN via Cliente]]
+[[AWS VPN utilizando Site-to-Site]]
+[[1. Engenharia de Software/6. AWS/AWS Solutions Architect – Associate/AWS VPC/Segurança|Segurança]]

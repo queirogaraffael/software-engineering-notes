@@ -1,0 +1,8 @@
+[[Implementação Linked Lists]]
+[[Implemente uma linked list]]
+[[Inverter uma linked list]]
+[[Inverter uma linked list 1]]
+[[Encontrar o meio de uma linked list]]
+[[Encontrar o meio de uma linked list 1]]
+[[Encontrar ciclos na linked list]]
+[[Mergear duas listas ordenadas]]

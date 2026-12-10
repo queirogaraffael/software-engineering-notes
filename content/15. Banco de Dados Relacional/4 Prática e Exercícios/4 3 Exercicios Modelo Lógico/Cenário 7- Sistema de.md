@@ -1,0 +1,2 @@
+Um sistema de delivery de comida para restaurantes locais.
+O sistema permite que os clientes façam pedidos online, visualizem o cardápio dos restaurantes parceiros, acompanhem o status dos pedidos e avaliem a experiência de entrega.

@@ -1,0 +1,2 @@
+- Limpeza de recursos (`docker system prune`, `docker container prune`, etc.)
+- Estatísticas do sistema (`docker system df`)

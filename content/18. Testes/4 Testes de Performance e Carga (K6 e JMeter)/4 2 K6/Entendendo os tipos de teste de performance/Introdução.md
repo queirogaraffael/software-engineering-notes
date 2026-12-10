@@ -1,0 +1,2 @@
+![[1. Engenharia de Software/attachments/8d727fe3-52f1-435b-98a5-3f998bb03f79/Attachments/image.png|image.png]]
+Um teste que foi escrito em K6 poderá realizar diferentes tipos de testes, o que muda é a configuração da carga de trabalho.

@@ -1,0 +1,8 @@
+[[Criando e configurando conta Autho]]
+[[Autenticando o usuário no frontend com a plataforma Autho]]
+[[Subindo o Redis e configurando a aplicação para cache]]
+[[Testando Spring Boot com Redis como cache]]
+[[Criação do provedor de chaves]]
+[[Verificando JWT com chave pública e analisando sua validade]]
+[[Criando tickets que autorizam conexões WebSocket]]
+[[Protegendo conexões WebSocket com tickets]]

@@ -1,0 +1,8 @@
+[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Binários/Intro|Intro]]
+[[Left e right shift]]
+[[AND, OR, NOT, XOR]]
+[[Cola bitwise operators]]
+[[Problema de LeetCode com XOR]]
+[[Problema de LeetCode com e &]]
+[[Problema bitwise 1]]
+[[Problema bitwise 2]]

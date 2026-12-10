@@ -1,0 +1,1 @@
+- É o cérebro do GuardDuty

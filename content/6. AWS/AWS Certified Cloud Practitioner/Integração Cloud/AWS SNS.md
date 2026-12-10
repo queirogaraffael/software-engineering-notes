@@ -1,0 +1,11 @@
+![[1. Engenharia de Software/attachments/a56d63c1-1912-4d11-86a2-c7ec294276dc/Attachments/Untitled.png|Untitled.png]]
+AWS SNS (Amazon Simple Notification Service) é um serviço de notificação totalmente gerenciado da Amazon Web Services (AWS). Ele facilita o envio de notificações a partir de aplicações para uma grande quantidade de destinatários ou serviços de forma rápida e eficiente.
+Aqui estão algumas características e benefícios do AWS SNS:
+1. **Publicação/Subscrição:** SNS segue o modelo de publicação/subscrição (pub/sub), onde as mensagens são publicadas em "tópicos". Os assinantes podem se inscrever nesses tópicos para receber as mensagens publicadas.
+2. **Vários Protocolos de Entrega:** SNS suporta vários protocolos de entrega, incluindo HTTP/HTTPS, email, SMS, e AWS Lambda. Isso permite que as mensagens sejam entregues a uma ampla variedade de dispositivos e sistemas.
+3. **Alta Disponibilidade e Escalabilidade:** SNS é projetado para ser altamente disponível e escalável, capaz de lidar com grandes volumes de mensagens e destinatários.
+4. **Integração com Outros Serviços AWS:** SNS pode ser facilmente integrado com outros serviços AWS, como S3, Lambda, SQS e CloudWatch, facilitando a criação de arquiteturas de microserviços e sistemas distribuídos.
+5. **Notificações Móveis:** SNS também suporta notificações móveis através de push notifications para dispositivos iOS, Android, e Amazon, o que é útil para enviar mensagens diretamente para aplicativos móveis.
+6. **Filtragem de Mensagens:** SNS permite a criação de regras de filtragem para que apenas certas mensagens sejam enviadas para determinados assinantes, com base em atributos de mensagem.
+7. **Segurança:** Oferece integração com o AWS Identity and Access Management (IAM) para controle de acesso e suporte para criptografia de mensagens em trânsito.
+AWS SNS é útil em casos de uso onde você precisa notificar ou distribuir mensagens para muitos destinatários ou sistemas diferentes de maneira rápida e eficiente, como notificações de alerta, atualizações de status de aplicativos, ou integração de sistemas.

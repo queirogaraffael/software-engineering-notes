@@ -1,0 +1,5 @@
+[[AWS Control Tower]]
+[[AWS Resource Access Manager(AWS RAM)]]
+[[AWS Service Catalog]]
+[[AWS Trusted Advisor]]
+[[Planos de suporte]]

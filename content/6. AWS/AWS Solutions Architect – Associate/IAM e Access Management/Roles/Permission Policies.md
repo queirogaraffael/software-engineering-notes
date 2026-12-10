@@ -1,0 +1,2 @@
+[[Managed (AWS - Customer)]]
+[[Inline]]

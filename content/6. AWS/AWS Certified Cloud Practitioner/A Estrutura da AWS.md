@@ -1,0 +1,5 @@
+![[1. Engenharia de Software/attachments/dc07ad4b-f273-4e7d-8767-616f4135484e/Attachments/Untitled.png|Untitled.png]]
+[[Infraestrutura Global da AWS]]
+[[AWS Share Responsability Model]]
+[[Infra Global - resumo]]
+[[Share Model - resumo]]

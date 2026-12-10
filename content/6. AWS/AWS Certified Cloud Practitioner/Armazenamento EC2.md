@@ -1,0 +1,7 @@
+[[Sobre o EBS]]
+[[Valores e tipos de EBS]]
+[[Criando discos EBS]]
+[[Criando um snapshot]]
+[[Criando uma imagem AMI customizada]]
+[[Sobre EFS(linux)]]
+[[Sobre o FSx(windows)]]
