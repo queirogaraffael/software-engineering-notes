@@ -1,5 +1,5 @@
 ---
-title: Software Engineering
+title: Engenharia de Software
 ---
 
 **🇧🇷 Português** | [🇺🇸 English](en/) | [🇩🇪 Deutsch](de/)

@@ -1,5 +1,5 @@
 ---
-title: Deutsch
+title: Softwaretechnik
 ---
 
 [🇧🇷 Português](../) | [🇺🇸 English](../en/) | **🇩🇪 Deutsch**
