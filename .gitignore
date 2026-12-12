@@ -9,7 +9,7 @@ private/
 replit.nix
 
 # Área de staging local (Obsidian) — não publicar no site nem no GitHub
-2. Estudos atuais/
+Estudos atuais/
 
 # Estado volátil do Obsidian (evita diffs desnecessários)
 .obsidian/workspace.json
