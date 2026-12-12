@@ -14,3 +14,4 @@ Estudos atuais/
 # Estado volátil do Obsidian (evita diffs desnecessários)
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.obsidian/core-plugins.json
