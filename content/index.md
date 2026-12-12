@@ -2,9 +2,13 @@
 title: Engenharia de Software
 ---
 
-Olá, sou **Raffael Queiroga**, engenheiro de software focado em backend, arquitetura e cloud.
-
-Este é meu repositório público de estudos e prática: aqui documento decisões arquiteturais (ADRs), incidentes reais de produção (*From the Trenches*) e notas técnicas sobre Java, Spring, AWS e System Design.
+<div class="profile-hero">
+  <img src="Attachments/raffael-perfil.jpg" alt="Raffael Queiroga" class="profile-avatar" />
+  <div class="profile-intro">
+    <p>Olá, sou <strong>Raffael Queiroga</strong>, engenheiro de software focado em backend, arquitetura e cloud.</p>
+    <p>Este é meu repositório público de estudos e prática: aqui documento decisões arquiteturais (ADRs), incidentes reais de produção (<em>From the Trenches</em>) e notas técnicas sobre Java, Spring, AWS e System Design.</p>
+  </div>
+</div>
 
 ## Links
 
