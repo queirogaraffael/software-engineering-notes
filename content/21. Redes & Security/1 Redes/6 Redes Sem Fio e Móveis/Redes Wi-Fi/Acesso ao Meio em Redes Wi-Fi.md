@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/bf1500d6-c2ca-4e42-b8c9-99d39428256d/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/ca616807-8bf6-4d2b-aa69-f7d578fa31a1/Attachments/image.png|image.png]]
+![[Attachments/bf1500d6-c2ca-4e42-b8c9-99d39428256d/Attachments/image.png|image.png]]
+![[Attachments/ca616807-8bf6-4d2b-aa69-f7d578fa31a1/Attachments/image.png|image.png]]
 Em qualquer rede, seja com ou sem fio, é preciso haver um método para organizar quem "fala" e quando, a fim de evitar o caos. Esse método é chamado de controle de acesso ao meio. Em redes Wi-Fi, o meio de transmissão — as ondas de rádio — é compartilhado por todos os dispositivos conectados, o que torna esse controle especialmente importante.
 ## A Diferença Fundamental: Ethernet vs. Wi-Fi
 Para entender como o Wi-Fi gerencia o acesso, é útil compará-lo com a tecnologia de rede cabeada, a Ethernet.

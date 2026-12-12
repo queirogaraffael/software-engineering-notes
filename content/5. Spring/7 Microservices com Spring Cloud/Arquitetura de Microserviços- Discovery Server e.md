@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/b5e4c40b-1aab-4c7b-bfd3-8111de298206/Attachments/image.png|image.png]]
+![[Attachments/b5e4c40b-1aab-4c7b-bfd3-8111de298206/Attachments/image.png|image.png]]
 Esta arquitetura é um padrão comum em sistemas de microserviços, projetado para resolver problemas de **escalabilidade, resiliência e complexidade**. Ela garante que as múltiplas instâncias de um serviço possam ser gerenciadas de forma eficiente, enquanto a comunicação externa permanece simples.
 ---
 ### O Papel de Cada Componente

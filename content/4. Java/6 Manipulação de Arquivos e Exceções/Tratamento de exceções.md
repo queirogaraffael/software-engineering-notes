@@ -7,7 +7,7 @@
 - Quando lançada, uma exceção é propagada na pilha de chamadas de métodos em execução, até que seja capturada (tratada) ou o programa seja encerrado.
 ## Hierarquia de exceções do Java
 https://docs.oracle.com/javase/10/docs/api/java/lang/package-tree.html
-![[1. Engenharia de Software/attachments/308e1fe0-ba71-42b8-97e4-f2b46866b40f/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/308e1fe0-ba71-42b8-97e4-f2b46866b40f/Attachments/Untitled.png|Untitled.png]]
 ## Por que exceções?
 - O modelo de tratamento de exceções permite que erros sejam tratados de forma consistente e flexível, usando boas práticas.
 - Vantagens:  
@@ -54,7 +54,7 @@ catch (ExceptionType e) {
 catch (ExceptionType e) {
 }
 ```
-![[1. Engenharia de Software/attachments/f1356f73-a2c7-40b2-a60f-8e0cf54c1bc1/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f1356f73-a2c7-40b2-a60f-8e0cf54c1bc1/Attachments/Untitled.png|Untitled.png]]
 # Bloco finally
 - É um bloco que contém código a ser executado independentemente de ter  
 	ocorrido ou não uma exceção.
@@ -92,7 +92,7 @@ public class Program {
 }
 ```
 # Criando exceções personalizadas
-![[1. Engenharia de Software/attachments/f60df267-a9ff-4b0c-9b28-33b7f959cc82/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f60df267-a9ff-4b0c-9b28-33b7f959cc82/Attachments/Untitled.png|Untitled.png]]
 ```java
 	public Reservation(Integer roomNumber, Date checkIn, Date checkOut) {
 		if (!checkOut.after(checkIn)) {
@@ -125,7 +125,7 @@ public class DomainException extends RuntimeException {
 	}
 }
 ```
-![[1. Engenharia de Software/attachments/630c2eb9-f01c-4837-bd95-2467101d8e2b/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/630c2eb9-f01c-4837-bd95-2467101d8e2b/Attachments/Untitled.png|Untitled.png]]
 # Resumo da aula
 - Cláusula throws: propaga a exceção ao invés de trata-la
 - Cláusula throw: lança a exceção / "corta" o método

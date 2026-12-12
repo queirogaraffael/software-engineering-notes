@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/28fef0aa-d726-48e5-b02d-86c634ffdc7b/Attachments/image.png|image.png]]
+![[Attachments/28fef0aa-d726-48e5-b02d-86c634ffdc7b/Attachments/image.png|image.png]]
 A Camada de Link de Dados, ou Camada 2 do modelo OSI, é responsável por permitir a conexão entre máquinas que estão localizadas na mesma rede local. Equipamentos como os **switches** operam nesta camada.
 ---
 ### **Unidade de Dados (PDU): Quadro e Célula**

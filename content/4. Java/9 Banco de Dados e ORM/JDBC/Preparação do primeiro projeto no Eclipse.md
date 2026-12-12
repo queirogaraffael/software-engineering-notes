@@ -16,7 +16,7 @@
 - No pacote "db", criar uma classe DB com métodos estáticos auxiliares
 	- Obter e fechar uma conexão com o banco
   
-![[1. Engenharia de Software/attachments/1426f55d-02c0-495d-bd79-d783a9206a8c/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/1426f55d-02c0-495d-bd79-d783a9206a8c/Attachments/Untitled.png|Untitled.png]]
 # Classe DB
 ```java
 public class DB {

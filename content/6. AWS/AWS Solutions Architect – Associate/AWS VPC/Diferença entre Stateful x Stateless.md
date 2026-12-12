@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/64aaa3d9-16fb-4001-8adb-0f0c13678852/Attachments/Screenshot_from_2026-01-17_15-23-24.png]]
+![[Attachments/64aaa3d9-16fb-4001-8adb-0f0c13678852/Attachments/Screenshot_from_2026-01-17_15-23-24.png]]
 No contexto de redes e segurança (como Firewalls e NACLs), a distinção entre **Stateful** (Com Estado) e **Stateless** (Sem Estado) define como o tráfego de retorno é tratado e como as regras de segurança são aplicadas.
 ---
 ## Conceitos Fundamentais

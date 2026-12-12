@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/5c3a0e24-4f82-4890-a387-42d00e6b124f/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/5c3a0e24-4f82-4890-a387-42d00e6b124f/Attachments/Untitled.png|Untitled.png]]
 Amazon Glue é um serviço de ETL (Extração, Transformação e Carregamento) totalmente gerenciado pela Amazon Web Services (AWS). Ele é projetado para ajudar a preparar e carregar dados para análise, oferecendo uma plataforma fácil de usar para catalogar, limpar, enriquecer e mover dados entre diferentes fontes de dados e destinos.
 ### Características do Amazon Glue
 1. **Catálogo de Dados**:

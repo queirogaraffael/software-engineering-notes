@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/43d46130-d025-4a25-b545-f4f770a1f6d7/Attachments/image.png|image.png]]
+![[Attachments/43d46130-d025-4a25-b545-f4f770a1f6d7/Attachments/image.png|image.png]]
 Com certeza! Aqui está o documento focado no **Processo de Desencapsulamento**, que explica como os dados são processados nas camadas da pilha TCP/IP (ou Modelo OSI) ao chegarem ao destino.
 ---
 # O Processo de Desencapsulamento

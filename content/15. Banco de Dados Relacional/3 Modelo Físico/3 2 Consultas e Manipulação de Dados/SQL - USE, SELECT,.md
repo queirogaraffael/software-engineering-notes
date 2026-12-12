@@ -3,7 +3,7 @@
 - ForeignKey - Liga a outra tabela
 - Aspas duplas para colunas e aspas simples para strings
   
-![[1. Engenharia de Software/attachments/edb3a115-950c-4e38-a21a-d63723fb46e9/Attachments/IMG_3847.jpeg]]
+![[Attachments/edb3a115-950c-4e38-a21a-d63723fb46e9/Attachments/IMG_3847.jpeg]]
   
 ### USE, SELECT, WHERE, ORDER BY
 ```sql

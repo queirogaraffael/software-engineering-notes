@@ -19,5 +19,5 @@
 [[SQS]]
 [[Lambda]]
 [[CloudWatch]]
-[[1. Engenharia de Software/6. AWS/DynamoDB|DynamoDB]]
-[[1. Engenharia de Software/6. AWS/WAF|WAF]]
+[[6. AWS/DynamoDB|DynamoDB]]
+[[6. AWS/WAF|WAF]]

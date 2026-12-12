@@ -30,18 +30,18 @@ y = new Triangle();
   
 # Instanciação
   
-![[1. Engenharia de Software/attachments/89670540-f2ad-4f81-801f-40785599e316/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/89670540-f2ad-4f81-801f-40785599e316/Attachments/Untitled.png|Untitled.png]]
   
 - Classe: é a definição do tipo
 - Objetos: são instâncias da classe
   
 # Criando um método para obtermos os benefícios de reaproveitamento e delegação
   
-![[1. Engenharia de Software/attachments/253ecb19-0c00-44cd-864f-e1349bc88d05/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/253ecb19-0c00-44cd-864f-e1349bc88d05/Attachments/Untitled.png|Untitled.png]]
   
 - Parâmetros do método.
   
-![[1. Engenharia de Software/attachments/619dc196-dbfa-49b2-9c5f-7827cca1cad9/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/619dc196-dbfa-49b2-9c5f-7827cca1cad9/Attachments/Untitled.png|Untitled.png]]
   
 # Object e toString
   
@@ -68,7 +68,7 @@ return name
   
 membros = atributos e métodos
   
-![[1. Engenharia de Software/attachments/3c30b4f4-7790-47ec-81ce-9973764ca5f3/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3c30b4f4-7790-47ec-81ce-9973764ca5f3/Attachments/Untitled.png|Untitled.png]]
   
 ```java
 public static final double PI = 3.14159;

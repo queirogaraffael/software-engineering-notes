@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/3de5e2c5-c431-4ccb-b653-ab1e6925ad59/Attachments/image.png|image.png]]
+![[Attachments/3de5e2c5-c431-4ccb-b653-ab1e6925ad59/Attachments/image.png|image.png]]
 A conversão entre hexadecimal e binário é uma das mais diretas e frequentemente utilizadas em computação e redes. Isso se deve à relação matemática perfeita entre as duas bases: cada dígito hexadecimal corresponde exatamente a um grupo de quatro bits binários (também conhecido como _nibble_). Essa correspondência facilita a representação compacta de longas cadeias binárias.
 ### O Princípio da Conversão
 A base da conversão de hexadecimal para binário reside na equivalência direta de cada dígito hexadecimal a quatro bits binários.

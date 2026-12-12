@@ -1,5 +1,5 @@
 [[Java Multithread- Programação Paralela e Concorrente]]
-[[1. Engenharia de Software/4. Java/8 Programação Concorrente e Funcional/Paralelismo Concorrência/Introdução Geral|Introdução Geral]]
+[[4. Java/8 Programação Concorrente e Funcional/Paralelismo Concorrência/Introdução Geral|Introdução Geral]]
 [[Runnable X Thread]]
 [[Introdução à Concorrência e Threads em Java]]
 [[Gerenciamento de Concorrência com Synchronized]]
@@ -16,6 +16,6 @@
 [[Outras opções de Concorrência]]
 [[Framework Fork-Join]]
 [[Spring- Tarefas Agendadas e Processamento em Lote]]
-[[1. Engenharia de Software/4. Java/8 Programação Concorrente e Funcional/Paralelismo Concorrência/Exercícios|Exercícios]]
+[[4. Java/8 Programação Concorrente e Funcional/Paralelismo Concorrência/Exercícios|Exercícios]]
   
 Repositório: https://github.com/queirogaraffael/java-concurrency-parallelism

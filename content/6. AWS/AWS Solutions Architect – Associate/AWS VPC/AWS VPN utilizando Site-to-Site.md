@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/f0d95203-9d26-42a5-9d32-1f7321230a0f/Attachments/Screenshot_from_2026-01-17_15-31-18.png]]
+![[Attachments/f0d95203-9d26-42a5-9d32-1f7321230a0f/Attachments/Screenshot_from_2026-01-17_15-31-18.png]]
 Diferente da VPN via cliente (User-to-Site), a **AWS Site-to-Site VPN** cria um túnel seguro e permanente conectando uma rede inteira de um datacenter ou escritório local diretamente à sua **VPC (Virtual Private Cloud)** na AWS.
 ---
 ## Arquitetura e Componentes

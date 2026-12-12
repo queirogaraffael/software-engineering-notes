@@ -5,7 +5,7 @@ Com 8 bits disponíveis:
 28=256
 Faixa: 0 a 255
 ## Pacotes de Dados e o Tamanho da Área de Dados
-![[1. Engenharia de Software/attachments/92a0c350-3111-41c1-b6ec-f246471e7613/Attachments/image.png|image.png]]
+![[Attachments/92a0c350-3111-41c1-b6ec-f246471e7613/Attachments/image.png|image.png]]
 Um pacote de dados é geralmente dividido em duas partes principais: o **Cabeçalho** e a **Área de dados**.
 O cabeçalho contém campos que fornecem informações sobre o pacote. Um desses campos importantes é o **Tamanho da área de dados**.
 ### Campo "Tamanho da área de dados"

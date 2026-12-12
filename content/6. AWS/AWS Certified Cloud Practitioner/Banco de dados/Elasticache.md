@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/c14ec907-4b38-4e1d-9304-7dc9567c1766/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/c14ec907-4b38-4e1d-9304-7dc9567c1766/Attachments/Untitled.png|Untitled.png]]
 Amazon ElastiCache é um serviço de armazenamento em cache gerenciado oferecido pela AWS (Amazon Web Services). Ele facilita a implantação, operação e escalabilidade de caches na memória na nuvem, melhorando o desempenho de aplicações ao fornecer acesso rápido a dados frequentemente consultados. ElastiCache é compatível com os mecanismos de cache de código aberto Redis e Memcached.
 ### Características do Amazon ElastiCache
 1. **Redis e Memcached**:

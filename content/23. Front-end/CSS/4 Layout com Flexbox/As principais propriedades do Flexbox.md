@@ -16,12 +16,12 @@ São regras aplicadas ao elemento que envolve os itens que você quer organizar.
     
 	- `row` → Padrão. Itens na horizontal (esquerda para direita).
     
-	![[1. Engenharia de Software/attachments/35490e72-9036-45ef-acf6-482d58b2e847/Attachments/image.png|image.png]]
+	![[Attachments/35490e72-9036-45ef-acf6-482d58b2e847/Attachments/image.png|image.png]]
     
 	- `row-reverse` → Itens na horizontal, mas invertidos (direita para esquerda).
 	- `column` → Itens na vertical (de cima para baixo).
     
-	![[1. Engenharia de Software/attachments/06c9dabc-abf5-4895-9bb3-1dd281ba903c/Attachments/image.png|image.png]]
+	![[Attachments/06c9dabc-abf5-4895-9bb3-1dd281ba903c/Attachments/image.png|image.png]]
     
 	- `column-reverse` → Itens na vertical invertidos (de baixo para cima).
 ### `**justify-content**` (Alinhamento **horizontal** ou **na direção principal**)
@@ -30,19 +30,19 @@ São regras aplicadas ao elemento que envolve os itens que você quer organizar.
     
 	- `flex-start` → Alinha no início (padrão).
     
-	![[1. Engenharia de Software/attachments/cef09c5e-afca-4261-93d7-b798a690c70b/Attachments/image.png|image.png]]
+	![[Attachments/cef09c5e-afca-4261-93d7-b798a690c70b/Attachments/image.png|image.png]]
     
 	- `flex-end` → Alinha no final.
     
-	![[1. Engenharia de Software/attachments/d7a02b23-c302-47e9-8d7c-6c9eae662313/Attachments/image.png|image.png]]
+	![[Attachments/d7a02b23-c302-47e9-8d7c-6c9eae662313/Attachments/image.png|image.png]]
     
 	- `center` → Centraliza.
     
-	![[1. Engenharia de Software/attachments/c0b0c25c-8b30-440a-a0a9-7ba19add7f66/Attachments/image.png|image.png]]
+	![[Attachments/c0b0c25c-8b30-440a-a0a9-7ba19add7f66/Attachments/image.png|image.png]]
     
 	- `space-between` → Espaço **igual entre os itens** (sem espaço nas pontas).
     
-	![[1. Engenharia de Software/attachments/e506e79b-a6da-42d5-9e52-65fa6ad4539a/Attachments/image.png|image.png]]
+	![[Attachments/e506e79b-a6da-42d5-9e52-65fa6ad4539a/Attachments/image.png|image.png]]
     
 	- `space-around` → Espaço **igual ao redor** de cada item.
 	- `space-evenly` → Espaço **totalmente igual** entre tudo.
@@ -52,15 +52,15 @@ São regras aplicadas ao elemento que envolve os itens que você quer organizar.
     
 	- `flex-start` → Topo (se for linha) / Esquerda (se for coluna).
     
-	![[1. Engenharia de Software/attachments/ba354011-bc2d-4e38-a218-bb8a04004411/Attachments/image.png|image.png]]
+	![[Attachments/ba354011-bc2d-4e38-a218-bb8a04004411/Attachments/image.png|image.png]]
     
 	- `flex-end` → Base (se for linha) / Direita (se for coluna).
     
-	![[1. Engenharia de Software/attachments/48fee7a8-53d4-48dd-9249-f7c3b6cd8648/Attachments/image.png|image.png]]
+	![[Attachments/48fee7a8-53d4-48dd-9249-f7c3b6cd8648/Attachments/image.png|image.png]]
     
 	- `center` → Centraliza.
     
-	![[1. Engenharia de Software/attachments/0d1553f4-e575-4757-b7bd-221dcafdbb75/Attachments/image.png|image.png]]
+	![[Attachments/0d1553f4-e575-4757-b7bd-221dcafdbb75/Attachments/image.png|image.png]]
     
 	- `stretch` → Estica os itens para preencher o container (padrão).
 	- `baseline` → Alinha pela base do texto.
@@ -70,16 +70,16 @@ São regras aplicadas ao elemento que envolve os itens que você quer organizar.
     
 	- `nowrap` → Padrão. Itens ficam numa só linha (podem ficar espremidos).
     
-	![[1. Engenharia de Software/attachments/2ec107a6-e133-47f9-9283-f8d629ff39bb/Attachments/image.png|image.png]]
+	![[Attachments/2ec107a6-e133-47f9-9283-f8d629ff39bb/Attachments/image.png|image.png]]
     
 	- `wrap` → Itens quebram para a próxima linha se necessário.
     
-	![[1. Engenharia de Software/attachments/c4e15759-d8b2-42ba-b0f1-41a1bc9181ad/Attachments/image.png|image.png]]
+	![[Attachments/c4e15759-d8b2-42ba-b0f1-41a1bc9181ad/Attachments/image.png|image.png]]
     
 	- `wrap-reverse` → Quebra, mas na ordem inversa.
 ### `**gap**` (Espaço entre itens)
-![[1. Engenharia de Software/attachments/6da284ab-49f1-4b08-9c9c-2f8e939e1af9/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/8ca91407-e6a1-434e-9bd7-7cdd1336801d/Attachments/image.png|image.png]]
+![[Attachments/6da284ab-49f1-4b08-9c9c-2f8e939e1af9/Attachments/image.png|image.png]]
+![[Attachments/8ca91407-e6a1-434e-9bd7-7cdd1336801d/Attachments/image.png|image.png]]
 - **O que faz:** Define um **espaço fixo** entre os itens (sem precisar de margens).
 - **Exemplo:**
     

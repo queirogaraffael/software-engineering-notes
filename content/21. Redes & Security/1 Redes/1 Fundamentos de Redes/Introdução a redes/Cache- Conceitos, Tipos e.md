@@ -1,9 +1,9 @@
-![[1. Engenharia de Software/attachments/6bf0a226-90af-49eb-9a6e-dd81cf5fc64c/Attachments/Screenshot_2025-05-20_122321.png]]
-![[1. Engenharia de Software/attachments/d43ade5a-7971-4b53-aca8-48e309b9edef/Attachments/Screenshot_2025-05-20_122617.png]]
-![[1. Engenharia de Software/attachments/0a0cae23-f230-402b-b95d-88aad12e8e7b/Attachments/Screenshot_2025-05-20_122730.png]]
-![[1. Engenharia de Software/attachments/6706bfb2-d628-42b1-ad9e-7f82ed903cd8/Attachments/Screenshot_2025-05-20_123148.png]]
-![[1. Engenharia de Software/attachments/c8461722-cfad-4127-aaf2-23124814b3f9/Attachments/Screenshot_2025-05-20_125916.png]]
-![[1. Engenharia de Software/attachments/a45549d5-bdc6-4601-9031-0a8c0666483e/Attachments/Screenshot_2025-05-20_130333.png]]
+![[Attachments/6bf0a226-90af-49eb-9a6e-dd81cf5fc64c/Attachments/Screenshot_2025-05-20_122321.png]]
+![[Attachments/d43ade5a-7971-4b53-aca8-48e309b9edef/Attachments/Screenshot_2025-05-20_122617.png]]
+![[Attachments/0a0cae23-f230-402b-b95d-88aad12e8e7b/Attachments/Screenshot_2025-05-20_122730.png]]
+![[Attachments/6706bfb2-d628-42b1-ad9e-7f82ed903cd8/Attachments/Screenshot_2025-05-20_123148.png]]
+![[Attachments/c8461722-cfad-4127-aaf2-23124814b3f9/Attachments/Screenshot_2025-05-20_125916.png]]
+![[Attachments/a45549d5-bdc6-4601-9031-0a8c0666483e/Attachments/Screenshot_2025-05-20_130333.png]]
 O **cache** é um mecanismo essencial para melhorar o desempenho de sistemas, reduzir a carga em servidores e acelerar o acesso a dados. Ele armazena cópias temporárias de recursos frequentemente solicitados, evitando processamentos repetitivos. Abaixo, uma visão detalhada:
 ---
 ## **O que é Cache?**

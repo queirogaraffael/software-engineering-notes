@@ -7,8 +7,8 @@
 ## Conteúdo:
 [[Overview das estruturas de dados]]
 [[Paradigmas de Projeto de Algoritmos]]
-[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Arrays]]
-[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Linked lists]]
+[[20. Algoritmos e Estruturas de Dados/Arrays]]
+[[20. Algoritmos e Estruturas de Dados/Linked lists]]
 [[Sorting]]
 [[Binários]]
 [[Binary Trees]]

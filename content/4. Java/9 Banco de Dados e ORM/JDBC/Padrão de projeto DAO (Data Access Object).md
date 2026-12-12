@@ -5,9 +5,9 @@
 	- Pedido: PedidoDao
 - Cada DAO será definido por uma interface.
 - A injeção de dependência pode ser feita por meio do padrão de projeto Factory
-![[1. Engenharia de Software/attachments/2853c877-d4c0-49cf-971d-57aeee671109/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/2853c877-d4c0-49cf-971d-57aeee671109/Attachments/Untitled.png|Untitled.png]]
 # Na prática:
-![[1. Engenharia de Software/attachments/7fd20acd-0023-49b1-9d9d-a3d7871552ce/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/7fd20acd-0023-49b1-9d9d-a3d7871552ce/Attachments/Untitled.png|Untitled.png]]
 ### Interface MedicoDao
 ```java
 public interface MedicoDao {

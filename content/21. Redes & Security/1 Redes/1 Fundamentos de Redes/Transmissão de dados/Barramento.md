@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/bf3978c5-f0f4-41c7-99af-d176066eefc4/Attachments/Screenshot_2025-06-02_084554.png]]
+![[Attachments/bf3978c5-f0f4-41c7-99af-d176066eefc4/Attachments/Screenshot_2025-06-02_084554.png]]
 O conceito de **barramento** em redes refere-se a um meio de comunicação compartilhado onde todos os dispositivos estão conectados a um único canal de transmissão. É uma forma de comunicação multiponto, onde o sinal enviado por um dispositivo é potencialmente recebido por todos os outros dispositivos conectados ao mesmo barramento.
 ### Como Funciona o Barramento
 No modelo de barramento, há um único cabo (ou meio de transmissão) que percorre a rede, e cada dispositivo é conectado a esse cabo principal.

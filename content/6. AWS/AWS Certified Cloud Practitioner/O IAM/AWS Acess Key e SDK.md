@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/e62710ef-fa2a-4907-9910-3cfb64e402b8/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/33f69c1d-e884-4e13-bb01-89640d197264/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/e62710ef-fa2a-4907-9910-3cfb64e402b8/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/33f69c1d-e884-4e13-bb01-89640d197264/Attachments/Untitled.png|Untitled.png]]
 A AWS Access Key e o AWS SDK são componentes importantes para interagir com os serviços da Amazon Web Services (AWS). Vamos explorar o que são e como utilizá-los.
 ## AWS Access Key
 ### O que é?

@@ -6,4 +6,4 @@
 [[Redes 3G e a Internet Móvel de Verdade]]
 [[Redes 4G e a Rede Totalmente IP]]
 [[Redes 5G]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/6 Redes Sem Fio e Móveis/Redes de telefonia celular/Questões|Questões]]
+[[21. Redes & Security/1 Redes/6 Redes Sem Fio e Móveis/Redes de telefonia celular/Questões|Questões]]

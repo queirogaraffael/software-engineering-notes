@@ -1,6 +1,6 @@
 > O objetivo geral é estudar Infrastructure as Code (IaC), mas o foco prático deste espaço é inteiramente em Terraform.
   
-[[1. Engenharia de Software/11. IaC/1. Introdução]]
+[[11. IaC/1. Introdução]]
 [[2. Preparação]]
 [[3. Funções Básicas]]
 [[4. Variáveis e Outputs]]

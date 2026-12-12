@@ -19,13 +19,13 @@
  JOptionPane.showMessageDialog(null, “alerta”,
           “alerta”, JOptionPane.ERROR_MESSAGE);
 ```
-![[1. Engenharia de Software/attachments/c3e77b4c-4e95-4257-832c-1ca9bc1ad999/Attachments/Untitled.jpeg|Untitled.jpeg]]
+![[Attachments/c3e77b4c-4e95-4257-832c-1ca9bc1ad999/Attachments/Untitled.jpeg|Untitled.jpeg]]
 ### 2° Mosta um painel de informação com as opções Sim/Não e exibe a mensagem: ‘Escolha um:’
 ```java
 JOptionPane.showConfirmDialog(null,"Escolha um:",
           “Escolha um”,JOptionPane.YES_NO_OPTION);
 ```
-![[1. Engenharia de Software/attachments/345b0145-5a67-45cb-ba79-458936073811/Attachments/Untitled.jpeg]]
+![[Attachments/345b0145-5a67-45cb-ba79-458936073811/Attachments/Untitled.jpeg]]
 ### 3° Mostrar uma janela de aviso com as opções OK, CANCELAR, o texto ‘Aviso’ no título e a mensagem ‘Clique em OK para continuar:
 ```java
 Object[] options = { “OK”, “CANCELAR” };
@@ -34,12 +34,12 @@ Object[] options = { “OK”, “CANCELAR” };
               null, options, options[0]);
 // retorna um inteiro 
 ```
-![[1. Engenharia de Software/attachments/e77df3d9-3746-495c-8a80-e6a1f6e5561e/Attachments/Untitled.jpeg|Untitled.jpeg]]
+![[Attachments/e77df3d9-3746-495c-8a80-e6a1f6e5561e/Attachments/Untitled.jpeg|Untitled.jpeg]]
 ### 4° Mostra uma caixa de diálogo solicitando que o usuário digite uma string:
 ```java
 String inputValue = JOptionPane.showInputDialog(“Please input a value”);
 ```
-![[1. Engenharia de Software/attachments/98e08c4a-14f9-4dce-9876-d03ee4ccc1c0/Attachments/Untitled.jpeg|Untitled.jpeg]]
+![[Attachments/98e08c4a-14f9-4dce-9876-d03ee4ccc1c0/Attachments/Untitled.jpeg|Untitled.jpeg]]
 ### 5° Mostra uma caixa de diálogo solicitando que o usuário selecione uma item:
 ```java
 Object[] itens = { “MAÇA”, “PERA”, “BANANA” };
@@ -49,4 +49,4 @@ Object[] itens = { “MAÇA”, “PERA”, “BANANA” };
                   itens, itens [0]);
 // esse retorna o proprio valor 
 ```
-![[1. Engenharia de Software/attachments/51e4f34f-6bf0-47df-a7a7-6c262c4803d7/Attachments/Untitled.jpeg|Untitled.jpeg]]
+![[Attachments/51e4f34f-6bf0-47df-a7a7-6c262c4803d7/Attachments/Untitled.jpeg|Untitled.jpeg]]

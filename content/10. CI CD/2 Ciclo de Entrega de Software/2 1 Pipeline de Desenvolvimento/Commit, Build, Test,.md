@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/bdb623ba-a6e7-4d13-b1c1-a96b6f391fef/Attachments/image.png|image.png]]
+![[Attachments/bdb623ba-a6e7-4d13-b1c1-a96b6f391fef/Attachments/image.png|image.png]]
 Etapas fundamentais de um Pipeline de Desenvolvimento
 ---
 ### Commit

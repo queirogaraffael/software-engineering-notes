@@ -1,9 +1,9 @@
   
 # Construtor
   
-![[1. Engenharia de Software/attachments/94b36b6a-baa8-4d41-a51b-c39c280c03d6/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/94b36b6a-baa8-4d41-a51b-c39c280c03d6/Attachments/Untitled.png|Untitled.png]]
   
-![[1. Engenharia de Software/attachments/341286a9-ec66-4ba1-a038-955b4428964c/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/341286a9-ec66-4ba1-a038-955b4428964c/Attachments/Untitled.png|Untitled.png]]
   
   
 # Palavra this
@@ -28,7 +28,7 @@ placeNewPiece('e', 1, new King(board, Color.WHITE, this));
   
 ### É um recurso que uma classe possui de oferecer mais de uma operação com o mesmo nome, porém com diferentes listas de parâmetros.
   
-![[1. Engenharia de Software/attachments/4bb0a22e-a626-439c-9386-6f1d69825de5/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/4bb0a22e-a626-439c-9386-6f1d69825de5/Attachments/Untitled.png|Untitled.png]]
   
 # Encapsulamento
   

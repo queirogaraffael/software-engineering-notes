@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/881f4bf1-e688-473f-a64d-eff573161867/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/ba212126-f4c6-437b-b6e6-47fe7564f57b/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/881f4bf1-e688-473f-a64d-eff573161867/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/ba212126-f4c6-437b-b6e6-47fe7564f57b/Attachments/Untitled.png|Untitled.png]]
 O Elastic Load Balancing (ELB) é um serviço da Amazon Web Services (AWS) que distribui automaticamente o tráfego de entrada de uma aplicação entre várias instâncias de Amazon EC2, contêineres, ou outros destinos, aumentando a disponibilidade e a tolerância a falhas dos aplicativos. Existem diferentes tipos de load balancers oferecidos pela AWS, incluindo o Application Load Balancer (ALB) e o Classic Load Balancer (CLB), entre outros. Aqui, vamos focar principalmente no ELB e no ALB.
 ### Elastic Load Balancing (ELB)
 **Elastic Load Balancing** é a solução geral da AWS para distribuição de carga, que pode funcionar em diferentes camadas do modelo OSI (Open Systems Interconnection). O ELB permite que você distribua automaticamente o tráfego de entrada de aplicativos por várias instâncias de Amazon EC2, contêineres, IPs e outras tecnologias.

@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/23b73425-a258-428d-bdb3-aa72f85ed9ee/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/23b73425-a258-428d-bdb3-aa72f85ed9ee/Attachments/Untitled.png|Untitled.png]]
 ## O que é o `EXPOSE`?
 Imagine que seu container é uma casa:
 - `EXPOSE` é como avisar "nesta casa tem uma porta na sala (porta 8080)"

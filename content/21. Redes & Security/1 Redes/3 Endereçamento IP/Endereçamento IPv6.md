@@ -12,5 +12,5 @@
 **NDP (Neighbor Discovery Protocol)**
 **DHCPv6 (Dynamic Host Configuration Protocol para IPv6)**
 **Estrutura das mensagens DHCPv6**
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv6/Questões|Questões]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv6/Teste|Teste]]
+[[21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv6/Questões|Questões]]
+[[21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv6/Teste|Teste]]

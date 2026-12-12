@@ -1,7 +1,7 @@
-![[1. Engenharia de Software/attachments/fc851bd8-7b44-491e-ac6d-054183dd6acf/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/2a0efdb6-716c-4d35-a077-ff8d21e0b7f8/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/3b47a880-e787-4926-9fe9-61c529ae6f42/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/1e77ccd3-41d0-445e-9da8-f4a1579b8910/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/fc851bd8-7b44-491e-ac6d-054183dd6acf/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/2a0efdb6-716c-4d35-a077-ff8d21e0b7f8/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3b47a880-e787-4926-9fe9-61c529ae6f42/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/1e77ccd3-41d0-445e-9da8-f4a1579b8910/Attachments/Untitled.png|Untitled.png]]
 Amazon Aurora é um serviço de banco de dados relacional da AWS (Amazon Web Services), projetado para oferecer alta performance, disponibilidade e escalabilidade. Aurora é compatível com os motores de banco de dados MySQL e PostgreSQL, permitindo que aplicações desenvolvidas para esses sistemas funcionem com pouca ou nenhuma modificação.
 ### Características do Amazon Aurora
 1. **Alta Performance**:

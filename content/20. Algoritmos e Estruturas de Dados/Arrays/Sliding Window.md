@@ -1,6 +1,6 @@
 ### **O que é a Técnica Sliding Window?**
 Imagine que você tem uma fileira de caixas (elementos de um array/lista) e quer analisar um grupo específico de caixas de cada vez, sem precisar verificar todas as possíveis combinações. A técnica consiste em criar uma "janela" virtual que desliza sobre os dados, permitindo analisar subconjuntos contíguos de forma eficiente.
-![[1. Engenharia de Software/attachments/d1ef61c6-481c-4704-878a-7317dce6352f/Attachments/sliding-window-1.webp]]
+![[Attachments/d1ef61c6-481c-4704-878a-7317dce6352f/Attachments/sliding-window-1.webp]]
 ### **Para que Serve?**
 - **Problemas de Subarray/Substring:** Encontrar o maior/menor subarray, soma máxima, caracteres únicos, etc.
 - **Eficiência:** Reduz a complexidade de tempo de algoritmos (ex: de O(n²) para O(n)).

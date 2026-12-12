@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/002b4f61-4b41-4f6b-bd60-88bf266c26c2/Attachments/Screenshot_2025-05-19_122627.png]]
-![[1. Engenharia de Software/attachments/d791f1d0-07ca-4c61-bb09-861960449a91/Attachments/Screenshot_2025-05-19_122918.png]]
-![[1. Engenharia de Software/attachments/f68e1012-f200-4777-9cda-0d25a61816bf/Attachments/Screenshot_2025-05-19_123156.png]]
+![[Attachments/002b4f61-4b41-4f6b-bd60-88bf266c26c2/Attachments/Screenshot_2025-05-19_122627.png]]
+![[Attachments/d791f1d0-07ca-4c61-bb09-861960449a91/Attachments/Screenshot_2025-05-19_122918.png]]
+![[Attachments/f68e1012-f200-4777-9cda-0d25a61816bf/Attachments/Screenshot_2025-05-19_123156.png]]
 A **computação distribuída** refere-se a sistemas onde tarefas são divididas entre múltiplos dispositivos interconectados. Um dos modelos mais comuns é a **arquitetura cliente-servidor**, na qual aplicações **cliente** solicitam recursos ou serviços a aplicações **servidoras**, centralizadas ou distribuídas. Esse modelo é amplamente utilizado em redes locais e na internet, garantindo eficiência, segurança e escalabilidade.
 ---
 ### **1. Classificação de Software: Cliente e Servidor**

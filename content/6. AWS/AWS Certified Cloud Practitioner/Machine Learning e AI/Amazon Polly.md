@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/1a64fcd2-9aae-4523-828c-bcafc825ed5f/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/1a64fcd2-9aae-4523-828c-bcafc825ed5f/Attachments/Untitled.png|Untitled.png]]
 O **Amazon Polly** é um serviço da Amazon Web Services (AWS) que converte texto em fala realista. Ele utiliza tecnologias avançadas de aprendizado de máquina para criar vozes sintéticas que soam naturais e expressivas, facilitando a integração de conversão de texto em fala (TTS - Text-to-Speech) em aplicações e serviços.
 ### Principais Funcionalidades do Amazon Polly
 1. **Vozes Naturais e Realistas**:

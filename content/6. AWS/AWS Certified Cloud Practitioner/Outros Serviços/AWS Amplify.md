@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/d2ceabdb-2666-4575-9827-152e6dedddb8/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/1ffe78c3-958d-46cc-ab30-6a864ae58369/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/d2ceabdb-2666-4575-9827-152e6dedddb8/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/1ffe78c3-958d-46cc-ab30-6a864ae58369/Attachments/Untitled.png|Untitled.png]]
 AWS Amplify é uma plataforma da Amazon Web Services que facilita o desenvolvimento de aplicativos web e móveis, oferecendo uma série de ferramentas e serviços para configurar, construir e gerenciar back-ends e front-ends completos. O Amplify é projetado para acelerar o desenvolvimento de aplicativos, proporcionando uma experiência integrada que cobre desde a hospedagem até a implantação e gerenciamento de funcionalidades de back-end. Aqui estão algumas das principais funcionalidades e benefícios do AWS Amplify:
 1. **Configuração de Back-end Simplificada**: AWS Amplify facilita a configuração de back-ends com serviços da AWS, como GraphQL e REST APIs com AWS AppSync, armazenamento de dados com Amazon DynamoDB, autenticação com Amazon Cognito, e mais. Ele fornece comandos de linha de comando simples e interfaces gráficas para configurar e gerenciar esses recursos.
 2. **Autenticação e Autorização**: Amplify oferece integração fácil com Amazon Cognito para gerenciar autenticação de usuários, permitindo funcionalidades como login social, autenticação multifator, e controle de acesso baseado em grupos de usuários.

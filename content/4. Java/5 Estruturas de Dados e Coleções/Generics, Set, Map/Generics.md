@@ -11,8 +11,8 @@ String name = list.get(0);
 - O conceito de coleção em Java refere-se a estruturas de dados que permitem armazenar e organizar grupos de elementos. As coleções fornecem uma maneira mais flexível e dinâmica de manipular conjuntos de dados do que arrays, que têm tamanho fixo.
 - Em Java, uma coleção é um objeto que agrupa e armazena elementos de dados. As ==coleções== fornecem uma maneira conveniente de manipular grupos de objetos, permitindo a adição, remoção e manipulação eficiente dos elementos contidos nelas. As coleções são parte fundamental do framework de coleções em Java, que faz parte do ==pacote== `java.util`.
 ## Exemplo de classe genérica
-![[1. Engenharia de Software/attachments/b0dbe464-827c-4de7-abf9-a6c94b0ca353/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/be33d26c-1ade-45c7-ae3a-ab06ad992054/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/b0dbe464-827c-4de7-abf9-a6c94b0ca353/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/be33d26c-1ade-45c7-ae3a-ab06ad992054/Attachments/Untitled.png|Untitled.png]]
 Imagina se você quer adicionar Strings, se você fosse não usasse uma classe genérica, você teria que criar outra classe para receber Strings. Você diz qual vai ser o tipo no programa principal.
 ```java
 package application;
@@ -66,7 +66,7 @@ public class PrintService<T> {
 }
 ```
 ## Genéricos delimitados
-![[1. Engenharia de Software/attachments/ea6915f7-139b-4a8c-b376-1cab17a96b95/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/ea6915f7-139b-4a8c-b376-1cab17a96b95/Attachments/Untitled.png|Untitled.png]]
 ### Programa principal
 ```java
 package application;

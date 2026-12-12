@@ -6,7 +6,7 @@
 	- next() [move para o próximo, retorna false se já estiver no último]
 	- absolute(int) [move para a posição dada, lembrando que dados reais começam em 1]
 ### Atenção: o objeto ResultSet contém os dados armazenados na forma de tabela:
-![[1. Engenharia de Software/attachments/4de79bf4-6782-4519-803a-b024b1a2039d/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/4de79bf4-6782-4519-803a-b024b1a2039d/Attachments/Untitled.png|Untitled.png]]
 ```java
 Connection conn = null;
 		Statement st = null;

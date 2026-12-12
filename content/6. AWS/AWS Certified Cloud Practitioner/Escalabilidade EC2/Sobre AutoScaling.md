@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/4d7e198e-dea1-4938-ac3d-105bad33210b/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/4d7e198e-dea1-4938-ac3d-105bad33210b/Attachments/Untitled.png|Untitled.png]]
 O **Auto Scaling** da AWS é um serviço que permite ajustar automaticamente a capacidade de recursos computacionais para manter o desempenho e a eficiência de custo de suas aplicações na nuvem. Ele é essencial para gerenciar a infraestrutura de maneira flexível, escalando recursos para cima ou para baixo com base nas necessidades de carga de trabalho. O Auto Scaling pode ser aplicado a várias camadas da infraestrutura, incluindo instâncias Amazon EC2, contêineres ECS, e bancos de dados Amazon DynamoDB.
 ### Componentes do Auto Scaling
 1. **Grupos de Auto Scaling**:

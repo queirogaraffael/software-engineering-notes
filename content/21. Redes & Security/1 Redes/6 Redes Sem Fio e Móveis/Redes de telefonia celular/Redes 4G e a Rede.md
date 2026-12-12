@@ -9,7 +9,7 @@ Assim como as gerações anteriores, o 4G também evoluiu. O **LTE-Advanced** fo
 - **Chegada ao Brasil:** 2016
 ---
 ## Novos Recursos: D2D (Device-to-Device)
-![[1. Engenharia de Software/attachments/f3efa09c-146c-4ec8-9d79-901d2d85b007/Attachments/image.png|image.png]]
+![[Attachments/f3efa09c-146c-4ec8-9d79-901d2d85b007/Attachments/image.png|image.png]]
 Uma das capacidades mais interessantes introduzidas a partir do LTE-Advanced foi a comunicação **D2D (Device-to-Device)**.
 Essa tecnologia permite que dois dispositivos próximos estabeleçam uma comunicação direta entre si (através de um **sidelink**), sem que os dados precisem necessariamente passar pela torre da operadora.
 O D2D foi projetado para funcionar em múltiplos cenários:

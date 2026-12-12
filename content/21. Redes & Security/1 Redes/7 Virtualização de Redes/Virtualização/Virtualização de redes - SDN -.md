@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/28b5f8b8-92d6-4c8f-ae2b-f8e47e7cf991/Attachments/image.png|image.png]]
+![[Attachments/28b5f8b8-92d6-4c8f-ae2b-f8e47e7cf991/Attachments/image.png|image.png]]
 ### Virtualização de Redes: SDN e VLAN
 A virtualização de redes pode ser categorizada em dois tipos principais:
 - **Virtualização Interna:** É a virtualização feita internamente em uma máquina ou servidor.

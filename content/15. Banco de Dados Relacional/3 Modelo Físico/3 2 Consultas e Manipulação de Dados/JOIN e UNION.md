@@ -57,7 +57,7 @@ WHERE
     AND prod.price > 1000;
 ```
 ## UNION - do conjunto união
-![[1. Engenharia de Software/attachments/3115db1f-7944-4b48-9213-3188a235e1d1/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3115db1f-7944-4b48-9213-3188a235e1d1/Attachments/Untitled.png|Untitled.png]]
 - a quantidade e a ordem das colunas devem ser iguais em todas as queries;
 - os tipos de dados das colunas precisam ser compatíveis.
 - UNION ALL remove as duplicatas

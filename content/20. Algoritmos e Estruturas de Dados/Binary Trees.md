@@ -1,4 +1,4 @@
-[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Binários/Intro]]
+[[20. Algoritmos e Estruturas de Dados/Binários/Intro]]
 [[Implementação Binary Tree]]
 [[Binary Tree Traversals]]
 [[Implementar Binary Tree]]

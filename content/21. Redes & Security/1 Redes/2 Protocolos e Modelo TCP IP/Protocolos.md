@@ -1,4 +1,4 @@
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/2 Protocolos e Modelo TCP IP/Protocolos/Introdução|Introdução]]
+[[21. Redes & Security/1 Redes/2 Protocolos e Modelo TCP IP/Protocolos/Introdução|Introdução]]
 [[O Modelo OSI]]
 [[PDU e SAP]]
 [[TCP - IP]]
@@ -10,4 +10,4 @@
 [[Camada 2- A Camada de Link de Dados (ou Enlace)]]
 [[Camada 1- A Camada Física]]
 [[Endereçamento físico vs. lógico]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/2 Protocolos e Modelo TCP IP/Protocolos/Questões|Questões]]
+[[21. Redes & Security/1 Redes/2 Protocolos e Modelo TCP IP/Protocolos/Questões|Questões]]

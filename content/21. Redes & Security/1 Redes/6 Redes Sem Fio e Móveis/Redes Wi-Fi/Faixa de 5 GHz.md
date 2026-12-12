@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/d904d7d1-6b48-42ed-8956-b31d9b48cf8e/Attachments/Screenshot_2025-07-09_111741.png]]
+![[Attachments/d904d7d1-6b48-42ed-8956-b31d9b48cf8e/Attachments/Screenshot_2025-07-09_111741.png]]
 A regulamentação para o uso da faixa de 5 GHz no Brasil foi atualizada recentemente (Ato nº 14.448/2017, atualizado pelo Ato nº 423/2022, da Anatel) para se alinhar ao modelo norte-americano. Por isso, informações em publicações mais antigas podem estar desatualizadas. O conteúdo a seguir baseia-se na regulamentação vigente.
 ---
 ### **Bandas U-NII e DFS**

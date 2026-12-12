@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/8f613c57-2c86-439e-b4aa-b48ccc96172d/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/8f613c57-2c86-439e-b4aa-b48ccc96172d/Attachments/Untitled.png|Untitled.png]]
 O Amazon Elastic Compute Cloud (EC2) é um componente central da plataforma de computação em nuvem da Amazon. O EC2 permite aos usuários alugar máquinas virtuais usando a infraestrutura da Amazon. Ele foi projetado para tornar a computação em escala na web mais acessível para os desenvolvedores.
 Aqui estão alguns pontos-chave sobre o Amazon EC2:
 1. **Máquinas Virtuais**: EC2 fornece instâncias, que são máquinas virtuais executando os sistemas operacionais que você escolher.

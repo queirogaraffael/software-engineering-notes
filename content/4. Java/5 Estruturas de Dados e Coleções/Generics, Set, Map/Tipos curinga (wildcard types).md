@@ -39,7 +39,7 @@ public class Program {
 ```
 # Curingas delimitados (bounded wildcards)
 ### Problema 1
-![[1. Engenharia de Software/attachments/39d597f5-f9ea-4710-8911-28ed7c2fa84c/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/39d597f5-f9ea-4710-8911-28ed7c2fa84c/Attachments/Untitled.png|Untitled.png]]
 - 1 caso - impróprio pois myCircles(Circle) não é um subtipo de Shape.
 - 2 caso - o compilador vai reclamar que (Shape s : list) nem todo elemento de list é do tipo Shape.
 ```java
@@ -68,7 +68,7 @@ public class Program {
 }
 ```
 ### Java wrapper types (próximos exemplos)
-![[1. Engenharia de Software/attachments/bacf35b3-695d-472b-b732-632b24c84952/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/bacf35b3-695d-472b-b732-632b24c84952/Attachments/Untitled.png|Untitled.png]]
 ### Princípio get/put - covariância
 ```java
 List<Integer> intList = new ArrayList<Integer>();

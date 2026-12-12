@@ -1,4 +1,4 @@
-[[1. Engenharia de Software/18. Testes/4 Testes de Performance e Carga (K6 e JMeter)/4 2 K6/Entendendo os tipos de teste de performance/Introdução|Introdução]]
+[[18. Testes/4 Testes de Performance e Carga (K6 e JMeter)/4 2 K6/Entendendo os tipos de teste de performance/Introdução|Introdução]]
 [[Smoke test]]
 [[Load test]]
 [[Stress e Spike test]]

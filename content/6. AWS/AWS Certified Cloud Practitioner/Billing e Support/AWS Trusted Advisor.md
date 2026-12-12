@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/307af0a2-d044-44dc-8629-452b729d5f64/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/307af0a2-d044-44dc-8629-452b729d5f64/Attachments/Untitled.png|Untitled.png]]
 O AWS Trusted Advisor é uma ferramenta online que fornece recomendações de melhores práticas em cinco categorias: otimização de custos, desempenho, segurança, tolerância a falhas e limites de serviço. O AWS Trusted Advisor pode ajudar os usuários a identificar instâncias EC2 subutilizadas ou ociosas e sugerir maneiras de reduzir custos e melhorar o desempenho.
   
   

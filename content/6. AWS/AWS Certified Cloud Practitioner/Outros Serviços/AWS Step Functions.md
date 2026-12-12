@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/f70cd982-23b3-464c-bd29-06f2f26c307d/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f70cd982-23b3-464c-bd29-06f2f26c307d/Attachments/Untitled.png|Untitled.png]]
 O AWS Step Functions é um serviço da AWS que facilita a coordenação e o gerenciamento de fluxos de trabalho distribuídos e processos de negócios. Ele permite que você crie e execute fluxos de trabalho complexos e escaláveis usando uma interface visual ou código. Aqui estão alguns detalhes sobre o AWS Step Functions:
 ### Principais Funcionalidades:
 1. **Coordenação de Serviços AWS**:

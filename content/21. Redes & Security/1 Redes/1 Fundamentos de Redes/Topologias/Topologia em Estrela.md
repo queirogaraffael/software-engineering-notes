@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/54a04a5a-6aff-4b15-a5cf-27a2ab17abc6/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/07ce4d35-c2a2-4d3f-817d-224cd8ecc5cd/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/2c3a7e1b-e5f6-427c-bb52-0803adfd420f/Attachments/image.png|image.png]]
+![[Attachments/54a04a5a-6aff-4b15-a5cf-27a2ab17abc6/Attachments/image.png|image.png]]
+![[Attachments/07ce4d35-c2a2-4d3f-817d-224cd8ecc5cd/Attachments/image.png|image.png]]
+![[Attachments/2c3a7e1b-e5f6-427c-bb52-0803adfd420f/Attachments/image.png|image.png]]
 A topologia em estrela é uma das configurações de rede mais comuns, na qual todos os dispositivos (computadores, impressoras, etc.) são conectados a um dispositivo central, conhecido como **concentrador**. Este concentrador pode ser um **hub** ou um **switch**.
 A aparência física da rede é a de uma estrela, com os dispositivos irradiando a partir do ponto central.
 ---

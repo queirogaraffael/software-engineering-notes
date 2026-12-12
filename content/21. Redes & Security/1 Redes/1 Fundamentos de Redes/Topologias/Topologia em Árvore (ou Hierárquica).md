@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/6776d72a-21eb-4dd9-81e4-434c65dcaea0/Attachments/image.png|image.png]]
+![[Attachments/6776d72a-21eb-4dd9-81e4-434c65dcaea0/Attachments/image.png|image.png]]
 A topologia em árvore, também conhecida como hierárquica, é uma configuração de rede que combina características das topologias em estrela e em barramento. Ela é estruturada como uma árvore, com um "nó raiz" no topo, do qual se ramificam outros nós, criando uma hierarquia.
 Essencialmente, a topologia em árvore é uma coleção de redes em estrela conectadas por um barramento principal. As imagens abaixo ilustram essa estrutura, onde um concentrador central se conecta a outros concentradores, que por sua vez se conectam aos computadores.
 ---

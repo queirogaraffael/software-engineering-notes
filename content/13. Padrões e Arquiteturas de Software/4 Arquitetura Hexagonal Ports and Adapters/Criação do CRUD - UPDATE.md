@@ -1,3 +1,3 @@
-[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - UPDATE/Criando o usecase|Criando o usecase]]
-[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - UPDATE/Criando o adapter|Criando o adapter]]
-[[1. Engenharia de Software/13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - UPDATE/Criando o controller|Criando o controller]]
+[[13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - UPDATE/Criando o usecase|Criando o usecase]]
+[[13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - UPDATE/Criando o adapter|Criando o adapter]]
+[[13. Padrões e Arquiteturas de Software/4 Arquitetura Hexagonal Ports and Adapters/Criação do CRUD - UPDATE/Criando o controller|Criando o controller]]

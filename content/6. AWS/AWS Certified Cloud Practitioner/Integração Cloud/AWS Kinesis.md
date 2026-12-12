@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/38d56178-8ceb-4724-a818-9c99d06847fb/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/38d56178-8ceb-4724-a818-9c99d06847fb/Attachments/Untitled.png|Untitled.png]]
 AWS Kinesis é um conjunto de serviços de análise de dados em tempo real oferecido pela Amazon Web Services (AWS). Ele é projetado para coletar, processar e analisar grandes fluxos de dados em tempo real, permitindo que você obtenha insights rapidamente e reaja a eventos à medida que eles ocorrem.
 O AWS Kinesis é dividido em três componentes principais:
 1. **Kinesis Data Streams:**

@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/32010c7a-b160-403a-953a-affbb1cb7c2f/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/32010c7a-b160-403a-953a-affbb1cb7c2f/Attachments/Untitled.png|Untitled.png]]
 Um **snapshot** é uma cópia pontual e consistente dos dados de um volume de armazenamento em um determinado momento. No contexto do Amazon Elastic Block Store (EBS), um snapshot é uma cópia dos dados de um volume EBS, armazenada de forma segura no Amazon S3 (Simple Storage Service). Snapshots são usados para backup, recuperação de desastres e migração de dados entre volumes ou regiões da AWS.
 ### Características dos Snapshots do Amazon EBS
 1. **Backup e Recuperação de Dados**:

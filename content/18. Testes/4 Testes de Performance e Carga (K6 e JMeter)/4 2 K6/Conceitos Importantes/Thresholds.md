@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/03e4252c-39f2-4f3b-a9ec-f3766f6a4cae/Attachments/image.png|image.png]]
+![[Attachments/03e4252c-39f2-4f3b-a9ec-f3766f6a4cae/Attachments/image.png|image.png]]
 ```jsx
 import http from 'k6/http';
 import { check }  from 'k6';
@@ -18,4 +18,4 @@ export default function () {
     });
 }
 ```
-![[1. Engenharia de Software/attachments/7041f8ae-75f5-4a57-a4d6-a4ee8b839cba/Attachments/image.png|image.png]]
+![[Attachments/7041f8ae-75f5-4a57-a4d6-a4ee8b839cba/Attachments/image.png|image.png]]

@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/0068ae60-9e3e-42c8-b77f-6d8f5a4324f4/Attachments/image.png|image.png]]
+![[Attachments/0068ae60-9e3e-42c8-b77f-6d8f5a4324f4/Attachments/image.png|image.png]]
 A topologia totalmente conectada, também conhecida como topologia em malha (ou _mesh_), é uma configuração de rede na qual cada nó (dispositivo, como um computador ou servidor) está diretamente conectado a todos os outros nós da rede.
 Isso cria uma rede com múltiplos caminhos redundantes para a comunicação entre quaisquer dois pontos, como pode ser visto na imagem abaixo.
 ---

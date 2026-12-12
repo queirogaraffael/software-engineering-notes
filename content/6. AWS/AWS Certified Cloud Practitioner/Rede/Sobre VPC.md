@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/8d697fc5-228e-4ab7-a4c5-64d2d4069201/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/8d697fc5-228e-4ab7-a4c5-64d2d4069201/Attachments/Untitled.png|Untitled.png]]
 A **Virtual Private Cloud (VPC)** da Amazon Web Services (AWS) é um serviço que permite criar uma rede virtual isolada dentro da nuvem da AWS. Com o VPC, você pode definir um ambiente de rede seguro e controlado para seus recursos, como instâncias EC2, bancos de dados, e outros serviços da AWS.
 ### Características e Funcionalidades do AWS VPC
 1. **Rede Virtual Isolada**:

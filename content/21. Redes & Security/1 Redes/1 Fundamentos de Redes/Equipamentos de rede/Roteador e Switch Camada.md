@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/f60ea0de-af50-43be-b421-c911825c5160/Attachments/image.png|image.png]]
+![[Attachments/f60ea0de-af50-43be-b421-c911825c5160/Attachments/image.png|image.png]]
 Enquanto os switches tradicionais operam na Camada 2 (Link de Dados), existem equipamentos mais avançados que combinam funcionalidades das camadas 2 e 3.
 ---
 ### **O Switch Camada 3 (L3)**

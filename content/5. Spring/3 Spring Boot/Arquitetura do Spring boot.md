@@ -5,14 +5,14 @@ Antes de entender a arquitetura do Spring Boot, precisamos conhecer as diferente
 2. **Camada de Negócios**
 3. **Camada de Persistência**
 4. **Camada de Banco de Dados**
-![[1. Engenharia de Software/attachments/8c79ae0b-97b1-405e-9417-d331ff170b63/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/8c79ae0b-97b1-405e-9417-d331ff170b63/Attachments/Untitled.png|Untitled.png]]
 ### Arquitetura do Spring Boot
 - **Camada de Apresentação**: A camada de apresentação lida com as requisições HTTP, traduz os parâmetros JSON para objetos, autentica a requisição e a transfere para a camada de negócios. Em resumo, consiste nas visualizações, ou seja, a parte frontend.
 - **Camada de Negócios**: A camada de negócios lida com toda a lógica de negócios. Consiste em classes de serviço e utiliza serviços fornecidos pelas camadas de acesso a dados. Também realiza a autorização e validação.
 - **Camada de Persistência**: A camada de persistência contém toda a lógica de armazenamento e traduz objetos de negócios para e a partir de linhas do banco de dados.
 - **Camada de Banco de Dados**: Na camada de banco de dados, operações CRUD (criar, recuperar, atualizar, excluir) são realizadas.
 ### Fluxo da Arquitetura do Spring Boot
-![[1. Engenharia de Software/attachments/31c34432-1b59-4c80-85c6-402a119f27e7/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/31c34432-1b59-4c80-85c6-402a119f27e7/Attachments/Untitled.png|Untitled.png]]
 - Temos classes de validador, classes de visualização e classes utilitárias.
 - O Spring Boot usa todos os módulos do Spring, como Spring MVC, Spring Data, etc. A arquitetura do Spring Boot é a mesma que a arquitetura do Spring MVC, exceto por um detalhe: não há necessidade de classes DAO e DAOImpl no Spring Boot.
 - Cria uma camada de acesso a dados e realiza operações CRUD.

@@ -19,12 +19,12 @@ Aqui está o que cada parte significa:
 - **rwx**: Permissões do proprietário (leitura, escrita e execução).
 - **r-x**: Permissões do grupo (leitura e execução).
 - **r--**: Permissões para outros (leitura).
-![[1. Engenharia de Software/attachments/8bec9297-ec58-478f-a7fd-4ce13b665aac/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/dd7fc3df-f428-426c-9cfe-8d55c12e860a/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/2194e0ee-dad3-4bf6-9df3-59ab0a1cdb01/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/8bec9297-ec58-478f-a7fd-4ce13b665aac/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/dd7fc3df-f428-426c-9cfe-8d55c12e860a/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/2194e0ee-dad3-4bf6-9df3-59ab0a1cdb01/Attachments/Untitled.png|Untitled.png]]
 ### Modificando Permissões
 Você pode alterar permissões usando o comando `chmod`. As permissões podem ser especificadas de duas maneiras: simbólica e octal.
-![[1. Engenharia de Software/attachments/1a18f2f7-4c70-4fe4-b2b2-905bf4f69532/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/1a18f2f7-4c70-4fe4-b2b2-905bf4f69532/Attachments/Untitled.png|Untitled.png]]
 ### Forma Simbólica
 - **Adicionar Permissão**: `chmod +x arquivo` (adiciona permissão de execução).
 - **Remover Permissão**: `chmod -w arquivo` (remove permissão de escrita).

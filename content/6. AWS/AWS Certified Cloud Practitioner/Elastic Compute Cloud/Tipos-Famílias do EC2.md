@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/36a0c31d-8dc6-47e2-9773-abc1cee4478b/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/36a0c31d-8dc6-47e2-9773-abc1cee4478b/Attachments/Untitled.png|Untitled.png]]
 https://aws.amazon.com/ec2/instance-types/
 https://aws.amazon.com/pt/ec2/instance-types/
   

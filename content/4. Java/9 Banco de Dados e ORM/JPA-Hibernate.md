@@ -24,7 +24,7 @@ Existem várias bibliotecas e frameworks ORM disponíveis em diversas linguagens
     
 	- Para trabalhar com JPA é preciso incluir no projeto uma implementação da API (ex: Hibernate)
     
-	![[1. Engenharia de Software/attachments/d6d57f4d-7c5b-4df8-8900-7add2ded9fe3/Attachments/Untitled.png|Untitled.png]]
+	![[Attachments/d6d57f4d-7c5b-4df8-8900-7add2ded9fe3/Attachments/Untitled.png|Untitled.png]]
     
 	## Principais classes:
     
@@ -45,7 +45,7 @@ Existem várias bibliotecas e frameworks ORM disponíveis em diversas linguagens
     
 	Muda a perspectiva do STS para java, cria o novo projeto desse modelo e transfere a pasta src para o projeto maven →
     
-	![[1. Engenharia de Software/attachments/a221fb69-5fa6-4f27-8bf7-06777a2fb2a0/Attachments/Untitled.png|Untitled.png]]
+	![[Attachments/a221fb69-5fa6-4f27-8bf7-06777a2fb2a0/Attachments/Untitled.png|Untitled.png]]
     
       
     
@@ -99,7 +99,7 @@ Existem várias bibliotecas e frameworks ORM disponíveis em diversas linguagens
     
 	# Incluindo JPA para persistir os objetos em banco de dados
     
-	![[1. Engenharia de Software/attachments/d02b72ed-8428-461d-9483-0beab6819979/Attachments/Untitled.png|Untitled.png]]
+	![[Attachments/d02b72ed-8428-461d-9483-0beab6819979/Attachments/Untitled.png|Untitled.png]]
     
       
     
@@ -266,7 +266,7 @@ Existem várias bibliotecas e frameworks ORM disponíveis em diversas linguagens
     
       
     
-	![[1. Engenharia de Software/attachments/b4d242cf-0c63-4b9b-8538-7e6877c9e331/Attachments/Untitled.png|Untitled.png]]
+	![[Attachments/b4d242cf-0c63-4b9b-8538-7e6877c9e331/Attachments/Untitled.png|Untitled.png]]
     
       
     

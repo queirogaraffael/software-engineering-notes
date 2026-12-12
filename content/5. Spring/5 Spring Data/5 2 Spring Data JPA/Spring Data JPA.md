@@ -1,6 +1,6 @@
 [[GenerationType]]
 [[Estratégias de geração de chave]]
-[[1. Engenharia de Software/5. Spring/5 Spring Data/5 2 Spring Data JPA/Spring Data JPA/spring.jpa.hibernate.ddl-auto]]
+[[5. Spring/5 Spring Data/5 2 Spring Data JPA/Spring Data JPA/spring.jpa.hibernate.ddl-auto]]
 [[Lombok]]
 [[LazyLoading]]
 [[Relações entidades]]

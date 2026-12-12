@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/2db8cff4-a4b7-403d-bc05-af5bf9c43a8f/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/2db8cff4-a4b7-403d-bc05-af5bf9c43a8f/Attachments/Untitled.png|Untitled.png]]
 O **Amazon FSx** é uma família de serviços de sistema de arquivos totalmente gerenciados da AWS, projetada para oferecer desempenho, flexibilidade e fácil gerenciamento para diversas cargas de trabalho. O Amazon FSx fornece sistemas de arquivos otimizados para casos de uso específicos, como alta performance, baixa latência, e compatibilidade com sistemas de arquivos de mercado. A AWS oferece diferentes tipos de sistemas de arquivos sob a marca FSx:
 1. **Amazon FSx for Windows File Server**:
 	- **Visão Geral**: Oferece um sistema de arquivos totalmente gerenciado e compatível com o SMB (Server Message Block) para cargas de trabalho baseadas em Windows.

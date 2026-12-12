@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/ac60b5bc-2633-4c03-8f5a-453522ae6823/Attachments/image.png|image.png]]
+![[Attachments/ac60b5bc-2633-4c03-8f5a-453522ae6823/Attachments/image.png|image.png]]
 ### Explicando cada etapa:
 1. **Producer (Produtor)**
     

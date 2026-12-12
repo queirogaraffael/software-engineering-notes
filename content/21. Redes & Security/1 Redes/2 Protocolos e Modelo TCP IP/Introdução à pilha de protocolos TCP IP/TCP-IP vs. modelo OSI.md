@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/2e4faf3d-484b-44d3-a8fe-fae74ef128bc/Attachments/Screenshot_2025-11-09_125326.png]]
-![[1. Engenharia de Software/attachments/1d5a73a0-08c2-4be4-8e21-80b9974bdec5/Attachments/Screenshot_2025-11-09_125316.png]]
-![[1. Engenharia de Software/attachments/dd44fe1e-bfc5-4ec3-b12b-a619d2607cf9/Attachments/Screenshot_2025-11-09_125307.png]]
+![[Attachments/2e4faf3d-484b-44d3-a8fe-fae74ef128bc/Attachments/Screenshot_2025-11-09_125326.png]]
+![[Attachments/1d5a73a0-08c2-4be4-8e21-80b9974bdec5/Attachments/Screenshot_2025-11-09_125316.png]]
+![[Attachments/dd44fe1e-bfc5-4ec3-b12b-a619d2607cf9/Attachments/Screenshot_2025-11-09_125307.png]]
 TCP/IP vs. Modelo OSI: Uma Visão Geral das Camadas
 Os modelos **TCP/IP** (Transmission Control Protocol/Internet Protocol) e **OSI** (Open Systems Interconnection) são estruturas conceituais fundamentais que descrevem as funções de comunicação de uma rede de computadores, dividindo-as em camadas. Embora tenham o mesmo objetivo, eles possuem diferenças em sua estrutura e abordagem, com o TCP/IP sendo o modelo prático usado na internet.
 ---

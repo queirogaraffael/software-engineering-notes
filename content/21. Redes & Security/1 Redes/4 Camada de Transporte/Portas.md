@@ -3,5 +3,5 @@
 [[Por que porta 443 para acessar serviços]]
 [[Local Address]]
 [[Conexões TCP, IPs, Portas, Abas e Protocolos HTTP]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/4 Camada de Transporte/Portas/Questões|Questões]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/4 Camada de Transporte/Portas/Teste|Teste]]
+[[21. Redes & Security/1 Redes/4 Camada de Transporte/Portas/Questões|Questões]]
+[[21. Redes & Security/1 Redes/4 Camada de Transporte/Portas/Teste|Teste]]

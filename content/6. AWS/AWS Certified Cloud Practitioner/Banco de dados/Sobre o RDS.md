@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/3a8b0fc3-9e80-47c4-aa25-d5bf63e6d112/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3a8b0fc3-9e80-47c4-aa25-d5bf63e6d112/Attachments/Untitled.png|Untitled.png]]
 AWS RDS (Amazon Relational Database Service) é um serviço de banco de dados gerenciado pela Amazon Web Services (AWS). Ele facilita a configuração, operação e escalabilidade de bancos de dados relacionais na nuvem. Com o RDS, você pode escolher entre vários sistemas de gerenciamento de banco de dados populares, incluindo:
 1. **Amazon Aurora**: Uma solução de banco de dados relacional compatível com MySQL e PostgreSQL, projetada para a nuvem, que oferece alta performance e disponibilidade.
 2. **MySQL**: Um dos sistemas de gerenciamento de banco de dados relacional mais populares e amplamente utilizados.

@@ -124,7 +124,7 @@ anotação @Override
   
 ## Palavra super
   
-![[1. Engenharia de Software/attachments/9ef9eade-28df-477c-b1f3-568066257922/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/9ef9eade-28df-477c-b1f3-568066257922/Attachments/Untitled.png|Untitled.png]]
 ### Recordando: usando super em construtores
   
 ```java
@@ -144,9 +144,9 @@ public class BusinessAccount extends Account {
 	public final class SavingsAccount {
 - Método: evita que o método sob seja sobreposto
   
-![[1. Engenharia de Software/attachments/3fd0ab45-0535-472c-ae95-ba2189dbeaff/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3fd0ab45-0535-472c-ae95-ba2189dbeaff/Attachments/Untitled.png|Untitled.png]]
   
-![[1. Engenharia de Software/attachments/5f3db3c5-f489-409b-a0f7-993c75e07162/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/5f3db3c5-f489-409b-a0f7-993c75e07162/Attachments/Untitled.png|Untitled.png]]
   
 ## Introdução ao polimorfismo
   
@@ -158,7 +158,7 @@ public class BusinessAccount extends Account {
   
 Em Programação Orientada a Objetos, polimorfismo é recurso que permite que variáveis de um mesmo tipo mais genérico possam apontar para objetos de tipos específicos diferentes, tendo assim comportamentos diferentes conforme cada tipo específico.
   
-![[1. Engenharia de Software/attachments/70fbb782-aa8f-47d5-94a6-ecc16b89e137/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/70fbb782-aa8f-47d5-94a6-ecc16b89e137/Attachments/Untitled.png|Untitled.png]]
 # Classes abstratas
   
 - São classes que não podem ser instanciadas.
@@ -169,7 +169,7 @@ public abstract class Account {
 (...)
 ```
   
-![[1. Engenharia de Software/attachments/3c8c465a-9f83-40aa-b5b9-2e21d72c9783/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3c8c465a-9f83-40aa-b5b9-2e21d72c9783/Attachments/Untitled.png|Untitled.png]]
   
   
 # Métodos abstratos
@@ -183,6 +183,6 @@ public abstract class Account {
 public abstract double area();
 ```
   
-![[1. Engenharia de Software/attachments/377cb956-f0a6-4c61-a1a7-b7275757bd61/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/377cb956-f0a6-4c61-a1a7-b7275757bd61/Attachments/Untitled.png|Untitled.png]]
   
 - Nas subclasses você sobrescreve.

@@ -1,5 +1,5 @@
-[[1. Engenharia de Software/5. Spring/4 Spring Web (Spring MVC e REST)/Web rest/Criando Serviços WEB com REST|Criando Serviços WEB com REST]]
+[[5. Spring/4 Spring Web (Spring MVC e REST)/Web rest/Criando Serviços WEB com REST|Criando Serviços WEB com REST]]
 [[exercicios 1]]
 [[Criando Serviços WEB com REST e IOT (Encontros 2 e 3)]]
-[[1. Engenharia de Software/5. Spring/4 Spring Web (Spring MVC e REST)/Web rest/exercicios|exercicios]]
+[[5. Spring/4 Spring Web (Spring MVC e REST)/Web rest/exercicios|exercicios]]
 [[Aprofundamento em JavaScript, Promises e Backend com NodeJS]]

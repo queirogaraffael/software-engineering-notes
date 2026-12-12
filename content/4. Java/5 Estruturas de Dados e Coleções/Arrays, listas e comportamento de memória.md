@@ -5,7 +5,7 @@
 - Variáveis cujo tipo são classes não devem ser entendidas como caixas, mas sim  
 	“tentáculos” (ponteiros) para caixas
   
-![[1. Engenharia de Software/attachments/ca6873b6-182d-4f9c-96f4-c9e3bb734978/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/ca6873b6-182d-4f9c-96f4-c9e3bb734978/Attachments/Untitled.png|Untitled.png]]
   
 ## Valor "null”
   
@@ -17,13 +17,13 @@ p1 = new Product("TV", 900.00, 0);
 p2 = null;
 ```
   
-![[1. Engenharia de Software/attachments/32d22e12-cda2-4f81-9b6f-51b875315f57/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/32d22e12-cda2-4f81-9b6f-51b875315f57/Attachments/Untitled.png|Untitled.png]]
   
 ## Tipos primitivos são tipos valor
   
 - Em Java, tipos primitivos são tipos valor. Tipos valor são CAIXAS e não ponteiros.
   
-![[1. Engenharia de Software/attachments/8048d483-e186-4b24-abc5-b62092aac1e1/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/8048d483-e186-4b24-abc5-b62092aac1e1/Attachments/Untitled.png|Untitled.png]]
   
 ## Tipos primitivos e inicialização
   
@@ -42,7 +42,7 @@ System.out.println(p);
 	• char: caractere código 0  
 	• objeto: null
   
-![[1. Engenharia de Software/attachments/958a9388-4611-4e31-abf1-c5ec643dfcb9/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/958a9388-4611-4e31-abf1-c5ec643dfcb9/Attachments/Untitled.png|Untitled.png]]
   
 ## Tipos referência vs. tipos valor
   
@@ -65,7 +65,7 @@ System.out.println(p);
 	pelo programa (no heap), desalocando aqueles que não estão mais  
 	sendo utilizados.
 ## Desalocação por garbage collector
-![[1. Engenharia de Software/attachments/c982a314-5f51-4124-8225-9a67e868fbb0/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/c982a314-5f51-4124-8225-9a67e868fbb0/Attachments/Untitled.png|Untitled.png]]
 ## Desalocação por escopo
   
 ```java
@@ -78,9 +78,9 @@ void method1() {
 }
 ```
   
-![[1. Engenharia de Software/attachments/b2468c47-8b71-4201-956f-caa610377067/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/b2468c47-8b71-4201-956f-caa610377067/Attachments/Untitled.png|Untitled.png]]
 ## Outro exemplo:
-![[1. Engenharia de Software/attachments/4d1e0a17-de1d-4a1f-9334-303ee3d180ba/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/4d1e0a17-de1d-4a1f-9334-303ee3d180ba/Attachments/Untitled.png|Untitled.png]]
 ## Resumo
 - Objetos alocados dinamicamente, quando não possuem mais  
 	referência para eles, serão desalocados pelo garbage collector
@@ -106,9 +106,9 @@ void method1() {
 	• Tamanho fixo  
 	• Dificuldade para se realizar inserções e deleções
   
-![[1. Engenharia de Software/attachments/91f284de-1af9-4d40-9859-13e5f062e028/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/91f284de-1af9-4d40-9859-13e5f062e028/Attachments/Untitled.png|Untitled.png]]
   
-![[1. Engenharia de Software/attachments/a8efa7e1-72c1-4db4-a00b-558fb5cfe862/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a8efa7e1-72c1-4db4-a00b-558fb5cfe862/Attachments/Untitled.png|Untitled.png]]
 ```java
 package application;
 import java.util.Locale;
@@ -134,7 +134,7 @@ public class Program {
 ```
 ## Vetores - Parte 2
   
-![[1. Engenharia de Software/attachments/dcda75be-7523-4466-9607-be0718eea310/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/dcda75be-7523-4466-9607-be0718eea310/Attachments/Untitled.png|Untitled.png]]
   
 ```java
 if (vect[i] != null)
@@ -147,7 +147,7 @@ if (vect[i] != null)
 int x = 20;
 Object obj = x;
 ```
-![[1. Engenharia de Software/attachments/7ae01196-fb5d-4d20-ba29-90962d2b0b58/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/7ae01196-fb5d-4d20-ba29-90962d2b0b58/Attachments/Untitled.png|Untitled.png]]
 ## Unboxing - tipo referência para tipo primitivo
 - É o processo de conversão de um objeto tipo referência para um  
 	objeto tipo valor compatível
@@ -156,13 +156,13 @@ int x = 20;
 Object obj = x;
 int y = (int) obj;
 ```
-![[1. Engenharia de Software/attachments/f0bac583-63e6-4ba8-a3c4-a57e4456b2ab/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f0bac583-63e6-4ba8-a3c4-a57e4456b2ab/Attachments/Untitled.png|Untitled.png]]
 # Wrapper classes
 - São classes equivalentes aos tipos primitivos
 - Boxing e unboxing é natural na linguagem
 - Uso comum: campos de entidades em sistemas de informação (IMPORTANTE!)  
 	• Pois tipos referência (classes) aceitam valor null e usufruem dos recursos OO
-![[1. Engenharia de Software/attachments/a4cf4c3d-90ef-46b2-ab3d-86485aa20ef3/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a4cf4c3d-90ef-46b2-ab3d-86485aa20ef3/Attachments/Untitled.png|Untitled.png]]
 # Laço "for each”
 - Sintaxe opcional e simplificada para percorrer coleções
 ```java
@@ -199,7 +199,7 @@ for (String obj : vect) {
 - Desvantagens:  
 	• Acesso sequencial aos elementos *
   
-![[1. Engenharia de Software/attachments/a425ce04-340b-4958-808a-ab944750b84c/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a425ce04-340b-4958-808a-ab944750b84c/Attachments/Untitled.png|Untitled.png]]
 # Listas - Parte 2
 - Tamanho da lista: size()
 - Obter o elemento de uma posição: get(position)
@@ -245,7 +245,7 @@ System.out.println(name);
 - Declaração e instanciação
 - Acesso aos elementos / como percorrer uma matriz
 - Propriedade length
-![[1. Engenharia de Software/attachments/a980a624-388d-4311-89b3-1c6a1fc600b5/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a980a624-388d-4311-89b3-1c6a1fc600b5/Attachments/Untitled.png|Untitled.png]]
 ```java
 		int n = sc.nextInt();
 		int[][] mat = new int[n][n];

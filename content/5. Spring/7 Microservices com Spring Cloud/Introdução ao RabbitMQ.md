@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/392f4e82-38fc-4fe2-a0a1-148702204da5/Attachments/RabbitMQ.jpg]]
-![[1. Engenharia de Software/attachments/67018585-86dc-4a3a-ba6a-043c8ac85abe/Attachments/RabbitMQ.png]]
+![[Attachments/392f4e82-38fc-4fe2-a0a1-148702204da5/Attachments/RabbitMQ.jpg]]
+![[Attachments/67018585-86dc-4a3a-ba6a-043c8ac85abe/Attachments/RabbitMQ.png]]
 O **RabbitMQ** é um sistema de mensageria (_message broker_) open-source amplamente utilizado para permitir que diferentes partes de um sistema conversem de forma assíncrona. Ele atua como um intermediário, garantindo que mensagens sejam enviadas, roteadas e entregues corretamente.
 
 > Resumo: Pense no RabbitMQ como uma agência de correios avançada. Ele aceita cartas (mensagens), verifica o endereço e o tipo de entrega, e as coloca na caixa postal correta (fila) para que o destinatário (consumidor) as pegue quando puder.

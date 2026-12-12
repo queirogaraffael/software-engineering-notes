@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/2c129b56-5f7b-42cb-9be6-64dacd96e784/Attachments/image.png|image.png]]
+![[Attachments/2c129b56-5f7b-42cb-9be6-64dacd96e784/Attachments/image.png|image.png]]
 A topologia em barramento, ou linear, é uma configuração de rede na qual todas as máquinas são conectadas a um único cabo central, que funciona como a "espinha dorsal" da rede. Este cabo principal é o barramento.
 A imagem abaixo ilustra essa arquitetura, onde múltiplos computadores compartilham o mesmo meio físico de transmissão.
 ---

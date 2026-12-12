@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/e999465c-c7f5-45dc-ad9a-d9c13b035806/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/738bff62-3794-40d9-894d-977bc1c820e4/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/e999465c-c7f5-45dc-ad9a-d9c13b035806/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/738bff62-3794-40d9-894d-977bc1c820e4/Attachments/Untitled.png|Untitled.png]]
 AWS SQS (Amazon Simple Queue Service) é um serviço de fila de mensagens totalmente gerenciado oferecido pela Amazon Web Services (AWS). Ele permite que você envie, armazene e receba mensagens entre componentes de sistemas distribuídos, facilitando a comunicação assíncrona entre esses componentes.
 Aqui estão algumas características e benefícios do AWS SQS:
 1. **Mensagens Assíncronas:** SQS permite que diferentes partes de um sistema se comuniquem de forma assíncrona, o que significa que o emissor e o receptor não precisam estar ativos ao mesmo tempo.

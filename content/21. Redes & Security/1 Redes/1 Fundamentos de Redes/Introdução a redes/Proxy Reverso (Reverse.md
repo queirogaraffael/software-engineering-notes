@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/a5dce1d9-1edf-44ef-a727-2f0e49ce664e/Attachments/Screenshot_2025-05-20_123148.png|Screenshot_2025-05-20_123148.png]]
-![[1. Engenharia de Software/attachments/93481d82-cb3c-4cdb-8415-3df117ba8ae9/Attachments/Screenshot_2025-05-20_135230.png]]
+![[Attachments/a5dce1d9-1edf-44ef-a727-2f0e49ce664e/Attachments/Screenshot_2025-05-20_123148.png|Screenshot_2025-05-20_123148.png]]
+![[Attachments/93481d82-cb3c-4cdb-8415-3df117ba8ae9/Attachments/Screenshot_2025-05-20_135230.png]]
 Um **proxy reverso** é um intermediário que atua em nome do **servidor**, gerenciando e otimizando o tráfego entre a Internet e os servidores de backend. Ele é fundamental para segurança, desempenho e escalabilidade em infraestruturas modernas.
 ---
 ## **O que é um Proxy Reverso?**

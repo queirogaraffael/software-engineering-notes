@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/81a8f0c9-5e9f-44fc-b61f-898b7ce1c767/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/81a8f0c9-5e9f-44fc-b61f-898b7ce1c767/Attachments/Untitled.png|Untitled.png]]
 AWS Batch é um serviço fornecido pela Amazon Web Services (AWS) que permite a desenvolvedores, cientistas e engenheiros executar centenas, milhares ou até milhões de jobs de computação em lote de forma fácil e eficiente na AWS. A computação em lote envolve a execução de uma série de programas ("jobs") em um computador sem intervenção manual.
 ### Principais Recursos do AWS Batch:
 1. **Definições de Jobs e Filas**: Permite definir jobs com parâmetros e especificar requisitos de recursos (como vCPUs e memória). Os jobs podem ser enviados para filas, que determinam onde e quando eles serão executados.

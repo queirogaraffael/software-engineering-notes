@@ -2,4 +2,4 @@
 [[Par trançado]]
 [[Fibra óptica]]
 [[Cabeamento estruturado]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/1 Fundamentos de Redes/Cabeamento de rede/Cabeamento de rede|Cabeamento de rede]]
+[[21. Redes & Security/1 Redes/1 Fundamentos de Redes/Cabeamento de rede/Cabeamento de rede|Cabeamento de rede]]

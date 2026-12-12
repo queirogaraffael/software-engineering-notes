@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/04025d61-2a31-47d6-8bba-7fd1019d7db9/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/04025d61-2a31-47d6-8bba-7fd1019d7db9/Attachments/Untitled.png|Untitled.png]]
 ### VMs (Máquinas Virtuais)
 - **Arquitetura:** Cada VM roda um sistema operacional completo sobre um hypervisor.
 - **Uso de Recursos:** Maior uso de recursos (memória, armazenamento, CPU).

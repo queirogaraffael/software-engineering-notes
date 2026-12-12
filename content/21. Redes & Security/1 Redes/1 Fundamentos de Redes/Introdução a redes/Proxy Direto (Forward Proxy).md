@@ -1,5 +1,5 @@
 [[O que é Proxy]]
-![[1. Engenharia de Software/attachments/25eed569-e130-474d-a31b-7f43fc481423/Attachments/Screenshot_2025-05-20_132637.png]]
+![[Attachments/25eed569-e130-474d-a31b-7f43fc481423/Attachments/Screenshot_2025-05-20_132637.png]]
 Um **proxy direto** (ou _forward proxy_) é um intermediário que atua em nome do **cliente**, facilitando ou gerenciando a comunicação entre dispositivos locais e servidores remotos na Internet. Entenda seus usos, vantagens, desvantagens e contexto atual:
 ---
 ## **O que é um Proxy Direto?**

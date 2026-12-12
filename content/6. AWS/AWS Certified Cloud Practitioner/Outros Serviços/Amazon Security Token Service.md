@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/81731a72-4cb1-4683-b805-ad652404a7a1/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/81731a72-4cb1-4683-b805-ad652404a7a1/Attachments/Untitled.png|Untitled.png]]
 O Amazon Security Token Service (STS) é um serviço da Amazon Web Services (AWS) que permite a criação de credenciais de segurança temporárias para usuários ou serviços que precisam acessar recursos da AWS. Essas credenciais temporárias são ideais para cenários em que você não quer ou não pode usar credenciais de longa duração, como chaves de acesso permanentes.
 Aqui estão algumas das principais características e usos do AWS STS:
 1. **Credenciais Temporárias**: STS gera credenciais de segurança temporárias que consistem em uma chave de acesso, uma chave secreta e um token de sessão. Essas credenciais são válidas por um período limitado, geralmente entre 15 minutos e 36 horas, dependendo da configuração.

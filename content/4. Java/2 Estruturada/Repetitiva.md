@@ -1,7 +1,7 @@
   
 ### Debug
   
-![[1. Engenharia de Software/attachments/6e80d9a4-3374-4580-8656-66a8721fbfa7/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/6e80d9a4-3374-4580-8656-66a8721fbfa7/Attachments/Untitled.png|Untitled.png]]
   
 ### While
   
@@ -18,13 +18,13 @@ while ( condição ) {
   
 - Quando usar: quando se sabe previamente a quantidade de repetições, ou o intervalo de valores.
   
-![[1. Engenharia de Software/attachments/a4f975ef-d3a7-4ca8-ae89-d08dac2fea2b/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a4f975ef-d3a7-4ca8-ae89-d08dac2fea2b/Attachments/Untitled.png|Untitled.png]]
   
   
-![[1. Engenharia de Software/attachments/b5971b10-6672-49ea-92bf-961d1b7f818e/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/b5971b10-6672-49ea-92bf-961d1b7f818e/Attachments/Untitled.png|Untitled.png]]
   
   
-![[1. Engenharia de Software/attachments/f1683d5f-83ec-40a3-8130-d299dacf4bcc/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f1683d5f-83ec-40a3-8130-d299dacf4bcc/Attachments/Untitled.png|Untitled.png]]
   
 ### do-while
   

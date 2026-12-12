@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/2d465cb9-2153-4aa1-a824-f5ba357295bd/Attachments/d9812440-5bb7-4fa6-bbb9-fa00fe96a739.png]]
+![[Attachments/2d465cb9-2153-4aa1-a824-f5ba357295bd/Attachments/d9812440-5bb7-4fa6-bbb9-fa00fe96a739.png]]
 ## Conceitos de Integração Contínua (CI) e Entrega Contínua (CD)
 ### O que é Integração Contínua (CI)?
 A **Integração Contínua (Continuous Integration – CI)** é uma prática essencial no desenvolvimento moderno de software. Ela consiste em **compilar, testar e validar o código automaticamente sempre que um desenvolvedor faz um commit no repositório** — o que normalmente ocorre diversas vezes ao dia.

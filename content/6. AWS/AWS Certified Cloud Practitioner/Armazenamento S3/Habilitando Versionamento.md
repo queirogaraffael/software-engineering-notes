@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/7ce7e5d4-df0c-4c95-be65-cfd2415f333e/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/7ce7e5d4-df0c-4c95-be65-cfd2415f333e/Attachments/Untitled.png|Untitled.png]]
 O versionamento de buckets no Amazon S3 é um recurso que permite manter múltiplas versões de um objeto em um bucket. Isso significa que, se você modificar ou excluir um objeto, o S3 não remove permanentemente a versão anterior do objeto; em vez disso, ele armazena cada versão separadamente, permitindo que você acesse e restaure versões anteriores conforme necessário.
 ### Benefícios do Versionamento de Buckets
 1. **Proteção Contra Exclusões Acidentais**:

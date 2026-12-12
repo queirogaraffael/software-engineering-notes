@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/a1389f83-dcd9-4f92-be8c-3d9bcde4c73d/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a1389f83-dcd9-4f92-be8c-3d9bcde4c73d/Attachments/Untitled.png|Untitled.png]]
 O AWS Storage Gateway é um serviço híbrido de armazenamento que conecta o armazenamento local a serviços de armazenamento baseados na nuvem da AWS. Ele permite que as empresas integrem perfeitamente seus ambientes de TI locais com a infraestrutura de armazenamento em nuvem da AWS, oferecendo uma maneira eficiente de expandir a capacidade de armazenamento e garantir a continuidade dos negócios. O Storage Gateway suporta vários casos de uso, incluindo backup e recuperação de desastres, migração de dados para a nuvem e integração de aplicativos baseados na nuvem com dados locais.
 ### Principais Modos de Operação do AWS Storage Gateway
 1. **File Gateway (Gateway de Arquivos)**:

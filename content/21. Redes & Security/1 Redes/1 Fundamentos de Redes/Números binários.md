@@ -13,4 +13,4 @@
 [[Ordenação de Bytes (Endianness)]]
 [[Unidades de grandeza]]
 [[Exemplos Práticos de Uso de Binários]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/1 Fundamentos de Redes/Números binários/Questões|Questões]]
+[[21. Redes & Security/1 Redes/1 Fundamentos de Redes/Números binários/Questões|Questões]]

@@ -33,4 +33,4 @@ Se precisar de mais detalhes ou ajuda com um cenário específico, é só avisar
   
 - É interessante caso você utilizar o linux, criar um volume antes de criar um container para a imagem do linux.
   
-![[1. Engenharia de Software/attachments/6ca07464-a0e4-4ecf-983f-28ddc6b6c108/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/6ca07464-a0e4-4ecf-983f-28ddc6b6c108/Attachments/Untitled.png|Untitled.png]]

@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/5d09b5bd-3971-481b-8630-f8c4b88e584f/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/03600328-20ae-47b9-bb94-cdaceacc672c/Attachments/Screenshot_2025-07-15_101710.png]]
+![[Attachments/5d09b5bd-3971-481b-8630-f8c4b88e584f/Attachments/image.png|image.png]]
+![[Attachments/03600328-20ae-47b9-bb94-cdaceacc672c/Attachments/Screenshot_2025-07-15_101710.png]]
 Modulação é o processo de converter dados digitais (sequências de 0s e 1s) em um sinal analógico para transmissão. Uma das técnicas utilizadas para isso é a **Modulação por Amplitude de Pulso (PAM - Pulse Amplitude Modulation)**, que converte os níveis lógicos em diferentes níveis de tensão.
 O número que acompanha a sigla PAM (ex: PAM2, PAM4) indica a quantidade de níveis de tensão utilizados na modulação.
 ---

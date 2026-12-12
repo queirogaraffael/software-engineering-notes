@@ -6,7 +6,7 @@
 [[A camada Link de Dados]]
 [[A camada Física]]
 [[O processo de desencapsulamento]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/2 Protocolos e Modelo TCP IP/Protocolos de aplicação/Teste]]
+[[21. Redes & Security/1 Redes/2 Protocolos e Modelo TCP IP/Protocolos de aplicação/Teste]]
 ![[People d3d4a077442a82dfb0d8014512d331ec_all.csv]]
 ![[People d3d4a077442a82dfb0d8014512d331ec_all.csv]]
 ![[People d3d4a077442a82dfb0d8014512d331ec_all.csv]]

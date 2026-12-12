@@ -1,7 +1,7 @@
-![[1. Engenharia de Software/attachments/c5d88cc0-32a8-4650-9e61-c0b1b0219205/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/a47b114b-41d6-485c-b273-31c6f9de0b06/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/2231350e-764d-41fe-94a0-d90f1fc6122f/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/c4b989b9-3977-4f7f-9b0a-c409191d5485/Attachments/image.png|image.png]]
+![[Attachments/c5d88cc0-32a8-4650-9e61-c0b1b0219205/Attachments/image.png|image.png]]
+![[Attachments/a47b114b-41d6-485c-b273-31c6f9de0b06/Attachments/image.png|image.png]]
+![[Attachments/2231350e-764d-41fe-94a0-d90f1fc6122f/Attachments/image.png|image.png]]
+![[Attachments/c4b989b9-3977-4f7f-9b0a-c409191d5485/Attachments/image.png|image.png]]
 O Modelo de Referência OSI (Open Systems Interconnection) é um modelo conceitual que padroniza as funções de um sistema de comunicação ou de rede em sete camadas de abstração. 1 Cada camada serve à camada acima dela e é servida pela camada abaixo.
 ---
 ## As Sete Camadas do Modelo OSI

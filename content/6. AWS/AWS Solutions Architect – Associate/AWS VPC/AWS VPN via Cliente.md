@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/9ccb6fbf-002f-4536-9039-dd005cc79f1d/Attachments/Screenshot_from_2026-01-17_15-26-31.png]]
+![[Attachments/9ccb6fbf-002f-4536-9039-dd005cc79f1d/Attachments/Screenshot_from_2026-01-17_15-26-31.png]]
 A **AWS Client VPN** é um serviço gerenciado que permite o acesso seguro a recursos da AWS e redes locais de qualquer lugar, utilizando um cliente de VPN baseado em software.
 ---
 ## Arquitetura da Solução

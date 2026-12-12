@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/daac9911-6731-442e-a470-93334d5b28e5/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/daac9911-6731-442e-a470-93334d5b28e5/Attachments/Untitled.png|Untitled.png]]
 ### Expondo Portas
 1. **Expor Portas no Dockerfile**: Use a instrução `EXPOSE` no seu `Dockerfile` para indicar que o contêiner vai ouvir nas portas especificadas. Isso não publica a porta, mas serve como uma forma de documentação.
     

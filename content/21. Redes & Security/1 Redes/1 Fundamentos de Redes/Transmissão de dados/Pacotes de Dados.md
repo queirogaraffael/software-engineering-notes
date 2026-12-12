@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/2bcff9ac-59eb-4a24-a90d-dce517ef23b3/Attachments/image.png|image.png]]
+![[Attachments/2bcff9ac-59eb-4a24-a90d-dce517ef23b3/Attachments/image.png|image.png]]
 Em redes de computadores, as informações não são enviadas como um fluxo contínuo e único. Em vez disso, dados maiores, como arquivos, e-mails ou vídeos, são divididos em pequenos blocos gerenciáveis chamados **pacotes de dados**.
 ---
 ### **Estrutura de um Pacote**

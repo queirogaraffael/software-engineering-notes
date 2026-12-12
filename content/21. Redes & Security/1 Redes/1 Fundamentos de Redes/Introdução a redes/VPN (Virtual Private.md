@@ -1,14 +1,14 @@
-![[1. Engenharia de Software/attachments/369a32b5-1d60-41b2-9ff4-c6e996140820/Attachments/Screenshot_2025-05-20_212736.png]]
-![[1. Engenharia de Software/attachments/3732b62d-9389-4fa7-8c49-d6d0e4728da4/Attachments/Screenshot_2025-05-21_101250.png]]
-![[1. Engenharia de Software/attachments/e5625c77-c662-43aa-8c11-00c3096c87f2/Attachments/Screenshot_2025-05-21_101517.png]]
-![[1. Engenharia de Software/attachments/6682f3d8-97fa-4b88-bb4b-3d151309f0cf/Attachments/Screenshot_2025-05-20_212829.png]]
-![[1. Engenharia de Software/attachments/fa3042d1-6db8-4cb7-9e5d-71510962cc06/Attachments/Screenshot_2025-05-21_101000.png]]
-![[1. Engenharia de Software/attachments/d86fa6c3-3c8b-4120-8467-6f8a55ef7a53/Attachments/Screenshot_2025-05-21_101525.png]]
-![[1. Engenharia de Software/attachments/fd1488a9-5781-4f07-a929-551c60f70b0d/Attachments/Screenshot_2025-05-20_213347.png]]
-![[1. Engenharia de Software/attachments/2aaf343f-7661-43cb-b2c0-72d737b44fa3/Attachments/Screenshot_2025-05-21_101143.png]]
+![[Attachments/369a32b5-1d60-41b2-9ff4-c6e996140820/Attachments/Screenshot_2025-05-20_212736.png]]
+![[Attachments/3732b62d-9389-4fa7-8c49-d6d0e4728da4/Attachments/Screenshot_2025-05-21_101250.png]]
+![[Attachments/e5625c77-c662-43aa-8c11-00c3096c87f2/Attachments/Screenshot_2025-05-21_101517.png]]
+![[Attachments/6682f3d8-97fa-4b88-bb4b-3d151309f0cf/Attachments/Screenshot_2025-05-20_212829.png]]
+![[Attachments/fa3042d1-6db8-4cb7-9e5d-71510962cc06/Attachments/Screenshot_2025-05-21_101000.png]]
+![[Attachments/d86fa6c3-3c8b-4120-8467-6f8a55ef7a53/Attachments/Screenshot_2025-05-21_101525.png]]
+![[Attachments/fd1488a9-5781-4f07-a929-551c60f70b0d/Attachments/Screenshot_2025-05-20_213347.png]]
+![[Attachments/2aaf343f-7661-43cb-b2c0-72d737b44fa3/Attachments/Screenshot_2025-05-21_101143.png]]
   
-![[1. Engenharia de Software/attachments/a977d40e-efa3-4eaf-8451-243c16ba84fd/Attachments/Screenshot_2025-05-20_213733.png]]
-![[1. Engenharia de Software/attachments/03b366b6-a61f-4b0d-9375-546aefad8120/Attachments/Screenshot_2025-05-21_101432.png]]
+![[Attachments/a977d40e-efa3-4eaf-8451-243c16ba84fd/Attachments/Screenshot_2025-05-20_213733.png]]
+![[Attachments/03b366b6-a61f-4b0d-9375-546aefad8120/Attachments/Screenshot_2025-05-21_101432.png]]
 Uma **VPN** é uma rede privada virtual que cria uma conexão segura e criptografada sobre uma rede pública (como a Internet). Ela permite interligar redes, dispositivos ou usuários de forma segura, simulando uma rede física privada. Abaixo, os principais tópicos:
 ---
 ## **1. VPN Site-to-Site**

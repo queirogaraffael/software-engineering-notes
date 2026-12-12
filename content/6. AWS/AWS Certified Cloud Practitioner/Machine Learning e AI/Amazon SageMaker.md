@@ -1,5 +1,5 @@
 - Criar uma IA
-![[1. Engenharia de Software/attachments/0232d1a6-2c57-4177-a841-202795938434/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/0232d1a6-2c57-4177-a841-202795938434/Attachments/Untitled.png|Untitled.png]]
 O **Amazon SageMaker** é um serviço totalmente gerenciado da Amazon Web Services (AWS) que facilita o desenvolvimento, treinamento e implantação de modelos de aprendizado de máquina (machine learning) em escala. Ele oferece uma ampla gama de ferramentas e funcionalidades que permitem a cientistas de dados, engenheiros de dados e desenvolvedores criar, treinar, ajustar, implantar e gerenciar modelos de machine learning de forma eficiente e econômica.
 ### Principais Funcionalidades do Amazon SageMaker
 1. **Ambientes de Desenvolvimento Integrado (IDEs)**:

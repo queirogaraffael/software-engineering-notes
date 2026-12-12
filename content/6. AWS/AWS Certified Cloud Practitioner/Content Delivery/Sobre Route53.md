@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/f24d6376-bd7d-4e1f-906a-f27421fabb66/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f24d6376-bd7d-4e1f-906a-f27421fabb66/Attachments/Untitled.png|Untitled.png]]
 O Amazon Route 53 é um serviço de DNS (Domain Name System) gerenciado pela AWS (Amazon Web Services) que oferece uma maneira escalável e altamente disponível para gerenciar domínios e rotear o tráfego da internet. Aqui está um resumo das principais funcionalidades do Route 53 em português:
 ### Principais Funcionalidades:
 1. **Gerenciamento de DNS**:

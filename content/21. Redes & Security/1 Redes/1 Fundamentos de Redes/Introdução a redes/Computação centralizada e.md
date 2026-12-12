@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/f89e7743-54c0-46c5-885c-45ee578e62ec/Attachments/Screenshot_2025-05-19_121241.png]]
+![[Attachments/f89e7743-54c0-46c5-885c-45ee578e62ec/Attachments/Screenshot_2025-05-19_121241.png]]
 A **computação centralizada** é um modelo em que todo o processamento de dados e execução de aplicações ocorre em um **sistema central** (como um mainframe ou servidor poderoso), enquanto os dispositivos conectados a ele, chamados de **terminais**, são responsáveis apenas pela entrada e saída de informações. Esse modelo foi predominante antes da popularização dos computadores pessoais e ainda é usado em contextos específicos.
 ---
 ### **1. Processador Central (Mainframe/Servidor)**

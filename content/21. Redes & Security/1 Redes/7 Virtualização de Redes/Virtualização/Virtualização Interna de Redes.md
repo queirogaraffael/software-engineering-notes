@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/52c6489e-fda5-47f7-bc15-2e724eb28a11/Attachments/image.png|image.png]]
+![[Attachments/52c6489e-fda5-47f7-bc15-2e724eb28a11/Attachments/image.png|image.png]]
 A virtualização interna de redes é uma capacidade fundamental dos ambientes virtualizados que permite a criação de redes lógicas e funcionais **dentro de um único computador ou servidor físico (host)**.
 Essa funcionalidade é gerenciada pelo **Hypervisor**, o software de virtualização que opera diretamente sobre o hardware.
 ## Arquitetura e Funcionamento

@@ -29,5 +29,5 @@
 [[Latência]]
 [[Melhor Esforço (Best Effort)]]
 [[Qualidade de serviço ( DoS )]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/1 Fundamentos de Redes/Transmissão de dados/Transmissão de dados|Transmissão de dados]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/1 Fundamentos de Redes/Transmissão de dados/Questões|Questões]]
+[[21. Redes & Security/1 Redes/1 Fundamentos de Redes/Transmissão de dados/Transmissão de dados|Transmissão de dados]]
+[[21. Redes & Security/1 Redes/1 Fundamentos de Redes/Transmissão de dados/Questões|Questões]]

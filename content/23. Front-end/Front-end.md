@@ -3,7 +3,7 @@
 [[Bootstrap]]
 [[Javascript]]
 [[React + Next.js]]
-[[1. Engenharia de Software/23. Front-end/Exercícios]]
+[[23. Front-end/Exercícios]]
   
 #### Projetos
 [[Projetos]]  

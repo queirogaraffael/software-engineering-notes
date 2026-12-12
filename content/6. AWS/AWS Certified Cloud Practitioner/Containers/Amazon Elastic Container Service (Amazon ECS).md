@@ -26,7 +26,7 @@ Amazon Elastic Container Service (Amazon ECS) é um serviço de orquestração d
 - **Data Processing e Machine Learning**: Execução de pipelines de processamento de dados e treinamento de modelos de machine learning em contêineres.
 - **Aplicações Empresariais e Híbridas**: Suporte para cargas de trabalho empresariais tradicionais e aplicativos híbridos que combinam recursos de contêiner com outros serviços.
 Amazon ECS é uma solução poderosa e flexível para a orquestração de contêineres, permitindo que empresas de todos os tamanhos executem aplicações em contêineres com alta disponibilidade, segurança e eficiência. Ele é amplamente utilizado para modernizar aplicativos, implementar novas soluções de microserviços e otimizar pipelines de DevOps.
-![[1. Engenharia de Software/attachments/01576ecd-e45d-4896-9238-800639de7b50/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/01576ecd-e45d-4896-9238-800639de7b50/Attachments/Untitled.png|Untitled.png]]
 O Amazon Elastic Container Registry (ECR) é um serviço totalmente gerenciado pela Amazon Web Services (AWS) que facilita o armazenamento, gerenciamento e implantação de imagens de contêiner Docker. Ele é integrado com o Amazon Elastic Container Service (ECS), Amazon Elastic Kubernetes Service (EKS) e outras ferramentas de gerenciamento de contêineres, permitindo fluxos de trabalho contínuos de CI/CD (Integração Contínua/Entrega Contínua) e a implantação de aplicativos em contêineres.
 ### Características do Amazon Elastic Container Registry (ECR)
 1. **Armazenamento e Gerenciamento de Imagens de Contêiner**:

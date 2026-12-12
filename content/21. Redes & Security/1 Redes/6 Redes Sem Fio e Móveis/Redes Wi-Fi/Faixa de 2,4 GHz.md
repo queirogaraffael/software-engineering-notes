@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/743cd614-e6bc-41fb-9315-3f746cfebcb1/Attachments/Screenshot_2025-07-09_110242.png]]
-![[1. Engenharia de Software/attachments/07069a88-07ca-4706-ac84-b48c9516e304/Attachments/image.png|image.png]]
+![[Attachments/743cd614-e6bc-41fb-9315-3f746cfebcb1/Attachments/Screenshot_2025-07-09_110242.png]]
+![[Attachments/07069a88-07ca-4706-ac84-b48c9516e304/Attachments/image.png|image.png]]
 A faixa de 2,4 GHz é um espectro de frequência do tipo ISM (Industrial, Scientific and Medical) que vai de 2.400 MHz a 2.483,5 MHz1. Ela é dividida em 13 canais, cada um com 5 MHz de largura. No Brasil, todos os 13 canais estão disponíveis para uso, diferentemente de países como EUA e Canadá, onde os canais 12 e 13 não podem ser utilizados.
 ---
 ### **Canais Sem Sobreposição**

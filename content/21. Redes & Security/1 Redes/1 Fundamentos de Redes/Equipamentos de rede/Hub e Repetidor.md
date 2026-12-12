@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/532aea06-cfeb-4a4c-8503-9a15a0f9f386/Attachments/image.png|image.png]]
+![[Attachments/532aea06-cfeb-4a4c-8503-9a15a0f9f386/Attachments/image.png|image.png]]
 Tanto o hub quanto o repetidor são dispositivos simples de rede que trabalham com a regeneração de sinais.
 ### **Repetidor**
 O repetidor é um equipamento que funciona como um amplificador de sinais. Sua função é regenerar os sinais que recebe para, em seguida, transmiti-los a outro segmento da rede, permitindo que a rede alcance distâncias maiores.

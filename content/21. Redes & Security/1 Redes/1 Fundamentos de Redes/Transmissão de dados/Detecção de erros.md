@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/7bda4a36-3c22-4636-a79c-780fe52b98a7/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/12beccd4-8cfd-48a7-954e-69e3e29aea59/Attachments/image.png|image.png]]
+![[Attachments/7bda4a36-3c22-4636-a79c-780fe52b98a7/Attachments/image.png|image.png]]
+![[Attachments/12beccd4-8cfd-48a7-954e-69e3e29aea59/Attachments/image.png|image.png]]
 Durante a transmissão de dados em uma rede, diversos problemas podem ocorrer, corrompendo as informações. Para garantir a integridade dos dados, são utilizadas técnicas de detecção de erros, que permitem ao receptor verificar se um pacote foi alterado durante o percurso.
 ---
 ### **Técnicas Comuns de Detecção de Erros**

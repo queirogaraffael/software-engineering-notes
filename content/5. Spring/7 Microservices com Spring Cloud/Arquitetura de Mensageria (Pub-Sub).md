@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/96439fa3-0a2c-4e3e-9ea6-b67757d8fee7/Attachments/Screenshot_2025-09-14_140749.png]]
+![[Attachments/96439fa3-0a2c-4e3e-9ea6-b67757d8fee7/Attachments/Screenshot_2025-09-14_140749.png]]
 Esta arquitetura é um padrão de design que permite que diferentes sistemas se comuniquem de forma **desacoplada**. Em vez de se conectarem diretamente, eles trocam informações através de uma camada central, conhecida como **Broker**.
 Essa abordagem aumenta a resiliência, escalabilidade e flexibilidade de uma aplicação.
 ---

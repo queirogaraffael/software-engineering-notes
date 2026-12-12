@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/a56d63c1-1912-4d11-86a2-c7ec294276dc/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a56d63c1-1912-4d11-86a2-c7ec294276dc/Attachments/Untitled.png|Untitled.png]]
 AWS SNS (Amazon Simple Notification Service) é um serviço de notificação totalmente gerenciado da Amazon Web Services (AWS). Ele facilita o envio de notificações a partir de aplicações para uma grande quantidade de destinatários ou serviços de forma rápida e eficiente.
 Aqui estão algumas características e benefícios do AWS SNS:
 1. **Publicação/Subscrição:** SNS segue o modelo de publicação/subscrição (pub/sub), onde as mensagens são publicadas em "tópicos". Os assinantes podem se inscrever nesses tópicos para receber as mensagens publicadas.

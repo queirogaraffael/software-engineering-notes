@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/3dde5cac-2b15-4724-ba6d-ff7cd3d51d76/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/6e2bc0f4-093c-4d1d-947f-d7ad64871b7d/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3dde5cac-2b15-4724-ba6d-ff7cd3d51d76/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/6e2bc0f4-093c-4d1d-947f-d7ad64871b7d/Attachments/Untitled.png|Untitled.png]]
 Amazon Neptune é um serviço de banco de dados grafo totalmente gerenciado oferecido pela Amazon Web Services (AWS). Ele é projetado para armazenar e consultar relações complexas e interconexões entre dados, o que é útil para uma variedade de casos de uso, incluindo redes sociais, detecção de fraudes, motores de recomendação e mais. Neptune suporta os dois principais modelos de grafos: grafos de propriedades e grafos RDF (Resource Description Framework).
 ### Características do Amazon Neptune
 1. **Modelos de Dados de Grafos**:

@@ -23,11 +23,11 @@
 [[AWS Machine Learning e AI]]
 [[AWS Monitoring, Observability & Auditing]]
 [[AWS Organizations, IAM Avançado, Identity Center, Directory Services e Control Tower]]
-[[1. Engenharia de Software/6. AWS/AWS Solutions Architect – Associate/AWS VPC]]
+[[6. AWS/AWS Solutions Architect – Associate/AWS VPC]]
 [[AWS Disaster Recovery & Migration]]
 [[Amazon API Gateway]]
 [[AWS Elastic Beanstalk]]
-[[1. Engenharia de Software/6. AWS/AWS Solutions Architect – Associate/Outros Serviços|Outros Serviços]]
+[[6. AWS/AWS Solutions Architect – Associate/Outros Serviços|Outros Serviços]]
 ## Principais confusões
 [[KMS x Secrets Manager x Parameter Store]]
 [[Internet Gateway vs NAT Gateway na AWS]]

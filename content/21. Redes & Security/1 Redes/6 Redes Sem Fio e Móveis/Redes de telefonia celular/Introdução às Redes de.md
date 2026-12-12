@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/782d0e13-b594-48bb-9643-81f2264869b1/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/ffe21513-8b35-459e-b2d2-3fab20448f76/Attachments/image.png|image.png]]
+![[Attachments/782d0e13-b594-48bb-9643-81f2264869b1/Attachments/image.png|image.png]]
+![[Attachments/ffe21513-8b35-459e-b2d2-3fab20448f76/Attachments/image.png|image.png]]
 As redes de telefonia celular são a infraestrutura que permite a comunicação sem fio para nossos celulares (smartphones). O nome "celular" vem da forma como a área de cobertura é dividida: em pequenas áreas geográficas chamadas **células**. Cada célula possui um equipamento central que garante a conexão dos dispositivos móveis.
 Para que tudo funcione, essa rede é construída a partir de três componentes básicos e interligados.
 ---

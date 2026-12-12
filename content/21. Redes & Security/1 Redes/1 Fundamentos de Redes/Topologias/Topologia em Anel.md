@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/ef821518-e43a-4250-be0d-9b72a0787e51/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/81e756f1-772b-4ec9-b23f-22af367f2fce/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/09b6ff6b-500c-4a36-9faa-8e1026e9a14f/Attachments/image.png|image.png]]
+![[Attachments/ef821518-e43a-4250-be0d-9b72a0787e51/Attachments/image.png|image.png]]
+![[Attachments/81e756f1-772b-4ec9-b23f-22af367f2fce/Attachments/image.png|image.png]]
+![[Attachments/09b6ff6b-500c-4a36-9faa-8e1026e9a14f/Attachments/image.png|image.png]]
 A topologia em anel é uma configuração de rede em que os dispositivos são conectados em um caminho circular, formando um anel fechado. Cada dispositivo é conectado diretamente a exatamente dois outros, um de cada lado.
 As imagens abaixo ilustram a estrutura física de uma topologia em anel, com os computadores interligados em um circuito fechado.
 ---

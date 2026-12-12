@@ -1,8 +1,8 @@
 A **conexão ponto a ponto** é um tipo fundamental de ligação em redes, estabelecendo um caminho de comunicação direto e exclusivo entre dois dispositivos ou nós. É uma forma de comunicação dedicada e não deve ser confundida com as "redes ponto a ponto" (Peer-to-Peer), que são um modelo de arquitetura de rede.
-![[1. Engenharia de Software/attachments/07d45456-2f75-4e40-b017-8cd076956fe5/Attachments/Screenshot_2025-06-02_083631.png]]
-![[1. Engenharia de Software/attachments/ee4f53a2-bc23-4f2e-8649-ffcf2c147bc8/Attachments/Screenshot_2025-06-02_083653.png]]
-![[1. Engenharia de Software/attachments/4245f584-3521-498c-a9b2-98394c66f96d/Attachments/Screenshot_2025-06-02_083603.png]]
-![[1. Engenharia de Software/attachments/d25efdea-220b-4b3d-9763-07e4796d01ea/Attachments/Screenshot_2025-06-02_083703.png]]
+![[Attachments/07d45456-2f75-4e40-b017-8cd076956fe5/Attachments/Screenshot_2025-06-02_083631.png]]
+![[Attachments/ee4f53a2-bc23-4f2e-8649-ffcf2c147bc8/Attachments/Screenshot_2025-06-02_083653.png]]
+![[Attachments/4245f584-3521-498c-a9b2-98394c66f96d/Attachments/Screenshot_2025-06-02_083603.png]]
+![[Attachments/d25efdea-220b-4b3d-9763-07e4796d01ea/Attachments/Screenshot_2025-06-02_083703.png]]
 ### O que é uma Conexão Ponto a Ponto?
 Uma conexão ponto a ponto implica que há um elo direto e dedicado entre dois pontos (A e B, ou C e D, por exemplo), sem que haja intermediários compartilhados por outros dispositivos para essa comunicação específica.
 - **Características:**

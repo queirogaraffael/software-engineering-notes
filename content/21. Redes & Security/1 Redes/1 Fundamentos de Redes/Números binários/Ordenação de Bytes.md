@@ -1,8 +1,8 @@
-![[1. Engenharia de Software/attachments/ff75529d-ddcf-465a-b4aa-e956386ca291/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/aaf44b40-20e8-4855-9c1f-ff2dda2f64f0/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/0a9754a7-345e-4119-8369-6e5c0e4f262b/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/5ded9d8e-5bca-442a-9b2b-b0a31fa88503/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/a2a02ff4-1634-4a10-aaf6-bc74fb8c5ed5/Attachments/image.png|image.png]]
+![[Attachments/ff75529d-ddcf-465a-b4aa-e956386ca291/Attachments/image.png|image.png]]
+![[Attachments/aaf44b40-20e8-4855-9c1f-ff2dda2f64f0/Attachments/image.png|image.png]]
+![[Attachments/0a9754a7-345e-4119-8369-6e5c0e4f262b/Attachments/image.png|image.png]]
+![[Attachments/5ded9d8e-5bca-442a-9b2b-b0a31fa88503/Attachments/image.png|image.png]]
+![[Attachments/a2a02ff4-1634-4a10-aaf6-bc74fb8c5ed5/Attachments/image.png|image.png]]
 A **ordenação de bytes**, ou **endianness**, é uma convenção que define a ordem em que os bytes de um dado multibyte (como um número inteiro de 16, 32 ou 64 bits) são armazenados na memória de um computador ou transmitidos através de uma rede. Esta é uma consideração crucial para a interoperabilidade entre diferentes sistemas e arquiteturas.
 ### O Problema da Ambiguidade de Bytes
 Assim como a ordenação de bits, a ordenação de bytes lida com como um valor maior que um byte é interpretado. Por exemplo, o número hexadecimal `0x12345678` é um valor de 4 bytes. Como esses 4 bytes (`12`, `34`, `56`, `78`) são organizados na memória ou enviados pelo fio? A resposta depende da endianness.

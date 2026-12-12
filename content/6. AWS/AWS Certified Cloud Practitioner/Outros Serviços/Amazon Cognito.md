@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/b1f2d48a-da95-4506-a762-c88d822529cc/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/b1f2d48a-da95-4506-a762-c88d822529cc/Attachments/Untitled.png|Untitled.png]]
 AWS Cognito é um serviço da Amazon Web Services que facilita a adição de autenticação, autorização e gerenciamento de usuários em aplicativos web e móveis. Ele oferece funcionalidades para criar, gerenciar e autenticar usuários, além de sincronizar dados de usuários em múltiplos dispositivos.
 Algumas das principais características do AWS Cognito incluem:
 1. **Autenticação de Usuários**: AWS Cognito permite que você autentique usuários usando o Cognito User Pools. Ele suporta autenticação através de credenciais de usuário, como nome de usuário e senha, e também permite o uso de provedores de identidade externa, como Google, Facebook e Amazon, ou provedores de identidade corporativa através do SAML.

@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/bfa3734e-b6e5-4800-b137-da3e1b060a6b/Attachments/image.png|image.png]]
+![[Attachments/bfa3734e-b6e5-4800-b137-da3e1b060a6b/Attachments/image.png|image.png]]
 A interface de rede, também conhecida como porta de rede, placa de rede ou NIC (Network Interface Card/Controller), é o componente que permite que computadores e periféricos se conectem a uma rede. Ela pode ser com fio (wired) ou sem fio (Wi-Fi).
 ---
 ### **Conectores**

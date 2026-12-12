@@ -1,7 +1,7 @@
 - É voltada mais pro usuario final
-![[1. Engenharia de Software/attachments/0069b0fb-09d1-43a4-b6d4-91cf820b7748/Attachments/Untitled.png]]
-![[1. Engenharia de Software/attachments/9fddce71-e0ba-4268-ad85-b7219e4ac954/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/f33fd320-101b-4b17-82ab-7781b4d69dd0/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/0069b0fb-09d1-43a4-b6d4-91cf820b7748/Attachments/Untitled.png]]
+![[Attachments/9fddce71-e0ba-4268-ad85-b7219e4ac954/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f33fd320-101b-4b17-82ab-7781b4d69dd0/Attachments/Untitled.png|Untitled.png]]
 O **AWS IAM Identity Center** (anteriormente conhecido como AWS Single Sign-On - SSO) é um serviço da AWS que facilita a gestão de identidades e o acesso único (single sign-on) para aplicações e recursos em nuvem. Ele é projetado para simplificar a autenticação e o gerenciamento de usuários em múltiplos serviços da AWS e aplicações externas, oferecendo uma experiência de login unificado.
 ### Principais Características do IAM Identity Center
 1. **Autenticação e Autorização Unificada**:

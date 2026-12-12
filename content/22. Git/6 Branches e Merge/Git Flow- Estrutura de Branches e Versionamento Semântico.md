@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/af579cd8-ce2d-4aad-a72b-3accfa11df99/Attachments/Screenshot_2025-07-15_092657.png]]
-![[1. Engenharia de Software/attachments/e2715667-97d2-419b-9103-b6836524d434/Attachments/Screenshot_2025-07-15_092646.png]]
+![[Attachments/af579cd8-ce2d-4aad-a72b-3accfa11df99/Attachments/Screenshot_2025-07-15_092657.png]]
+![[Attachments/e2715667-97d2-419b-9103-b6836524d434/Attachments/Screenshot_2025-07-15_092646.png]]
 Este documento descreve um fluxo de trabalho e versionamento para projetos Git, garantindo organização, paralelismo no desenvolvimento e segurança para o código em produção.
 ---
 ## Estrutura das Branches

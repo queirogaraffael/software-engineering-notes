@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/aa457534-78f7-4b4e-9bcb-2c98d773a964/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/aa457534-78f7-4b4e-9bcb-2c98d773a964/Attachments/Untitled.png|Untitled.png]]
 O **Amazon Elastic File System (Amazon EFS)** é um serviço de armazenamento de arquivos gerenciado e escalável da Amazon Web Services (AWS). Ele permite que você crie e configure sistemas de arquivos que podem ser montados em múltiplas instâncias de Amazon EC2 e outros serviços na AWS, fornecendo um sistema de arquivos compartilhado, de alto desempenho e altamente disponível.
 ### Características do Amazon EFS
 1. **Escalabilidade Automática**:

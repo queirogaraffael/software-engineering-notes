@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/69090d3f-7d71-474b-aab5-05bf316dbc82/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/295fda94-87f9-411f-a039-9b6b9cac5ec8/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/69090d3f-7d71-474b-aab5-05bf316dbc82/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/295fda94-87f9-411f-a039-9b6b9cac5ec8/Attachments/Untitled.png|Untitled.png]]
 MFA, ou **Autenticação Multifator** (do inglês _Multi-Factor Authentication_), é uma medida de segurança que requer dois ou mais métodos de verificação independentes para confirmar a identidade de um usuário. Essa abordagem aumenta significativamente a segurança ao dificultar o acesso não autorizado a sistemas e dados, mesmo que uma das formas de verificação seja comprometida.
 ### Componentes da Autenticação Multifator
 1. **Algo que você sabe**:

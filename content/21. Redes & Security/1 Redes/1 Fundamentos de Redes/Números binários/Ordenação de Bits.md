@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/cf2f39a2-b1a9-45dc-91d9-57fcd427102f/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/19a8cb67-a70b-40c2-8c2f-3e98632a375b/Attachments/image.png|image.png]]
+![[Attachments/cf2f39a2-b1a9-45dc-91d9-57fcd427102f/Attachments/image.png|image.png]]
+![[Attachments/19a8cb67-a70b-40c2-8c2f-3e98632a375b/Attachments/image.png|image.png]]
 A **ordenação de bits** refere-se à convenção utilizada para numerar os bits dentro de um byte (ou uma sequência maior de bits). Essa convenção é crucial para a correta interpretação de valores binários em sistemas de hardware, software e, especialmente, em protocolos de rede. As duas convenções mais comuns são o MSB 0 e o LSB 0.
 ### O Problema da Ambiguidade
 Um número binário, como `10101100`, pode ser lido de diferentes maneiras dependendo de qual extremidade é considerada o "início" ou o "bit de menor valor". Para evitar ambiguidade, as convenções de ordenação de bits padronizam essa interpretação.

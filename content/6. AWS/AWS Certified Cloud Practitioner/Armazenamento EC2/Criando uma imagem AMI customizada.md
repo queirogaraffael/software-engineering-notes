@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/7bc275e5-54f1-487b-8322-296bccca5a05/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/7bc275e5-54f1-487b-8322-296bccca5a05/Attachments/Untitled.png|Untitled.png]]
 Uma **Amazon Machine Image (AMI)** é uma imagem mestre que contém todas as informações necessárias para lançar uma instância em Amazon EC2 (Elastic Compute Cloud). Uma AMI inclui o sistema operacional, o software de aplicação, bibliotecas, dados de inicialização, volumes de armazenamento de dados e permissões de acesso. Em outras palavras, uma AMI é um template que você pode usar para criar cópias exatas (instâncias EC2) do ambiente de servidor.
 ### Componentes de uma AMI
 1. **Sistema Operacional**:

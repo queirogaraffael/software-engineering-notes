@@ -12,4 +12,4 @@
 [[Firewalt estudo de caso]]
 [[Sistema de detecção e prevenção de intrusos ( IDPS )]]
 [[dos x ddos]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/8 Segurança de Redes/Segurança/Questões|Questões]]
+[[21. Redes & Security/1 Redes/8 Segurança de Redes/Segurança/Questões|Questões]]

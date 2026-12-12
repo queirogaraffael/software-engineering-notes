@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/2a8c4f7b-97a2-4783-bedd-f2540705f6ca/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/2a8c4f7b-97a2-4783-bedd-f2540705f6ca/Attachments/Untitled.png|Untitled.png]]
 A replicação de buckets no Amazon S3 permite que você replique de forma automática e assíncrona os objetos e metadados de um bucket de origem para um bucket de destino, que pode estar na mesma região ou em regiões diferentes. Isso é útil para melhorar a durabilidade e disponibilidade dos dados, cumprir requisitos de conformidade, e facilitar a recuperação de desastres.
 Existem dois tipos principais de replicação no S3:
 1. **CRR (Cross-Region Replication)**:

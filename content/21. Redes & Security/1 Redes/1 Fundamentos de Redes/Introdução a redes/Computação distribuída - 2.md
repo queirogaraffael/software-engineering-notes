@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/9062785c-cc82-49a7-bc52-285dcf39ae5d/Attachments/Screenshot_2025-05-19_123047.png]]
-![[1. Engenharia de Software/attachments/347639e3-dd21-4579-b2a3-939e167ad204/Attachments/Screenshot_2025-05-19_125847.png]]
-![[1. Engenharia de Software/attachments/98799a09-9cde-4205-8a7c-7df9ab9c7e40/Attachments/Screenshot_2025-05-19_125953.png]]
+![[Attachments/9062785c-cc82-49a7-bc52-285dcf39ae5d/Attachments/Screenshot_2025-05-19_123047.png]]
+![[Attachments/347639e3-dd21-4579-b2a3-939e167ad204/Attachments/Screenshot_2025-05-19_125847.png]]
+![[Attachments/98799a09-9cde-4205-8a7c-7df9ab9c7e40/Attachments/Screenshot_2025-05-19_125953.png]]
 A **computação distribuída** envolve sistemas em que recursos e tarefas são divididos entre múltiplos dispositivos ou serviços interconectados. Na arquitetura **front-end/back-end**, essa divisão é aplicada para separar a camada de interação com o usuário (_front-end_) da camada de processamento e armazenamento de dados (_back-end_). Esse modelo é essencial em aplicações modernas, como sites, apps móveis e sistemas corporativos, garantindo escalabilidade, segurança e desempenho.
 ---
 ### **1. Definições Fundamentais**

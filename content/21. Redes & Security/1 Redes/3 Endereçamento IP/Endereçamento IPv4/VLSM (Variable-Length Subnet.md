@@ -1,5 +1,5 @@
 O **VLSM (Variable-Length Subnet Masking)**, ou Máscara de Sub-rede de Tamanho Variável, é a técnica fundamental que permite aos administradores de rede dividir um único bloco de endereços IP em sub-redes de tamanhos diferentes, otimizando o uso de endereços.
-![[1. Engenharia de Software/attachments/1babad09-0bc2-41fc-a7d6-d92870895cff/Attachments/Screenshot_2025-11-16_155013.png]]
+![[Attachments/1babad09-0bc2-41fc-a7d6-d92870895cff/Attachments/Screenshot_2025-11-16_155013.png]]
 ---
 ### 1. O Conceito de VLSM
 O VLSM é uma consequência direta do método de endereçamento **Sem Classe (**_**Classless**_**)**.

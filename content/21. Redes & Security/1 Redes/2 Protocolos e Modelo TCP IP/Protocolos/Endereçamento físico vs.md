@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/f846e0c3-5f7e-4442-870d-23028979a9a5/Attachments/Screenshot_2025-07-02_093721.png]]
-![[1. Engenharia de Software/attachments/dc6c0607-72a4-413d-ae43-6010fd9f959b/Attachments/Screenshot_2025-07-02_093731.png]]
+![[Attachments/f846e0c3-5f7e-4442-870d-23028979a9a5/Attachments/Screenshot_2025-07-02_093721.png]]
+![[Attachments/dc6c0607-72a4-413d-ae43-6010fd9f959b/Attachments/Screenshot_2025-07-02_093731.png]]
 Em redes de computadores, a comunicação entre dispositivos depende de dois tipos fundamentais de endereçamento: o **físico** e o **lógico**. Cada um opera em uma camada diferente do modelo de rede e tem uma função específica para garantir que os dados cheguem do ponto A ao ponto B.
 ---
 ## Tabela Comparativa

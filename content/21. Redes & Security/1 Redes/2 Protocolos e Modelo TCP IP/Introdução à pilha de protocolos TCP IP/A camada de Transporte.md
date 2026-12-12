@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/df06e74b-4d5c-4e30-b049-6966ec2e2562/Attachments/image.png|image.png]]
+![[Attachments/df06e74b-4d5c-4e30-b049-6966ec2e2562/Attachments/image.png|image.png]]
 A Camada de Transporte é a quarta camada da pilha TCP/IP (quarta do modelo OSI) e é implementada pelo **Sistema Operacional** do hospedeiro (host). Sua principal responsabilidade é fornecer a **comunicação de ponta a ponta** entre processos de aplicação nos dispositivos finais.
 ## Funcionamento e PDU
 A camada de Transporte recebe a **Mensagem** da Camada de Aplicação e a divide em unidades menores para transmissão.

@@ -1,10 +1,10 @@
 O modo Full-Duplex (FDX) representa a forma mais eficiente de comunicação em redes, permitindo que os dispositivos transmitam e recebam dados **simultaneamente**. Ao contrário do Half-Duplex, onde a comunicação se alterna, no Full-Duplex não há necessidade de esperar que o outro lado termine sua transmissão para iniciar a sua.
 ### Como Funciona o Full-Duplex?
-![[1. Engenharia de Software/attachments/32040655-33d3-4fa6-b8eb-2e26d7ccf9f3/Attachments/Screenshot_2025-06-02_080548.png]]
-![[1. Engenharia de Software/attachments/074a5efd-068e-4d38-b8f4-8a03539ea36d/Attachments/Screenshot_2025-06-02_080615.png]]
+![[Attachments/32040655-33d3-4fa6-b8eb-2e26d7ccf9f3/Attachments/Screenshot_2025-06-02_080548.png]]
+![[Attachments/074a5efd-068e-4d38-b8f4-8a03539ea36d/Attachments/Screenshot_2025-06-02_080615.png]]
 Existem duas abordagens principais para implementar a comunicação Full-Duplex:
 ### 1. Dois Canais Simplex Independentes
-![[1. Engenharia de Software/attachments/e6766ff3-d283-4491-9127-87a44da087c3/Attachments/Screenshot_2025-06-02_080653.png]]
+![[Attachments/e6766ff3-d283-4491-9127-87a44da087c3/Attachments/Screenshot_2025-06-02_080653.png]]
 Esta é a forma mais comum e intuitiva de implementar o Full-Duplex. Ela consiste em utilizar **dois canais Simplex separados**, um dedicado para transmissão (Tx) e outro para recepção (Rx).
 - **Ilustração:** Imagine o dispositivo A enviando dados para B por um "caminho" exclusivo de transmissão, enquanto B envia dados para A por um "caminho" exclusivo de recepção, e ambos os processos ocorrem ao mesmo tempo.
 	- `A <--- (Recepção) --- B`

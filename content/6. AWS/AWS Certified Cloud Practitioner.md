@@ -15,9 +15,9 @@
 [[Computação e Serverless]]
 [[Machine Learning e AI]]
 [[Well-Architected Framework e EcoSystem]]
-[[1. Engenharia de Software/6. AWS/AWS Certified Cloud Practitioner/Outros Serviços]]
+[[6. AWS/AWS Certified Cloud Practitioner/Outros Serviços]]
 [[Ferramentas para Desenvolvimento]]
-[[1. Engenharia de Software/6. AWS/AWS Certified Cloud Practitioner/Segurança]]
+[[6. AWS/AWS Certified Cloud Practitioner/Segurança]]
 [[Billing e Support]]
   
 ### Fonte

@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/9bede7f1-244b-4786-8bf9-1c05e3e6e671/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/9bede7f1-244b-4786-8bf9-1c05e3e6e671/Attachments/Untitled.png|Untitled.png]]
 O AWS Snow é uma família de dispositivos físicos que facilita a transferência de grandes volumes de dados para a Amazon Web Services (AWS), especialmente quando a transferência de dados pela internet é impraticável devido à largura de banda limitada, altos custos ou longos tempos de transferência. Os dispositivos da família AWS Snow oferecem uma maneira segura e eficiente de migrar dados para a nuvem da AWS.
 A família AWS Snow é composta por três principais serviços:
 1. **AWS Snowcone**:

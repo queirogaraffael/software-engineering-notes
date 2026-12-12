@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/fa93f77b-e86b-4a91-9191-8d5ba0b2af5e/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/fa93f77b-e86b-4a91-9191-8d5ba0b2af5e/Attachments/Untitled.png|Untitled.png]]
 O Amazon Elastic Compute Cloud (Amazon EC2) é um dos principais serviços da Amazon Web Services (AWS) e oferece capacidade de computação escalável na nuvem. Ele permite que os usuários lancem e gerenciem servidores virtuais, conhecidos como instâncias, de forma flexível e eficiente. Três conceitos fundamentais relacionados ao uso do EC2 são a escalabilidade, elasticidade e disponibilidade. Vamos explorar cada um deles:
 ### 1. Escalabilidade
 **Escalabilidade** refere-se à capacidade do sistema de aumentar ou diminuir seus recursos de acordo com a demanda. No contexto do EC2, isso significa ajustar o número de instâncias ou o poder de processamento das instâncias para atender às necessidades do aplicativo ou serviço.

@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/cf81891f-757f-4f77-b8f9-9688a129b143/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/cf81891f-757f-4f77-b8f9-9688a129b143/Attachments/Untitled.png|Untitled.png]]
 O **Amazon Elastic Block Store (Amazon EBS)** é um serviço de armazenamento de bloco da Amazon Web Services (AWS) que fornece volumes de armazenamento persistentes para uso com instâncias Amazon EC2 (Elastic Compute Cloud). Os volumes EBS são altamente disponíveis e duráveis, projetados para uma ampla variedade de cargas de trabalho, incluindo bancos de dados, sistemas de arquivos e outras aplicações que requerem armazenamento de dados persistente.
 ### Características do Amazon EBS
 1. **Volumes de Bloco Persistentes**:

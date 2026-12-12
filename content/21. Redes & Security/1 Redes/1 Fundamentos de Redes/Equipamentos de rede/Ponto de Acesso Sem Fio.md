@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/6f27f82e-bb6b-47a7-9873-7900728b8c77/Attachments/image.png|image.png]]
+![[Attachments/6f27f82e-bb6b-47a7-9873-7900728b8c77/Attachments/image.png|image.png]]
 Um ponto de acesso sem fio (AP - Access Point) é o equipamento de rede responsável por permitir que dispositivos se conectem a uma rede sem utilizar cabos, geralmente via Wi-Fi. Ele funciona como uma ponte entre a rede sem fio e uma rede cabeada.
 É importante distinguir um **ponto de acesso** dedicado de um **roteador de banda larga**. Um roteador de banda larga residencial é um equipamento multifuncional que geralmente integra as funções de roteador, switch e ponto de acesso em um único aparelho. Um ponto de acesso dedicado tem como única função principal fornecer conectividade sem fio.
 ---

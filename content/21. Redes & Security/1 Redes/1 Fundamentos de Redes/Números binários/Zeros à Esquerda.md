@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/fa5e0d27-9603-452b-8b6b-f50e45ef6845/Attachments/R4U8XL0.png]]
+![[Attachments/fa5e0d27-9603-452b-8b6b-f50e45ef6845/Attachments/R4U8XL0.png]]
 No contexto de redes e computação, o conceito de "zeros à esquerda" (ou "padding") é fundamental para garantir que os dados se encaixem corretamente nas estruturas de transporte que os levarão através da rede.
 ### O Problema do "Casamento" de Bits
 Normalmente, quando estamos lidando com a transmissão de dados, queremos que o número de bits dos dados que temos para enviar "case" perfeitamente com o número de bits do campo (ou da estrutura) que será utilizado para transportá-los.

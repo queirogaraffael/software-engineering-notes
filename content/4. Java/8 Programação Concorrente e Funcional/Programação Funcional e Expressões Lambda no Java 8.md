@@ -12,6 +12,6 @@
 [[Funções de Alta Ordem- Passando Funções como Argumento]]
 [[Manipulação Avançada de Streams- filter, sorted, map e reduce]]
 [[Exercício de Fixação- Praticando Programação Funcional]]
-[[1. Engenharia de Software/4. Java/8 Programação Concorrente e Funcional/Programação Funcional e Expressões Lambda no Java/Exercicios]]
+[[4. Java/8 Programação Concorrente e Funcional/Programação Funcional e Expressões Lambda no Java/Exercicios]]
   
 Link Repositório: https://github.com/queirogaraffael/functional-programming-java

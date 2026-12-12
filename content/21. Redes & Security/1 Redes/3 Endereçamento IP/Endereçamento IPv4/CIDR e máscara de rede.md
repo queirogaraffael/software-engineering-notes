@@ -1,5 +1,5 @@
 CIDR (_Classless Inter-Domain Routing_) e a Máscara de Rede (ou Máscara de Sub-rede) são ferramentas essenciais e com o mesmo efeito prático para definir a estrutura de uma rede IP, especificamente quantos bits de um endereço IPv4 são usados para identificar a rede e quantos são usados para identificar as máquinas (_hosts_).
-![[1. Engenharia de Software/attachments/c527510a-5af8-4cfa-893b-b4a52a07c353/Attachments/Screenshot_2025-11-16_141020.png]]
+![[Attachments/c527510a-5af8-4cfa-893b-b4a52a07c353/Attachments/Screenshot_2025-11-16_141020.png]]
 ---
 ### 1. Métodos de Configuração do Endereçamento
 Historicamente, o endereçamento IPv4 foi configurado usando dois métodos:

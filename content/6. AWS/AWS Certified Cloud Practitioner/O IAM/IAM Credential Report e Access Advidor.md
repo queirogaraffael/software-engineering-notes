@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/eb67717c-1bde-4c6c-acc8-78954f66e8bd/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/9ca96754-32cf-47f6-9002-2354394ca72d/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/75c4b640-eab9-48ad-86d5-0a39b23fc206/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/eb67717c-1bde-4c6c-acc8-78954f66e8bd/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/9ca96754-32cf-47f6-9002-2354394ca72d/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/75c4b640-eab9-48ad-86d5-0a39b23fc206/Attachments/Untitled.png|Untitled.png]]
 O **IAM Credential Report** e o **IAM Access Advisor** são ferramentas oferecidas pelo AWS Identity and Access Management (IAM) para ajudar a gerenciar e auditar o uso de credenciais e permissões em sua conta AWS.
 ## IAM Credential Report
 ### O que é?

@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/6368e2c9-4e61-43a1-b1c2-71757e6a2093/Attachments/image.png|image.png]]
+![[Attachments/6368e2c9-4e61-43a1-b1c2-71757e6a2093/Attachments/image.png|image.png]]
 Switches e pontes (bridges) são equipamentos de rede inteligentes que operam na **Camada 2 (Link de dados)** do modelo OSI. A principal função desses dispositivos é conectar diferentes segmentos de uma mesma rede local. Um switch pode ser considerado uma "ponte com múltiplas portas".
 Diferentemente de um hub, que cria uma conexão em barramento compartilhado, um switch estabelece conexões ponto a ponto com cada dispositivo conectado a ele.
 ---

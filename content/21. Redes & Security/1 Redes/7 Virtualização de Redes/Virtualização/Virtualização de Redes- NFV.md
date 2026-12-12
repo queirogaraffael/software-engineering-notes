@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/b260a992-0996-4a24-b4ab-2a830576368c/Attachments/image.png|image.png]]
+![[Attachments/b260a992-0996-4a24-b4ab-2a830576368c/Attachments/image.png|image.png]]
 NFV (Network Function Virtualization ou Virtualização de Função de Rede) é um tipo de virtualização interna na qual a funcionalidade de um equipamento de rede é definida por meio de software.
 Em vez de utilizar equipamentos de rede dedicados para cada tarefa (como um firewall ou um roteador), a abordagem NFV utiliza computadores, conhecidos como servidores de aplicação, que podem ser programados para executar a função de rede necessária.
 Servidor de aplicação: computador que pode ser programado para a função desejada.

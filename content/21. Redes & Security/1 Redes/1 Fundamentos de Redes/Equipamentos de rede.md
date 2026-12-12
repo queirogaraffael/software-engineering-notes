@@ -10,5 +10,5 @@
 [[Balanceador de carga]]
 [[Armazenamento - DAS , NAS e SAN]]
 [[Armazenamento- RAID (Redundant Array of Independent Disks)]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/1 Fundamentos de Redes/Equipamentos de rede/Equipamentos de rede|Equipamentos de rede]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/1 Fundamentos de Redes/Equipamentos de rede/Questões|Questões]]
+[[21. Redes & Security/1 Redes/1 Fundamentos de Redes/Equipamentos de rede/Equipamentos de rede|Equipamentos de rede]]
+[[21. Redes & Security/1 Redes/1 Fundamentos de Redes/Equipamentos de rede/Questões|Questões]]

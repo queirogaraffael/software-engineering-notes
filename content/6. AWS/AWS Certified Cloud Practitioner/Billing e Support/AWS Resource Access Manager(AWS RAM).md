@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/a932a72f-0d60-4fd9-8b98-42d9285a4274/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/a932a72f-0d60-4fd9-8b98-42d9285a4274/Attachments/Untitled.png|Untitled.png]]
 O **AWS Resource Access Manager (RAM)** é um serviço da Amazon Web Services (AWS) que facilita o compartilhamento de recursos da AWS entre diferentes contas de maneira segura e eficiente. Ele permite que os clientes da AWS compartilhem recursos com outras contas da AWS, dentro ou fora de uma organização, sem a necessidade de duplicar recursos, economizando custos e simplificando a gestão.
 ### Principais Características do AWS RAM
 1. **Compartilhamento de Recursos**:

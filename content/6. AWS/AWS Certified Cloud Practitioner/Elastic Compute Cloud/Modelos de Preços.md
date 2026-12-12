@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/4f5508b8-ce5e-4ab8-8de9-31d9bb171ab5/Attachments/Untitled.png|Untitled.png]]
-![[1. Engenharia de Software/attachments/3e6a875b-c0b0-4194-baf8-f60f2b96501d/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/4f5508b8-ce5e-4ab8-8de9-31d9bb171ab5/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/3e6a875b-c0b0-4194-baf8-f60f2b96501d/Attachments/Untitled.png|Untitled.png]]
 Na AWS, **instâncias do Amazon EC2** (Elastic Compute Cloud) são categorizadas com base em diferentes modelos de preços que atendem a diversas necessidades. Aqui estão os principais tipos de instâncias:
 # **1. Instâncias Sob Demanda (On-Demand):**
 • **O que é?** Você paga por hora ou por segundo de uso, sem necessidade de compromissos de longo prazo.

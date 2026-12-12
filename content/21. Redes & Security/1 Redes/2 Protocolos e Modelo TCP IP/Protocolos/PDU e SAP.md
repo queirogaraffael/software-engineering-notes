@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/1b9b6b79-96f1-4c7d-ba16-fb64a2bb3733/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/671eba2a-ec10-4ef3-9473-b59c69285af9/Attachments/image.png|image.png]]
+![[Attachments/1b9b6b79-96f1-4c7d-ba16-fb64a2bb3733/Attachments/image.png|image.png]]
+![[Attachments/671eba2a-ec10-4ef3-9473-b59c69285af9/Attachments/image.png|image.png]]
 Dois conceitos fundamentais para entender o fluxo de dados no modelo OSI são a Unidade de Dados de Protocolo (PDU) e o Ponto de Acesso ao Serviço (SAP). Eles descrevem _o quê_ é transmitido e _como_ os dados são entregues à camada correta.
 ---
 ## PDU (Protocol Data Unit)

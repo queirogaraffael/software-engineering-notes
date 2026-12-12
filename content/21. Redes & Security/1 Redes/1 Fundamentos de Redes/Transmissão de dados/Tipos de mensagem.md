@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/51724c48-006c-4b8b-8d3d-50eb5282353b/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/f5a86b07-48e0-4a18-bc91-196d1700ec1b/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/daab0780-9314-48a2-bc5f-7c9a548538c3/Attachments/image.png|image.png]]
+![[Attachments/51724c48-006c-4b8b-8d3d-50eb5282353b/Attachments/image.png|image.png]]
+![[Attachments/f5a86b07-48e0-4a18-bc91-196d1700ec1b/Attachments/image.png|image.png]]
+![[Attachments/daab0780-9314-48a2-bc5f-7c9a548538c3/Attachments/image.png|image.png]]
 Em uma rede de computadores, as mensagens podem ser enviadas de diferentes maneiras, dependendo de quantos dispositivos precisam recebê-las. Os principais tipos de mensagem são Unicast, Broadcast, Multicast e Anycast.
 ---
 ### **Unicast**

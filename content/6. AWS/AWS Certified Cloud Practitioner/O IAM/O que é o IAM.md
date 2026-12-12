@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/464dfac1-1ce7-4a3f-99b4-1f3de2f90ff5/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/464dfac1-1ce7-4a3f-99b4-1f3de2f90ff5/Attachments/Untitled.png|Untitled.png]]
 O **AWS Identity and Access Management (IAM)** é um serviço da Amazon Web Services (AWS) que permite gerenciar o acesso e as permissões dos usuários aos recursos da AWS. Com o IAM, você pode controlar quem pode acessar quais recursos e com que permissões, garantindo que a segurança e o acesso aos recursos sejam adequados para suas necessidades.
 ### Principais Componentes do IAM
 1. **Usuários**:

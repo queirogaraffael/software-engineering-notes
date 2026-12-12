@@ -1,6 +1,6 @@
-![[1. Engenharia de Software/attachments/ad4527ad-5a85-418c-8dc8-07eaf20accb9/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/a4244a37-2a70-4d2c-880a-d6f24b0a70b4/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/94f857f3-8282-4165-ae09-d34716f02909/Attachments/image.png|image.png]]
+![[Attachments/ad4527ad-5a85-418c-8dc8-07eaf20accb9/Attachments/image.png|image.png]]
+![[Attachments/a4244a37-2a70-4d2c-880a-d6f24b0a70b4/Attachments/image.png|image.png]]
+![[Attachments/94f857f3-8282-4165-ae09-d34716f02909/Attachments/image.png|image.png]]
 O padrão **IEEE 802.11ac**, comercialmente conhecido como **Wi-Fi 5**, representou uma evolução significativa para as redes sem fio. Lançado em duas fases (Wave 1 e Wave 2), ele focou exclusivamente na faixa de **5 GHz** para oferecer velocidades muito mais altas e menos interferência, introduzindo tecnologias essenciais como MU-MIMO e consolidando o uso do Beamforming.
 ---
 ## Especificações Técnicas

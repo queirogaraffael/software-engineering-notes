@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/66278b6d-acbd-4246-9bba-59fdeee37c32/Attachments/VM.png]]
-![[1. Engenharia de Software/attachments/72c2869d-7c40-479f-a775-28622faa96d9/Attachments/Docker.png]]
+![[Attachments/66278b6d-acbd-4246-9bba-59fdeee37c32/Attachments/VM.png]]
+![[Attachments/72c2869d-7c40-479f-a775-28622faa96d9/Attachments/Docker.png]]
 ## Visão geral (intuição rápida)
 - **VMs** virtualizam **hardware** → cada aplicação roda dentro de um _sistema operacional completo_.
 - **Containers** virtualizam o **sistema operacional** → aplicações compartilham o mesmo kernel.

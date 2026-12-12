@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/f4cd55c9-6c26-4e7a-8178-66dac59d732f/Attachments/image.png|image.png]]
+![[Attachments/f4cd55c9-6c26-4e7a-8178-66dac59d732f/Attachments/image.png|image.png]]
 As Estações Rádio Base (ERBs) são o coração e a alma da rede de telefonia móvel. Elas formam uma teia de cobertura que nos permite fazer chamadas e usar dados em praticamente qualquer lugar. A área de cobertura de cada uma dessas estações é o que chamamos de **célula**.
 ## O que é uma Estação Rádio Base (ERB)?
 A **Estação Rádio Base (ERB)**, também conhecida por sua sigla em inglês **BTS (Base Transceiver Station)**, é o equipamento da operadora que se comunica diretamente com o seu celular.

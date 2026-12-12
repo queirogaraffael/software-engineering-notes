@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/517cc859-fea9-460b-b3fa-be5425b6901b/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/517cc859-fea9-460b-b3fa-be5425b6901b/Attachments/Untitled.png|Untitled.png]]
   
 ### Criando uma Database
 ```sql

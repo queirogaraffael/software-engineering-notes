@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/cca10181-4f94-49d4-92c6-c8d1e3cfd044/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/cca10181-4f94-49d4-92c6-c8d1e3cfd044/Attachments/Untitled.png|Untitled.png]]
 A criptografia no Amazon S3 (Simple Storage Service) é uma prática fundamental para proteger os dados armazenados na nuvem, garantindo que eles sejam acessíveis apenas por usuários autorizados. O S3 oferece várias opções de criptografia, tanto para dados em repouso quanto para dados em trânsito, proporcionando flexibilidade e segurança para diferentes necessidades.
 ### Criptografia em Repouso
 Criptografia em repouso se refere à proteção dos dados armazenados (no bucket S3). O Amazon S3 oferece três principais opções de criptografia em repouso:

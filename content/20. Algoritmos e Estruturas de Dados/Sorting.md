@@ -1,4 +1,4 @@
-[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Sorting/Introdução|Introdução]]
+[[20. Algoritmos e Estruturas de Dados/Sorting/Introdução|Introdução]]
 [[BubbleSort Explicação]]
 [[BubbleSort Código]]
 [[QuickSort Explicação]]

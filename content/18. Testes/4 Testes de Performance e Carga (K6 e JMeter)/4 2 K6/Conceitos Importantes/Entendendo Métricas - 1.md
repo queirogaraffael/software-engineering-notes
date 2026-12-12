@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/9f6b4446-9888-49f2-b1e1-816cd3282098/Attachments/image.png|image.png]]
+![[Attachments/9f6b4446-9888-49f2-b1e1-816cd3282098/Attachments/image.png|image.png]]
 ```jsx
 import http from 'k6/http';
 import { Counter} from 'k6/metrics';
@@ -27,4 +27,4 @@ export default function () {
 ```
 https://k6.io/docs/using-k6/metrics/reference/
   
-![[1. Engenharia de Software/attachments/5d0d15de-077c-4008-9d7d-97a4d2342c3e/Attachments/image.png|image.png]]
+![[Attachments/5d0d15de-077c-4008-9d7d-97a4d2342c3e/Attachments/image.png|image.png]]

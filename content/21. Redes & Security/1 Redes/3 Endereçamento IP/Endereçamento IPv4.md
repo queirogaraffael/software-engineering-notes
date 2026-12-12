@@ -13,5 +13,5 @@
 [[Endereços IPv4 públicos e privados]]
 [[Tradução de endereços (NAT)]]
 [[DHCPv4 e Estrutura DHCPv4]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv4/Questões|Questões]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv4/Testes]]
+[[21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv4/Questões|Questões]]
+[[21. Redes & Security/1 Redes/3 Endereçamento IP/Endereçamento IPv4/Testes]]

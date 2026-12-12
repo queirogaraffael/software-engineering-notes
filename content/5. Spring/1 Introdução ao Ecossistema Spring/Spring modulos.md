@@ -1,5 +1,5 @@
 O Spring Framework é composto por diversos módulos que fornecem funcionalidades específicas para o desenvolvimento de aplicações Java. Esses módulos são agrupados em diferentes categorias para organizar melhor suas funcionalidades. Vamos explorar cada um desses módulos e suas categorias:
-![[1. Engenharia de Software/attachments/4baedcba-43d3-4228-b3dd-3066e55222e1/Attachments/Untitled.jpeg|Untitled.jpeg]]
+![[Attachments/4baedcba-43d3-4228-b3dd-3066e55222e1/Attachments/Untitled.jpeg|Untitled.jpeg]]
 ### Core Container
 1. **Core**: Este módulo fornece a parte central do framework, incluindo o Inversion of Control (IoC) e a Dependency Injection (DI). Ele permite que os desenvolvedores gerenciem as dependências entre objetos de maneira declarativa.
 2. **Beans**: Este módulo é essencial para a manipulação e configuração de beans. Ele define o BeanFactory, que é a implementação fundamental do contêiner IoC do Spring.

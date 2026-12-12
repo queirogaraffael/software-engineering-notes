@@ -17,4 +17,4 @@
 [[IEEE 802.11ax ( Wi - Fi 6 - 6E )]]
 [[IEEE 802.11be ( Wi - Fi 7 )]]
 [[Segurança em Redes Wi-Fi]]
-[[1. Engenharia de Software/21. Redes & Security/1 Redes/6 Redes Sem Fio e Móveis/Redes Wi-Fi/Questões|Questões]]
+[[21. Redes & Security/1 Redes/6 Redes Sem Fio e Móveis/Redes Wi-Fi/Questões|Questões]]

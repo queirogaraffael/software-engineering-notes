@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/f1ef890b-7515-411f-9f3f-8c6616f2398f/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/f1ef890b-7515-411f-9f3f-8c6616f2398f/Attachments/Untitled.png|Untitled.png]]
 O **AWS Kendra** é um serviço de busca inteligente da Amazon Web Services (AWS). Imagine que você tem um monte de informações espalhadas em diferentes lugares, como documentos, PDFs, páginas da web, e-mails, manuais, etc., e precisa encontrar algo específico rapidamente. O Kendra é como um "Google" superinteligente para o seu próprio conjunto de dados.
 Aqui estão algumas coisas que o AWS Kendra faz de maneira simples:
 1. **Busca Inteligente**: Ele permite que você faça perguntas em linguagem natural (como se  

@@ -1,5 +1,5 @@
 [[Shield]]
-[[1. Engenharia de Software/6. AWS/AWS Solutions Architect – Associate/AWS VPC/Segurança/WAF]]
+[[6. AWS/AWS Solutions Architect – Associate/AWS VPC/Segurança/WAF]]
 [[Network Firewall]]
 [[NACLs]]
-[[1. Engenharia de Software/6. AWS/AWS Solutions Architect – Associate/AWS VPC/Segurança/Security Groups|Security Groups]]
+[[6. AWS/AWS Solutions Architect – Associate/AWS VPC/Segurança/Security Groups|Security Groups]]

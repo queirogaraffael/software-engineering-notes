@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/0b7223ea-80fd-439d-b374-21e439d935aa/Attachments/Screenshot_2025-09-02_104710.png]]
+![[Attachments/0b7223ea-80fd-439d-b374-21e439d935aa/Attachments/Screenshot_2025-09-02_104710.png]]
 Este guia resume os principais conceitos e ferramentas para selecionar, manipular e interagir com elementos de uma página web usando JavaScript.
 ---
 ### **1. Selecionando Elementos no DOM**

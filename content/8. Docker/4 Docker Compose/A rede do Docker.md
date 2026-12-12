@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/3b8ad667-dac8-4523-8328-a0655f6ef4f2/Attachments/image.png|image.png]]
+![[Attachments/3b8ad667-dac8-4523-8328-a0655f6ef4f2/Attachments/image.png|image.png]]
 ### **1. O que é uma Rede no Docker?**
 As redes no Docker permitem que containers se comuniquem entre si, com o host (máquina física/virtual) ou com redes externas. Cada container pode ser conectado a uma ou mais redes, isolando ou compartilhando o tráfego de acordo com a necessidade.
 ### **Principais Objetivos:**

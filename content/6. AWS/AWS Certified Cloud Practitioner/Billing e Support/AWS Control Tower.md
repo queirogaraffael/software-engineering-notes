@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/1807fa0f-b0fc-4c43-aaf4-e43604a3b7d4/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/1807fa0f-b0fc-4c43-aaf4-e43604a3b7d4/Attachments/Untitled.png|Untitled.png]]
 O **AWS Control Tower** é um serviço da Amazon Web Services (AWS) que facilita a configuração e o gerenciamento de um ambiente multi-conta seguro e bem governado. Ele é particularmente útil para organizações que precisam gerenciar várias contas da AWS de forma centralizada e consistente, fornecendo uma abordagem automatizada e guiada para configurar uma "landing zone" (zona de aterrissagem), que é um ambiente de AWS inicial bem arquitetado e seguro.
 ### Principais Características do AWS Control Tower
 1. **Configuração Automatizada da Landing Zone**:

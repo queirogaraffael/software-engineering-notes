@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/c0336969-334c-446c-95bf-1430ee886755/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/5c37eac7-e271-47fd-88bc-bd11998c442d/Attachments/image.png|image.png]]
+![[Attachments/c0336969-334c-446c-95bf-1430ee886755/Attachments/image.png|image.png]]
+![[Attachments/5c37eac7-e271-47fd-88bc-bd11998c442d/Attachments/image.png|image.png]]
 Um repetidor sem fio é um dispositivo de rede cuja função é ampliar a área de cobertura de um sinal Wi-Fi existente. Ele funciona captando o sinal do roteador principal e retransmitindo-o para alcançar áreas onde a cobertura é fraca ou inexistente, conhecidas como "zonas mortas".
 ---
 ### **Como Funciona?**

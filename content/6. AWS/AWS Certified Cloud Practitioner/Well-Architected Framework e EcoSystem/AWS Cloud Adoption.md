@@ -1,5 +1,5 @@
 Beneficios
-![[1. Engenharia de Software/attachments/edd95343-e3c2-43cd-9525-2914af0e5d26/Attachments/Untitled.png|Untitled.png]]
+![[Attachments/edd95343-e3c2-43cd-9525-2914af0e5d26/Attachments/Untitled.png|Untitled.png]]
 O **AWS Cloud Adoption Framework (CAF)** é um conjunto de orientações e melhores práticas desenvolvido pela Amazon Web Services (AWS) para ajudar as organizações a planejar e executar sua jornada de adoção da nuvem. O framework oferece uma abordagem estruturada para a migração de workloads e infraestrutura para a nuvem, abordando os aspectos técnicos, de negócios e de governança.
 ### Componentes do AWS Cloud Adoption Framework
 O AWS CAF é composto por seis perspectivas, cada uma abordando diferentes aspectos da transformação para a nuvem:

@@ -1,4 +1,4 @@
-[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Binários/Intro|Intro]]
+[[20. Algoritmos e Estruturas de Dados/Binários/Intro|Intro]]
 [[Left e right shift]]
 [[AND, OR, NOT, XOR]]
 [[Cola bitwise operators]]

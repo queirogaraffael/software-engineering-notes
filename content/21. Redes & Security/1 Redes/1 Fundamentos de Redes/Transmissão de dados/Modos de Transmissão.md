@@ -1,6 +1,6 @@
 Em redes de computadores, o modo de transmissão refere-se à direção do fluxo de dados entre dois dispositivos. Existem três modos principais: Simplex, Half-duplex e Full-duplex.
 ### 1. Simplex (SX)
-![[1. Engenharia de Software/attachments/527bfb23-c3c3-46ae-a35c-f96d505a89f4/Attachments/Screenshot_2025-06-02_075457.png]]
+![[Attachments/527bfb23-c3c3-46ae-a35c-f96d505a89f4/Attachments/Screenshot_2025-06-02_075457.png]]
 O modo Simplex é o mais simples dos modos de transmissão. Nele, a comunicação ocorre em **apenas uma direção**. Um dispositivo é estritamente um transmissor (Tx) e o outro é estritamente um receptor (Rx).
 - **Características:**
 	- Fluxo de dados unidirecional.
@@ -10,8 +10,8 @@ O modo Simplex é o mais simples dos modos de transmissão. Nele, a comunicaçã
 	- Teclado para computador (o teclado envia dados para o computador, mas o computador não envia dados de volta para o teclado diretamente para "responder").
 	- Monitores antigos (apenas recebiam o sinal de vídeo do computador).
 ### 2. Half-duplex (HDX)
-![[1. Engenharia de Software/attachments/eaddb2a2-8ff7-411c-bfb3-b3057e156c06/Attachments/Screenshot_2025-06-02_075505.png]]
-![[1. Engenharia de Software/attachments/eb9f8d57-96a8-4568-9ed4-42785a255c73/Attachments/Screenshot_2025-06-02_075550.png]]
+![[Attachments/eaddb2a2-8ff7-411c-bfb3-b3057e156c06/Attachments/Screenshot_2025-06-02_075505.png]]
+![[Attachments/eb9f8d57-96a8-4568-9ed4-42785a255c73/Attachments/Screenshot_2025-06-02_075550.png]]
 No modo Half-duplex, a comunicação pode ocorrer em **ambas as direções**, mas **não simultaneamente**. Os dispositivos se revezam para transmitir e receber dados. Quando um dispositivo está transmitindo, o outro deve estar recebendo, e vice-versa.
 - **Características:**
 	- Fluxo de dados bidirecional, mas alternado.

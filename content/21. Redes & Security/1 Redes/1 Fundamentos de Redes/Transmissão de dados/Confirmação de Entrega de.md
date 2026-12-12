@@ -1,4 +1,4 @@
-![[1. Engenharia de Software/attachments/191b21ec-8985-4e87-a88b-ddbe08afc507/Attachments/image.png|image.png]]
+![[Attachments/191b21ec-8985-4e87-a88b-ddbe08afc507/Attachments/image.png|image.png]]
 Em redes de computadores, os protocolos podem ser classificados como "confiáveis" ou "não confiáveis" com base na existência de um mecanismo de confirmação de entrega de dados.
 ---
 ### **Protocolos Confiáveis**

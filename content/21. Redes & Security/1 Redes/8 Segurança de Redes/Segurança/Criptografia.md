@@ -1,5 +1,5 @@
-![[1. Engenharia de Software/attachments/ade72b5a-31b6-4587-91ce-929728cd6d65/Attachments/image.png|image.png]]
-![[1. Engenharia de Software/attachments/fec2ed4f-ccca-4fc0-bca7-968a7a426e12/Attachments/image.png|image.png]]
+![[Attachments/ade72b5a-31b6-4587-91ce-929728cd6d65/Attachments/image.png|image.png]]
+![[Attachments/fec2ed4f-ccca-4fc0-bca7-968a7a426e12/Attachments/image.png|image.png]]
 Criptografia é a ciência de "embaralhar" dados por meio de um algoritmo, de forma que uma pessoa não autorizada não consiga decifrar o seu conteúdo. Existem duas abordagens principais para a criptografia: simétrica e assimétrica.
 ---
 ### **Criptografia Simétrica**

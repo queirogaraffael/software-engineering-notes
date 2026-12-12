@@ -1,6 +1,6 @@
 [[Big O 1]]
-[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Overview das estruturas de dados/Arrays|Arrays]]
-[[1. Engenharia de Software/20. Algoritmos e Estruturas de Dados/Overview das estruturas de dados/Linked Lists|Linked Lists]]
+[[20. Algoritmos e Estruturas de Dados/Overview das estruturas de dados/Arrays|Arrays]]
+[[20. Algoritmos e Estruturas de Dados/Overview das estruturas de dados/Linked Lists|Linked Lists]]
 [[Big O]]
 [[Queues Filas]]
 [[Hashmap]]

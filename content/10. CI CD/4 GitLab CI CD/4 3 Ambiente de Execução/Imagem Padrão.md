@@ -2,7 +2,7 @@ O **GitLab Runner** não tem uma única "imagem padrão" fixa, pois ele pode ser
 para usar diferentes tipos de executores (runners) e imagens Docker, dependendo do ambiente e das necessidades do projeto. No entanto, quando você usa o **Docker executor** (um dos tipos mais comuns de executores), o GitLab Runner utiliza uma imagem Docker para criar o ambiente onde os jobs da pipeline serão executados.
 ### Imagem padrão para o Docker executor
 Se você não especificar uma imagem Docker no arquivo `.gitlab-ci.yml`, o GitLab Runner usará uma imagem padrão.
-![[1. Engenharia de Software/attachments/02b9d700-874b-4e78-aba1-f19b3b374422/Attachments/image.png|image.png]]
+![[Attachments/02b9d700-874b-4e78-aba1-f19b3b374422/Attachments/image.png|image.png]]
 Essa imagem padrão depende da configuração do runner, mas geralmente é:
 - `**ruby:2.7**`: Em versões mais antigas do GitLab Runner, a imagem padrão era `ruby:2.7`, que é uma imagem baseada em Linux com Ruby instalado.
 - `**alpine:latest**`: Em algumas configurações, o GitLab Runner pode usar `alpine:latest`, que é uma imagem Linux minimalista.
