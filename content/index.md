@@ -1,6 +1,8 @@
 ---
-title: Engenharia de Software
+title: Software Engineering
 ---
+
+**🇧🇷 Português** | [🇺🇸 English](en/) | [🇩🇪 Deutsch](de/)
 
 <div class="profile-hero">
   <img src="Attachments/raffael-perfil.jpg" alt="Raffael Queiroga" class="profile-avatar" />
