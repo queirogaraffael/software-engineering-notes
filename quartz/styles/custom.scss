@@ -2,23 +2,21 @@
 
 // put your custom CSS here!
 .profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
   margin: 1rem 0 1.5rem 0;
-
-  &::after {
-    content: "";
-    display: table;
-    clear: both;
-  }
 }
 
 .profile-avatar {
-  float: left;
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
+  width: 88px !important;
+  height: 88px !important;
+  min-width: 88px;
+  border-radius: 50% !important;
   object-fit: cover;
+  flex-shrink: 0;
   border: 2px solid var(--lightgray);
-  margin: 0.2rem 1.25rem 0.5rem 0 !important;
+  margin: 0 !important;
 }
 
 .profile-intro p:first-child {
@@ -30,9 +28,15 @@
 }
 
 @media (max-width: 600px) {
+  .profile-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
   .profile-avatar {
-    width: 80px;
-    height: 80px;
-    margin: 0.15rem 1rem 0.4rem 0 !important;
+    width: 72px !important;
+    height: 72px !important;
+    min-width: 72px;
   }
 }
