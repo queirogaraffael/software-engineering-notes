@@ -11,7 +11,7 @@
 - **From the Trenches & ADRs** — Incidentes reais de produção e decisões arquiteturais documentadas
 - **Back-end & Linguagens** — Java, Spring Boot, Testes, SOLID, Padrões e Arquiteturas de Software
 - **Dados** — Bancos Relacionais, NoSQL (MongoDB, Redis) e Modelagem UML
-- **Infraestrutura & Cloud** — AWS, Docker, Kubernetes, CI/CD, IaC, Mensageria, Linux e Observabilidade
+- **Infraestrutura & Cloud** — AWS, Docker, Kubernetes, CI/CD, IaC, Mensageria & Event-Driven, Linux e Observabilidade
 - **Fundamentos** — System Design, Algoritmos e Estruturas de Dados, Redes & Segurança, Git
 
 ## Links
