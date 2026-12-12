@@ -1,4 +1,4 @@
-# Engenharia de Software
+# Software Engineering
 
 > Olá, sou **Raffael Queiroga**, engenheiro de software focado em backend, arquitetura e cloud. Este é meu repositório público de estudos e prática: decisões arquiteturais (ADRs), incidentes reais de produção (*From the Trenches*) e notas técnicas sobre Java, Spring, AWS e System Design.
 
