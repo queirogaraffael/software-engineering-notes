@@ -2,11 +2,20 @@
 title: Engenharia de Software
 ---
 
-Engenharia de software na prática. Decisões arquiteturais, incidentes reais, notas de estudo e o raciocínio por trás dos projetos que construí.
-Contatos & Redes:
-     ➤ Professional: LinkedIn | Portfolio | LinkTree
-     ➤ Git: GitHub | GitLab
-     ➤ Plataformas: LeetCode | HackerRank | Beecrowd |
-     ➤ Leitura Técnica: Goodreads
+Olá, sou **Raffael Queiroga**, engenheiro de software focado em backend, arquitetura e cloud.
 
-![[Programming Languages Database 1cb0fc66429948f7bf8134da3c85a0be_all.csv]]
+Este é meu repositório público de estudos e prática: aqui documento decisões arquiteturais (ADRs), incidentes reais de produção (*From the Trenches*) e notas técnicas sobre Java, Spring, AWS e System Design.
+
+## Links
+
+- **GitHub:** [queirogaraffael](https://github.com/queirogaraffael)
+- **LinkedIn:** [raffaelqueiroga](https://www.linkedin.com/in/raffaelqueiroga/)
+- **Portfólio:** [queirogaraffael.github.io/portfolio](https://queirogaraffael.github.io/portfolio/)
+
+## Por onde começar
+
+- [[1. From the Trenches/From the Trenches|From the Trenches]] — Incidentes reais e ADRs de projetos em produção
+- [[3. Projetos/Projetos|Projetos]] — Arquitetura e decisões por trás dos projetos construídos
+- [[4. Java/Java|Java]] & [[5. Spring/Spring|Spring]] — Ecossistema backend
+- [[6. AWS/AWS|AWS]], [[8. Docker/Docker|Docker]] & [[9. Kubernetes/Kubernetes|Kubernetes]] — Cloud e infraestrutura
+- [[7. System Design/System Design|System Design]] — Arquitetura distribuída e escalabilidade
